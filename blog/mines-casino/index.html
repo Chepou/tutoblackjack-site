@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Jeu Mines casino : probabilités, multiplicateurs et RTP</title>
+  <meta name="description" content="Jeu Mines casino : comment marche la grille de 25 cases, probabilités calculées selon le nombre de mines, multiplicateurs, RTP de 97 % et stratégies à éviter.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://tutoblackjack.com/blog/mines-casino/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tuto Blackjack">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Jeu Mines casino : les probabilités case par case">
+  <meta property="og:description" content="Jeu Mines casino : comment marche la grille de 25 cases, probabilités calculées selon le nombre de mines, multiplicateurs, RTP de 97 % et stratégies à éviter.">
+  <meta property="og:url" content="https://tutoblackjack.com/blog/mines-casino/">
+  <meta property="og:image" content="https://tutoblackjack.com/assets/img/photos/mines-casino.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Tablette posée sur une table de casino bleu nuit affichant une grille de 5 par 5 cases, avec quelques diamants découverts et des jetons à côté">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jeu Mines casino : les probabilités case par case">
+  <meta name="twitter:description" content="Jeu Mines casino : comment marche la grille de 25 cases, probabilités calculées selon le nombre de mines, multiplicateurs, RTP de 97 % et stratégies à éviter.">
+  <meta name="twitter:image" content="https://tutoblackjack.com/assets/img/photos/mines-casino.jpg">
+  <meta name="theme-color" content="#070d1c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/img/photos/mines-casino.jpg" imagesrcset="/assets/img/photos/opt/mines-casino-480.avif 480w, /assets/img/photos/opt/mines-casino-800.avif 800w, /assets/img/photos/opt/mines-casino-1200.avif 1200w, /assets/img/photos/opt/mines-casino-1600.avif 1600w" imagesizes="(max-width: 1240px) 100vw, 1200px" type="image/avif" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/site-IB3BT3X7.css">
+  <link rel="stylesheet" href="/assets/css/blog-O543C7UU.css">
+  <link rel="modulepreload" href="/assets/js/chunks/chunk-FKJCXGJV.js">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tutoblackjack.com/#org","name":"Tuto Blackjack","url":"https://tutoblackjack.com/","description":"Site éducatif gratuit sur le blackjack, la roulette, le poker et les casinos en ligne : règles, tableau de stratégie de base, guides, avis de casinos et jeux d'entraînement avec jetons fictifs.","logo":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/logo-512.png","width":512,"height":512},"publishingPrinciples":"https://tutoblackjack.com/a-propos/","knowsAbout":["Blackjack","Stratégie de base","Comptage de cartes","Roulette","Texas hold'em","Casino en ligne","Bonus de casino","Machines à sous","Baccarat","Licences de jeux d'argent","Jeu responsable"]},{"@type":"WebSite","@id":"https://tutoblackjack.com/#website","url":"https://tutoblackjack.com/","name":"Tuto Blackjack","alternateName":"TutoBlackjack","inLanguage":"fr","publisher":{"@id":"https://tutoblackjack.com/#org"}},{"@type":"WebPage","@id":"https://tutoblackjack.com/blog/mines-casino/#webpage","url":"https://tutoblackjack.com/blog/mines-casino/","name":"Jeu Mines casino : probabilités, multiplicateurs et RTP","description":"Jeu Mines casino : comment marche la grille de 25 cases, probabilités calculées selon le nombre de mines, multiplicateurs, RTP de 97 % et stratégies à éviter.","inLanguage":"fr","isPartOf":{"@id":"https://tutoblackjack.com/#website"},"breadcrumb":{"@id":"https://tutoblackjack.com/blog/mines-casino/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/photos/mines-casino.jpg","width":1600,"height":900},"datePublished":"2026-12-09","dateModified":"2026-12-09"},{"@type":"BreadcrumbList","@id":"https://tutoblackjack.com/blog/mines-casino/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://tutoblackjack.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tutoblackjack.com/blog/"},{"@type":"ListItem","position":3,"name":"Jeu Mines","item":"https://tutoblackjack.com/blog/mines-casino/"}]},{"@type":"BlogPosting","@id":"https://tutoblackjack.com/blog/mines-casino/#article","headline":"Jeu Mines casino : les probabilités case par case","description":"Fonctionnement du jeu Mines de casino en ligne, calcul des probabilités de survie selon le nombre de mines et de cases ouvertes, multiplicateurs et RTP.","image":"https://tutoblackjack.com/assets/img/photos/mines-casino.jpg","datePublished":"2026-12-09T09:00:00+01:00","dateModified":"2026-12-09T09:00:00+01:00","inLanguage":"fr","author":{"@id":"https://tutoblackjack.com/#org"},"publisher":{"@id":"https://tutoblackjack.com/#org"},"mainEntityOfPage":{"@id":"https://tutoblackjack.com/blog/mines-casino/#webpage"},"isPartOf":{"@type":"Blog","@id":"https://tutoblackjack.com/blog/#blog","name":"Blog Tuto Blackjack","url":"https://tutoblackjack.com/blog/"},"articleSection":"Jeux de casino","keywords":"jeu mines casino, mines casino, mines jeu argent, mines probabilités, mines stratégie, mines combien de mines, mines rtp"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Comment fonctionne le jeu Mines au casino ?","acceptedAnswer":{"@type":"Answer","text":"Tu choisis ta mise et le nombre de mines cachées dans une grille, souvent de 25 cases. Tu ouvres les cases une à une : chaque case sûre augmente ton multiplicateur, une mine te fait perdre ta mise. Tu peux encaisser après chaque case réussie."}},{"@type":"Question","name":"Quelle est la probabilité de gagner au Mines ?","acceptedAnswer":{"@type":"Answer","text":"Elle dépend du nombre de mines et de cases ouvertes. Avec 3 mines sur 25 cases, tu passes la première case 88 % du temps, deux cases 77 % du temps et cinq cases 49,6 % du temps."}},{"@type":"Question","name":"Quel est le RTP du jeu Mines ?","acceptedAnswer":{"@type":"Answer","text":"Spribe annonce un RTP de 97 % pour son Mines. D'autres versions peuvent avoir un autre RTP : vérifie l'aide du jeu sur le site où tu joues."}},{"@type":"Question","name":"Combien de mines faut-il choisir ?","acceptedAnswer":{"@type":"Answer","text":"Le RTP reste le même quel que soit le nombre de mines. Peu de mines donnent des gains petits et fréquents, beaucoup de mines des pertes fréquentes et de rares gros gains. Choisis selon ton budget, pas pour gagner plus."}},{"@type":"Question","name":"Existe-t-il une stratégie gagnante au Mines ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les mines sont placées au hasard, aucune case n'est plus sûre qu'une autre, et chaque multiplicateur intègre l'avantage du casino. Aucune méthode de clic ou de mise ne dépasse le RTP du jeu."}},{"@type":"Question","name":"Les bots qui prédisent les mines fonctionnent-ils ?","acceptedAnswer":{"@type":"Answer","text":"Non. Dans un jeu provably fair, la position des mines dépend d'une graine secrète révélée seulement après la partie. Les bots et signaux payants sont des arnaques."}},{"@type":"Question","name":"Le jeu Mines est-il truqué ?","acceptedAnswer":{"@type":"Answer","text":"Les versions provably fair permettent de vérifier après coup que les mines n'ont pas été déplacées. Cela ne remplace pas une licence sérieuse ni ne supprime l'avantage du casino."}}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="/" aria-label="Tuto Blackjack, accueil"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+    <nav class="nav" aria-label="Navigation principale"><ul><li><a class="nav-link" href="/">Accueil</a></li><li class="has-sub"><a class="nav-link" href="/bonus/" aria-haspopup="true">Bonus<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Bonus</p><ul><li><a href="/bonus/bonus-casino-en-ligne/"><b>Bonus casino en ligne 2027</b><span>Types, wager et comparatif</span></a></li><li><a href="/bonus/bonus-casino-gratuit/"><b>Bonus casino gratuit</b><span>Ce qui est vraiment offert</span></a></li><li><a href="/bonus/casino-en-ligne/"><b>Casino en ligne 2027</b><span>Bien choisir un site sûr</span></a></li><li><a href="/bonus/bonus-sans-depot/"><b>Bonus sans dépôt</b><span>Jouer sans rien déposer</span></a></li><li><a href="/bonus/free-spins/"><b>Free spins</b><span>Les tours gratuits expliqués</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Guides</p><ul><li><a href="/bonus/bonus-de-bienvenue/"><b>Bonus de bienvenue</b><span>Le premier dépôt doublé</span></a></li><li><a href="/bonus/bonus-blackjack/"><b>Bonus blackjack</b><span>Wager et jeux exclus</span></a></li><li><a href="/bonus/cashback-casino/"><b>Cashback casino</b><span>Une part des pertes rendue</span></a></li><li><a href="/casinos/"><b>Comparateur casinos</b><span>Avis sur les grandes marques</span></a></li></ul></div></div><a class="sub-all" href="/bonus/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/jeux/" aria-haspopup="true">Blackjack<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/jeux/blackjack/"><b>Blackjack gratuit</b><span>Une vraie table, jetons fictifs</span></a></li><li><a href="/jeux/entrainement-strategie/"><b>Entraînement éclair</b><span>La bonne décision en 5 secondes</span></a></li><li><a href="/jeux/quiz-blackjack/"><b>Quiz blackjack</b><span>20 questions pour tester tes bases</span></a></li><li><a href="/jeux/compteur-de-cartes/"><b>Compteur de cartes</b><span>Entraîne ton compte Hi-Lo</span></a></li><li><a href="/jeux/total-eclair/"><b>Total éclair</b><span>Calcule la valeur des mains, vite</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-du-blackjack/"><b>Règles du blackjack</b><span>Le guide complet, en 11 min de lecture</span></a></li><li><a href="/tuto/mains-dures-et-souples/"><b>Mains dures et souples</b><span>Compter une main avec un As</span></a></li><li><a href="/tuto/compter-les-cartes/"><b>Compter les cartes</b><span>La méthode Hi-Lo expliquée</span></a></li><li><a href="/tuto/gestion-de-bankroll/"><b>Gestion de bankroll</b><span>Fixer ses mises et ses limites</span></a></li><li><a href="/tuto/variantes-du-blackjack/"><b>Variantes du blackjack</b><span>Européen, américain, live…</span></a></li></ul></div></div><a class="sub-all" href="/jeux/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/roulette/" aria-haspopup="true">Roulette<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/roulette/roulette-europeenne/"><b>Roulette européenne</b><span>Une vraie roue, jetons fictifs</span></a></li><li><a href="/roulette/roulette-americaine/"><b>Roulette américaine</b><span>Avec le double zéro</span></a></li><li><a href="/roulette/quiz-mises/"><b>Quiz des mises</b><span>Combien paie chaque mise ?</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/roulette/regles-de-la-roulette/"><b>Règles de la roulette</b><span>Mises, gains et déroulé d'un tour</span></a></li><li><a href="/roulette/strategies-roulette/"><b>Stratégies de roulette</b><span>Martingale, d'Alembert : la vérité</span></a></li></ul></div></div><a class="sub-all" href="/roulette/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/poker/" aria-haspopup="true">Poker<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/poker/texas-holdem/"><b>Texas Hold'em</b><span>Table de 6 contre 5 bots</span></a></li><li><a href="/poker/heads-up/"><b>Heads-up Hold'em</b><span>Un contre un face à un bot</span></a></li><li><a href="/poker/five-card-draw/"><b>Poker 5 cartes</b><span>Le poker fermé classique</span></a></li><li><a href="/poker/video-poker/"><b>Vidéo poker</b><span>Jacks or Better en solo</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-texas-holdem/"><b>Règles du Texas Hold'em</b><span>La variante de poker la plus répandue</span></a></li><li><a href="/tuto/classement-mains-poker/"><b>Classement des mains</b><span>De la quinte flush royale à la carte haute</span></a></li></ul></div></div><a class="sub-all" href="/poker/">Tout voir</a></div></li><li><a class="nav-link" href="/tableau/">Tableau</a></li><li><a class="nav-link active" href="/blog/" aria-current="page">Blog</a></li></ul></nav>
+    <div class="topbar-right" id="account">
+      <button class="btn btn-ghost btn-sm" type="button" data-auth="login">Connexion</button>
+      <button class="btn btn-primary btn-sm" type="button" data-auth="signup">Inscription</button>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-controls="mnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Navigation mobile"><a class="mnav-link" href="/">Accueil</a><details class="mnav-group"><summary class="mnav-link">Bonus</summary>
+      <a class="mnav-sub" href="/bonus/">Tout voir</a><a class="mnav-sub" href="/bonus/bonus-casino-en-ligne/">Bonus casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-casino-gratuit/">Bonus casino gratuit</a><a class="mnav-sub" href="/bonus/casino-en-ligne/">Casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-sans-depot/">Bonus sans dépôt</a><a class="mnav-sub" href="/bonus/free-spins/">Free spins</a><a class="mnav-sub" href="/bonus/bonus-de-bienvenue/">Bonus de bienvenue</a><a class="mnav-sub" href="/bonus/bonus-blackjack/">Bonus blackjack</a><a class="mnav-sub" href="/bonus/cashback-casino/">Cashback casino</a><a class="mnav-sub" href="/casinos/">Comparateur casinos</a></details><details class="mnav-group"><summary class="mnav-link">Blackjack</summary>
+      <a class="mnav-sub" href="/jeux/">Tout voir</a><a class="mnav-sub" href="/jeux/blackjack/">Blackjack gratuit</a><a class="mnav-sub" href="/jeux/entrainement-strategie/">Entraînement éclair</a><a class="mnav-sub" href="/jeux/quiz-blackjack/">Quiz blackjack</a><a class="mnav-sub" href="/jeux/compteur-de-cartes/">Compteur de cartes</a><a class="mnav-sub" href="/jeux/total-eclair/">Total éclair</a><a class="mnav-sub" href="/tuto/regles-du-blackjack/">Règles du blackjack</a><a class="mnav-sub" href="/tuto/mains-dures-et-souples/">Mains dures et souples</a><a class="mnav-sub" href="/tuto/compter-les-cartes/">Compter les cartes</a><a class="mnav-sub" href="/tuto/gestion-de-bankroll/">Gestion de bankroll</a><a class="mnav-sub" href="/tuto/variantes-du-blackjack/">Variantes du blackjack</a></details><details class="mnav-group"><summary class="mnav-link">Roulette</summary>
+      <a class="mnav-sub" href="/roulette/">Tout voir</a><a class="mnav-sub" href="/roulette/roulette-europeenne/">Roulette européenne</a><a class="mnav-sub" href="/roulette/roulette-americaine/">Roulette américaine</a><a class="mnav-sub" href="/roulette/quiz-mises/">Quiz des mises</a><a class="mnav-sub" href="/roulette/regles-de-la-roulette/">Règles de la roulette</a><a class="mnav-sub" href="/roulette/strategies-roulette/">Stratégies de roulette</a></details><details class="mnav-group"><summary class="mnav-link">Poker</summary>
+      <a class="mnav-sub" href="/poker/">Tout voir</a><a class="mnav-sub" href="/poker/texas-holdem/">Texas Hold'em</a><a class="mnav-sub" href="/poker/heads-up/">Heads-up Hold'em</a><a class="mnav-sub" href="/poker/five-card-draw/">Poker 5 cartes</a><a class="mnav-sub" href="/poker/video-poker/">Vidéo poker</a><a class="mnav-sub" href="/tuto/regles-texas-holdem/">Règles du Texas Hold'em</a><a class="mnav-sub" href="/tuto/classement-mains-poker/">Classement des mains</a></details><a class="mnav-link" href="/tableau/">Tableau</a><a class="mnav-link active" href="/blog/">Blog</a>
+    <div class="mnav-auth"><button class="btn btn-ghost" type="button" data-auth="login">Connexion</button><button class="btn btn-primary" type="button" data-auth="signup">Inscription</button></div>
+  </nav>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<nav class="crumbs container" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Jeu Mines</li></ol></nav>
+<main id="contenu" tabindex="-1">
+<section class="page-hero post-hero">
+  <div class="container">
+    <div class="row"><span class="badge">Jeux de casino</span><span class="badge">Probabilités</span></div>
+    <h1>Jeu Mines casino : les <span class="accent">probabilités</span> case par case</h1>
+    <p class="lead">Une grille, des diamants, quelques mines cachées, et un bouton « encaisser » qui te nargue à chaque clic. Le jeu Mines ressemble au démineur de ton enfance, en version argent réel. Bonne nouvelle : c'est l'un des rares jeux de casino dont tu peux calculer toutes les probabilités avec un simple crayon. On le fait ensemble.</p>
+    <div class="byline"><img class="avatar" src="/assets/img/avatar-tuto-blackjack.webp" alt="" width="38" height="38" decoding="async"><span>Par <a href="/a-propos/#qui"><b>Tuto Blackjack</b></a></span><span>·</span><span>Publié le <time datetime="2026-12-09">9 décembre 2026</time></span><span>·</span><span>10 min de lecture</span></div>
+    <figure class="hero-figure post-cover">
+      <picture><source type="image/avif" srcset="/assets/img/photos/opt/mines-casino-480.avif 480w, /assets/img/photos/opt/mines-casino-800.avif 800w, /assets/img/photos/opt/mines-casino-1200.avif 1200w, /assets/img/photos/opt/mines-casino-1600.avif 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><source type="image/webp" srcset="/assets/img/photos/opt/mines-casino-480.webp 480w, /assets/img/photos/opt/mines-casino-800.webp 800w, /assets/img/photos/opt/mines-casino-1200.webp 1200w, /assets/img/photos/opt/mines-casino-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><img src="/assets/img/photos/mines-casino.jpg" alt="Tablette posée sur une table de casino bleu nuit affichant une grille de 5 par 5 cases, avec quelques diamants découverts et des jetons à côté" width="1600" height="900" fetchpriority="high" decoding="async"></picture>
+    </figure>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container article-layout">
+    <article class="prose">
+      <div class="answer"><b>La réponse</b><span>Au <strong>jeu Mines</strong>, tu choisis combien de mines cacher dans une grille de 25 cases, puis tu ouvres les cases une à une. Chaque case sûre augmente ton multiplicateur ; une mine te fait tout perdre. Avec 3 mines, tu as 88 % de chances de passer la première case, mais moins d'une chance sur deux de passer les cinq premières. Le multiplicateur est calculé pour que le casino garde son avantage : Spribe annonce un <strong>RTP de 97 %</strong>, quel que soit le moment où tu encaisses.</span></div>
+
+      <nav class="toc" aria-label="Sommaire">
+        <h2>Sommaire</h2>
+        <ol>
+          <li><a href="#regles">Comment jouer au jeu Mines ?</a></li>
+          <li><a href="#calcul">Comment calculer ses chances au Mines ?</a></li>
+          <li><a href="#tableau">Tableau des probabilités selon le nombre de mines</a></li>
+          <li><a href="#multiplicateur">D'où vient le multiplicateur, et quel est le RTP ?</a></li>
+          <li><a href="#combien">Combien de mines choisir ?</a></li>
+          <li><a href="#strategie">Stratégie Mines : les idées reçues</a></li>
+          <li><a href="#fiable">Le jeu Mines est-il truqué ?</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="regles">Comment jouer au jeu Mines ?</h2>
+      <p>Mines est un jeu instantané, très répandu sur les casinos crypto et chez plusieurs éditeurs, dont Spribe. La version la plus courante utilise une grille de 5 × 5, soit 25 cases. Une partie se déroule ainsi :</p>
+      <ol>
+        <li><strong>Choisis ta mise.</strong></li>
+        <li><strong>Choisis le nombre de mines</strong> cachées dans la grille. Plus il y en a, plus chaque case ouverte rapporte, et plus tu risques de sauter.</li>
+        <li><strong>Ouvre une case.</strong> Si c'est un diamant (ou une étoile, selon le jeu), ton multiplicateur augmente. Si c'est une mine, la partie s'arrête et ta mise est perdue.</li>
+        <li><strong>Décide</strong> : encaisser tout de suite ce que tu as gagné, ou ouvrir une case de plus.</li>
+        <li><strong>Recommence</strong> jusqu'à encaisser, sauter sur une mine ou ouvrir toutes les cases sûres.</li>
+      </ol>
+      <p>Spribe décrit son Mines comme une grille à « balayer » pour découvrir des étoiles en évitant les mines, avec un encaissement possible après chaque coup réussi et un mode automatique.</p>
+      <p>Ce qui rend le jeu si accrocheur, c'est la décision répétée. À chaque clic, tu as l'impression de piloter ton risque. C'est vrai pour la taille de tes résultats. C'est faux pour l'avantage du casino, comme on va le voir.</p>
+
+      <h2 id="calcul">Comment calculer ses chances au Mines ?</h2>
+      <p>Le calcul est le même que pour tirer des boules dans une urne. Prenons <strong>3 mines</strong> dans 25 cases, donc 22 cases sûres.</p>
+      <ul>
+        <li><strong>1re case</strong> : 22 cases sûres sur 25, soit 88 %.</li>
+        <li><strong>2e case</strong> : il reste 21 cases sûres sur 24 cases fermées, soit 87,5 %. La probabilité de passer les deux premières vaut 88 % × 87,5 % = <strong>77 %</strong>.</li>
+        <li><strong>3e case</strong> : 20 sur 23, soit environ 87 %. Cumulé : <strong>67 %</strong>.</li>
+        <li><strong>4e case</strong> : 19 sur 22. Cumulé : environ 58 %.</li>
+        <li><strong>5e case</strong> : 18 sur 21. Cumulé : <strong>49,6 %</strong>.</li>
+      </ul>
+      <p>Chaque case prise isolément semble très sûre (autour de 86 à 88 %). Mais les risques se multiplient. Avec seulement 3 mines, tu sautes déjà plus d'une fois sur deux avant d'ouvrir ta cinquième case. C'est le piège psychologique du jeu : chaque clic paraît raisonnable, la série ne l'est pas.</p>
+      <p>La formule générale, pour <em>m</em> mines et <em>k</em> cases ouvertes, consiste à multiplier les fractions : (25 − <em>m</em>) / 25, puis (24 − <em>m</em>) / 24, et ainsi de suite, <em>k</em> fois. C'est un calcul de combinaisons, le même qu'au <a href="/blog/keno/">keno</a>.</p>
+
+      <h2 id="tableau">Tableau des probabilités selon le nombre de mines</h2>
+      <p>Voici la probabilité de survivre après <em>k</em> cases ouvertes, calculée pour une grille de 25 cases :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Mines</th><th scope="col">1 case</th><th scope="col">2 cases</th><th scope="col">3 cases</th><th scope="col">5 cases</th><th scope="col">10 cases</th></tr></thead>
+          <tbody>
+            <tr><td>1 mine</td><td>96,0 %</td><td>92,0 %</td><td>88,0 %</td><td>80,0 %</td><td>60,0 %</td></tr>
+            <tr><td>3 mines</td><td>88,0 %</td><td>77,0 %</td><td>67,0 %</td><td>49,6 %</td><td>19,8 %</td></tr>
+            <tr><td>5 mines</td><td>80,0 %</td><td>63,3 %</td><td>49,6 %</td><td>29,2 %</td><td>5,7 %</td></tr>
+            <tr><td>10 mines</td><td>60,0 %</td><td>35,0 %</td><td>19,8 %</td><td>5,7 %</td><td>0,09 %</td></tr>
+            <tr><td>24 mines</td><td>4,0 %</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Petite curiosité mathématique : ouvrir 5 cases avec 3 mines a exactement la même probabilité (49,6 %) qu'ouvrir 3 cases avec 5 mines. Dans les deux cas, la question est la même : un groupe de 3 cases et un groupe de 5 cases placés au hasard dans la grille ne doivent pas se chevaucher. Peu importe lequel des deux groupes représente les mines.</p>
+      <p>Ce tableau te montre ce que le jeu ne t'affiche jamais : la probabilité réelle de toucher le multiplicateur que tu vises. Garde-le en tête la prochaine fois qu'un x17 te fait de l'œil avec 5 mines et 10 cases : il ne tombe qu'environ <strong>une partie sur 18</strong>.</p>
+
+      <div class="bonus-side bonus-cta">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="inline-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+
+      <h2 id="multiplicateur">D'où vient le multiplicateur, et quel est le RTP ?</h2>
+      <p>Dans un jeu équitable, un pari qui réussit une fois sur deux paierait x2. Un pari qui réussit une fois sur dix paierait x10. Le multiplicateur « juste » est donc simplement l'inverse de la probabilité. Le casino, lui, applique une retenue : il multiplie ce chiffre par son RTP.</p>
+      <p><strong>Multiplicateur affiché = RTP ÷ probabilité de survie</strong></p>
+      <p>Avec un RTP de 97 %, voici ce que ça donne :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Situation</th><th scope="col">Probabilité de survie</th><th scope="col">Multiplicateur équitable</th><th scope="col">Multiplicateur à 97 %</th></tr></thead>
+          <tbody>
+            <tr><td>3 mines, 1 case</td><td>88,0 %</td><td>x1,14</td><td>x1,10</td></tr>
+            <tr><td>3 mines, 5 cases</td><td>49,6 %</td><td>x2,02</td><td>x1,96</td></tr>
+            <tr><td>3 mines, 10 cases</td><td>19,8 %</td><td>x5,06</td><td>x4,90</td></tr>
+            <tr><td>5 mines, 5 cases</td><td>29,2 %</td><td>x3,43</td><td>x3,32</td></tr>
+            <tr><td>5 mines, 10 cases</td><td>5,7 %</td><td>x17,69</td><td>x17,16</td></tr>
+            <tr><td>10 mines, 5 cases</td><td>5,7 %</td><td>x17,69</td><td>x17,16</td></tr>
+            <tr><td>24 mines, 1 case</td><td>4,0 %</td><td>x25</td><td>x24,25</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Spribe annonce justement un RTP de 97 % pour son Mines, avec un gain maximal de x5 044 291. Ce chiffre n'a rien de mystérieux : avec 12 mines, il existe 5 200 300 façons de placer les 13 cases sûres dans la grille. Les ouvrir toutes a donc une chance sur 5 200 300, et 5 200 300 × 0,97 donne exactement 5 044 291. C'est la preuve que la règle « RTP ÷ probabilité » s'applique jusqu'au bout.</p>
+      <h3>Ce que ça implique pour toi</h3>
+      <p>Comme chaque multiplicateur vaut 97 % du multiplicateur équitable, <strong>ton retour moyen est de 97 % quel que soit ton choix</strong> : 1 mine ou 24, 1 case ou 10, encaisser tôt ou tard. Sur 100 € misés au total, tu perds en moyenne 3 €. Le nombre de mines et de cases change seulement la fréquence et la taille de tes gains.</p>
+      <p>Attention : d'autres éditeurs et les jeux « maison » des casinos crypto peuvent appliquer un autre RTP. Le chiffre affiché dans l'aide du jeu, sur le site où tu joues, est le seul qui compte. Pour comparer avec les autres jeux du casino, lis notre article sur <a href="/blog/avantage-de-la-maison/">l'avantage de la maison</a>.</p>
+
+      <h2 id="combien">Combien de mines choisir ?</h2>
+      <p>Puisque le RTP ne bouge pas, la question n'est pas « quel réglage gagne », mais « quel style de résultats ton budget supporte ». Trois profils :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Réglage</th><th scope="col">Ce que tu vis</th><th scope="col">Pour qui ?</th></tr></thead>
+          <tbody>
+            <tr><td>1 à 3 mines, peu de cases</td><td>Gains fréquents et petits, pertes rares mais totales</td><td>Budget serré, sessions longues</td></tr>
+            <tr><td>5 à 10 mines</td><td>Une partie sur deux ou plus perdue dès les premières cases, gains plus gros</td><td>Budget confortable, tolérance aux séries de pertes</td></tr>
+            <tr><td>20 mines et plus</td><td>Pertes presque systématiques, rares coups énormes</td><td>Aucun profil raisonnable : c'est une loterie</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Un exemple concret. Tu as 50 € de budget et tu mises 1 € par partie avec 3 mines, en encaissant après 2 cases (x1,26 environ). Tu gagnes 77 % du temps, 0,26 € à chaque fois, et tu perds 1 € les 23 % restants. Sur 100 parties, tu mises 100 € et tu perds en moyenne 3 €. Les séries de 3 ou 4 pertes d'affilée restent possibles, et elles effacent une dizaine de gains d'un coup. La bonne taille de mise se décide avant de jouer : notre tuto sur la <a href="/tuto/gestion-de-bankroll/">gestion de bankroll</a> t'explique comment la fixer.</p>
+
+      <h2 id="strategie">Stratégie Mines : les idées reçues</h2>
+      <h3>« Il y a des cases plus sûres que d'autres »</h3>
+      <p>Non. Dans un jeu honnête, les mines sont placées au hasard au début de la partie. Les coins, le centre, ta « case porte-bonheur » : toutes ont la même probabilité de cacher une mine. Les vidéos qui montrent des « schémas gagnants » montrent seulement des parties qui ont bien tourné.</p>
+      <h3>« Après plusieurs pertes, je vais gagner »</h3>
+      <p>Non plus. Chaque partie est tirée indépendamment de la précédente. Croire le contraire, c'est <a href="/blog/erreur-du-joueur/">l'erreur du joueur</a>, la plus coûteuse des illusions au casino.</p>
+      <h3>« Doubler ma mise après une perte »</h3>
+      <p>C'est la martingale. Avec 3 mines et 5 cases, tu perds une partie sur deux : une série de six pertes arrive bien plus souvent qu'on ne le croit, et après elle, ta mise suivante vaut 64 fois ta mise de départ. Notre article sur la <a href="/blog/martingale/">martingale et les systèmes de mise</a> montre pourquoi aucun système ne bat un RTP inférieur à 100 %.</p>
+      <h3>Les « bots » et « signaux » Mines</h3>
+      <p>Comme pour l'avion d'Aviator, des applications et des groupes prétendent révéler l'emplacement des mines. C'est impossible dans un jeu provably fair, où la position des mines dépend d'une graine secrète que le casino ne révèle qu'après coup. Ces offres sont des arnaques : ne paie rien, ne donne jamais tes identifiants.</p>
+
+      <h2 id="fiable">Le jeu Mines est-il truqué ?</h2>
+      <p>Sur la plupart des casinos crypto, Mines est « provably fair ». Avant la partie, le casino publie l'empreinte d'une graine secrète. Après la partie, il révèle la graine, et tu peux recalculer toi-même la position des mines pour vérifier qu'elle n'a pas été déplacée pendant que tu cliquais. Notre guide <a href="/blog/provably-fair/">provably fair</a> détaille la méthode avec un exemple.</p>
+      <p>Cette vérification prouve l'honnêteté du tirage, pas celle du casino. Elle ne garantit ni le paiement de tes gains, ni la présence d'une licence sérieuse. Avant de t'inscrire, vérifie l'exploitant et la licence, comme on l'explique dans notre guide du <a href="/blog/casino-en-ligne-fiable/">casino en ligne fiable</a>, et <strong>vérifie la loi de ton pays</strong>. Les jeux « Originals » de casinos comme <a href="/casinos/stake/">Stake</a> ou <a href="/casinos/bc-game/">BC.Game</a> sont présentés dans nos fiches.</p>
+      <p>Dernier point : Mines est rapide et sans fin naturelle. Il n'y a ni dernier tour, ni fermeture de table. Fixe un nombre de parties et une limite de perte avant de commencer, et va voir notre page <a href="/jeu-responsable/">jeu responsable</a> si tu as du mal à t'arrêter.</p>
+
+      <div class="callout"><b>À retenir</b><span>Au Mines, tu choisis ton risque, pas ton avantage. Le multiplicateur est calculé pour que le casino garde sa part (3 % à 97 % de RTP), quel que soit le nombre de mines ou de cases ouvertes.</span></div>
+
+      <div class="practice">
+        <div>
+          <p class="practice-title">Entraîne ton sens des probabilités gratuitement</p>
+          <p>Au blackjack aussi, chaque décision se calcule. Avec le tableau de stratégie de base, tu sais quoi faire à chaque main. Teste-le sans risque avec des jetons fictifs.</p>
+        </div>
+        <div class="row">
+          <a class="btn btn-primary btn-lg" href="/jeux/entrainement-strategie/">Lancer l'entraînement</a>
+          <a class="btn btn-ghost btn-lg" href="/jeux/blackjack/">Blackjack gratuit</a>
+        </div>
+      </div>
+
+      <div class="bonus-side bonus-cta">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="inline-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+
+      <aside class="sources" aria-label="Sources">
+        <p class="src-title">Sources</p>
+        <ul>
+          <li>Spribe, <a href="https://spribe.co/games/mines" rel="noopener" target="_blank">fiche officielle de Mines</a> : principe du jeu, encaissement après chaque coup réussi, mode automatique, RTP de 97 %, gain maximal x5 044 291.</li>
+        </ul>
+        <p>Les probabilités et les multiplicateurs sont calculés par nos soins pour une grille de 25 cases (combinaisons). Notre façon de vérifier les chiffres est décrite sur la page <a href="/a-propos/#methode">à propos</a>.</p>
+      </aside>
+
+      <h2 id="faq">Questions fréquentes</h2>
+      <div class="faq">
+        <details open><summary>Comment fonctionne le jeu Mines au casino ?</summary><div class="faq-a">Tu choisis ta mise et le nombre de mines cachées dans une grille, souvent de 25 cases. Tu ouvres les cases une à une : chaque case sûre augmente ton multiplicateur, une mine te fait perdre ta mise. Tu peux encaisser après chaque case réussie.</div></details>
+        <details><summary>Quelle est la probabilité de gagner au Mines ?</summary><div class="faq-a">Elle dépend du nombre de mines et de cases ouvertes. Avec 3 mines sur 25 cases, tu passes la première case 88 % du temps, deux cases 77 % du temps et cinq cases 49,6 % du temps.</div></details>
+        <details><summary>Quel est le RTP du jeu Mines ?</summary><div class="faq-a">Spribe annonce un RTP de 97 % pour son Mines. D'autres versions peuvent avoir un autre RTP : vérifie l'aide du jeu sur le site où tu joues.</div></details>
+        <details><summary>Combien de mines faut-il choisir ?</summary><div class="faq-a">Le RTP reste le même quel que soit le nombre de mines. Peu de mines donnent des gains petits et fréquents, beaucoup de mines des pertes fréquentes et de rares gros gains. Choisis selon ton budget, pas pour gagner plus.</div></details>
+        <details><summary>Existe-t-il une stratégie gagnante au Mines ?</summary><div class="faq-a">Non. Les mines sont placées au hasard, aucune case n'est plus sûre qu'une autre, et chaque multiplicateur intègre l'avantage du casino. Aucune méthode de clic ou de mise ne dépasse le RTP du jeu.</div></details>
+        <details><summary>Les bots qui prédisent les mines fonctionnent-ils ?</summary><div class="faq-a">Non. Dans un jeu provably fair, la position des mines dépend d'une graine secrète révélée seulement après la partie. Les bots et signaux payants sont des arnaques.</div></details>
+        <details><summary>Le jeu Mines est-il truqué ?</summary><div class="faq-a">Les versions provably fair permettent de vérifier après coup que les mines n'ont pas été déplacées. Cela ne remplace pas une licence sérieuse ni ne supprime l'avantage du casino.</div></details>
+      </div>
+    </article>
+
+    <aside aria-label="Pour aller plus loin">
+      ﻿<div class="bonus-side">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="side-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+      <div class="card aside-card">
+        <div class="icon-tile gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div>
+        <h3>Des décisions qui comptent</h3>
+        <p>Au blackjack, la stratégie de base ramène l'avantage du casino à environ 0,5 %.</p>
+        <a class="btn btn-primary btn-sm btn-block" href="/tableau/">Voir le tableau</a>
+      </div>
+      <div class="card aside-list">
+        <h3>À lire ensuite</h3>
+        <ul>
+          <li><a href="/blog/plinko/">Plinko casino</a></li>
+          <li><a href="/blog/jeux-crash/">Jeux crash et Aviator</a></li>
+          <li><a href="/blog/provably-fair/">Provably fair</a></li>
+          <li><a href="/blog/jeux-de-hasard/">Jeux de hasard</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section bg-alt">
+  <div class="container">
+    <div class="section-head"><h2>Continue ta <span class="accent">lecture</span></h2></div>
+    <div class="grid g3">
+      <a class="card post-card" href="/blog/jeux-de-hasard/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/jeux-de-hasard-480.avif 480w, /assets/img/photos/opt/jeux-de-hasard-800.avif 800w, /assets/img/photos/opt/jeux-de-hasard-1200.avif 1200w, /assets/img/photos/opt/jeux-de-hasard-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/jeux-de-hasard-480.webp 480w, /assets/img/photos/opt/jeux-de-hasard-800.webp 800w, /assets/img/photos/opt/jeux-de-hasard-1200.webp 1200w, /assets/img/photos/opt/jeux-de-hasard-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/jeux-de-hasard.jpg" alt="Deux dés en plein roulement sur un tapis de jeu bleu nuit, à côté de jetons de casino et d'une bille de roulette" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Comprendre</span></div>
+        <h3>Jeux de hasard</h3><p>Ce qui relève de la chance, et ce que tu contrôles.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/blog/erreur-du-joueur/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/erreur-du-joueur-480.avif 480w, /assets/img/photos/opt/erreur-du-joueur-800.avif 800w, /assets/img/photos/opt/erreur-du-joueur-1200.avif 1200w, /assets/img/photos/opt/erreur-du-joueur-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/erreur-du-joueur-480.webp 480w, /assets/img/photos/opt/erreur-du-joueur-800.webp 800w, /assets/img/photos/opt/erreur-du-joueur-1200.webp 1200w, /assets/img/photos/opt/erreur-du-joueur-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/erreur-du-joueur.jpg" alt="Écran d'affichage des derniers numéros d'une roulette montrant une longue série de numéros noirs, roue floue en arrière-plan dans une lumière bleu nuit" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Comprendre</span></div>
+        <h3>L'erreur du joueur</h3><p>Pourquoi le hasard n'a pas de mémoire.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/casinos/stake/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/stake-lobby-casino-480.avif 480w, /assets/img/photos/opt/stake-lobby-casino-800.avif 800w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/stake-lobby-casino-480.webp 480w, /assets/img/photos/opt/stake-lobby-casino-800.webp 800w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/stake-lobby-casino.jpg" alt="Lobby du casino Stake avec les tuiles de jeux : Dice des Stake Originals, machines à sous et roulette en direct" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge gold">Avis</span></div>
+        <h3>Stake : notre test complet</h3><p>Licence, dépôts crypto et jeux Originals.</p><span class="more">Lire</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="f-brand">
+      <a class="logo" href="/"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+      <p>Le site pour apprendre le blackjack et le poker gratuitement : tutos, tableau de stratégie de base et jeux d'entraînement.</p>
+      <p class="f-18"><span class="pill-18">18+</span> Les jeux d'argent comportent des risques : endettement, dépendance. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays ou lis notre page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+    </div>
+    <div><p class="f-title">Apprendre</p><ul><li><a href="/tuto/">Tous les tutos</a></li><li><a href="/tableau/">Tableau de stratégie</a></li><li><a href="/tuto/regles-du-blackjack/">Règles du blackjack</a></li><li><a href="/tuto/compter-les-cartes/">Compter les cartes</a></li><li><a href="/blog/">Blog</a></li></ul></div><div><p class="f-title">Jouer gratuitement</p><ul><li><a href="/jeux/">Jeux de blackjack</a></li><li><a href="/jeux/blackjack/">Blackjack gratuit</a></li><li><a href="/roulette/">Roulette gratuite</a></li><li><a href="/poker/">Poker contre des bots</a></li><li><a href="/poker/texas-holdem/">Texas Hold'em gratuit</a></li></ul></div><div><p class="f-title">Tuto Blackjack</p><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/bonus/">Bonus</a></li><li><a href="/jeu-responsable/">Jeu responsable</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Tuto Blackjack</span><span>Site éducatif indépendant. Contient des liens affiliés.</span></div>
+</footer>
+</div>
+<div class="modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Fermer">×</button>
+    <div class="modal-head"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><h2 id="auth-title">Crée ton compte</h2><p id="auth-sub">Sauvegarde tes scores, ta progression et tes jetons fictifs.</p></div>
+    <div class="auth-providers">
+      <button class="btn btn-provider" type="button" data-provider="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Continuer avec Google</button>
+      <button class="btn btn-provider btn-discord" type="button" data-provider="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.3 20.3 0 0 0 .1 18a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.8 19.8 0 0 0 6-3c.5-5.4-.9-10-3.6-13.6zM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Continuer avec Discord</button>
+    </div>
+    <div class="sep"><span>ou par email</span></div>
+    <form class="auth-form" id="auth-form" novalidate>
+      <label class="field"><span>Adresse email</span><input class="input" type="email" name="email" autocomplete="email" placeholder="toi@exemple.fr" required></label>
+      <button class="btn btn-primary btn-block" type="submit">Recevoir mon lien de connexion</button>
+      <p class="form-note">Pas de mot de passe : on t'envoie un lien magique. En continuant, tu confirmes avoir 18 ans ou plus et acceptes la <a href="/confidentialite/">politique de confidentialité</a>.</p>
+    </form>
+    <p class="auth-switch" id="auth-switch"></p>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="/assets/js/site-CMUKLJRM.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "Tuto Blackjack",
+  "short_name": "Tuto Blackjack",
+  "description": "Apprends le blackjack et le poker gratuitement : tutos, tableau de stratégie et jeux.",
+  "lang": "fr",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070d1c",
+  "theme_color": "#070d1c",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/assets/img/logo-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

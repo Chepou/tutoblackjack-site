@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Stratégie roulette : Martingale et autres systèmes testés</title>
+  <meta name="description" content="Stratégie roulette : Martingale, d'Alembert, Fibonacci, Paroli et James Bond testées sur 200 000 sessions simulées. Ce qu'elles font vraiment à ta bankroll.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://tutoblackjack.com/roulette/strategies-roulette/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tuto Blackjack">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Stratégie roulette : Martingale et autres systèmes testés">
+  <meta property="og:description" content="Stratégie roulette : Martingale, d'Alembert, Fibonacci, Paroli et James Bond testées sur 200 000 sessions simulées. Ce qu'elles font vraiment à ta bankroll.">
+  <meta property="og:url" content="https://tutoblackjack.com/roulette/strategies-roulette/">
+  <meta property="og:image" content="https://tutoblackjack.com/assets/img/photos/strategies-roulette.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Piles de jetons bleus de hauteur croissante et carnet de notes sur une table de casino, roue de roulette en arrière-plan">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stratégie roulette : Martingale et autres systèmes testés">
+  <meta name="twitter:description" content="Stratégie roulette : Martingale, d'Alembert, Fibonacci, Paroli et James Bond testées sur 200 000 sessions simulées. Ce qu'elles font vraiment à ta bankroll.">
+  <meta name="twitter:image" content="https://tutoblackjack.com/assets/img/photos/strategies-roulette.jpg">
+  <meta name="theme-color" content="#070d1c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/img/photos/strategies-roulette.jpg" imagesrcset="/assets/img/photos/opt/strategies-roulette-480.avif 480w, /assets/img/photos/opt/strategies-roulette-800.avif 800w, /assets/img/photos/opt/strategies-roulette-1200.avif 1200w, /assets/img/photos/opt/strategies-roulette-1600.avif 1600w" imagesizes="(max-width: 1240px) 100vw, 1200px" type="image/avif" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/site-IB3BT3X7.css">
+  <link rel="stylesheet" href="/assets/css/tuto-YXPL7REJ.css">
+  <link rel="stylesheet" href="/assets/css/roulette-OONJG7UX.css">
+  <link rel="modulepreload" href="/assets/js/chunks/chunk-FKJCXGJV.js">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tutoblackjack.com/#org","name":"Tuto Blackjack","url":"https://tutoblackjack.com/","description":"Site éducatif gratuit sur le blackjack, la roulette, le poker et les casinos en ligne : règles, tableau de stratégie de base, guides, avis de casinos et jeux d'entraînement avec jetons fictifs.","logo":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/logo-512.png","width":512,"height":512},"publishingPrinciples":"https://tutoblackjack.com/a-propos/","knowsAbout":["Blackjack","Stratégie de base","Comptage de cartes","Roulette","Texas hold'em","Casino en ligne","Bonus de casino","Machines à sous","Baccarat","Licences de jeux d'argent","Jeu responsable"]},{"@type":"WebSite","@id":"https://tutoblackjack.com/#website","url":"https://tutoblackjack.com/","name":"Tuto Blackjack","alternateName":"TutoBlackjack","inLanguage":"fr","publisher":{"@id":"https://tutoblackjack.com/#org"}},{"@type":"WebPage","@id":"https://tutoblackjack.com/roulette/strategies-roulette/#webpage","url":"https://tutoblackjack.com/roulette/strategies-roulette/","name":"Stratégie roulette : Martingale et autres systèmes testés","description":"Stratégie roulette : Martingale, d'Alembert, Fibonacci, Paroli et James Bond testées sur 200 000 sessions simulées. Ce qu'elles font vraiment à ta bankroll.","inLanguage":"fr","isPartOf":{"@id":"https://tutoblackjack.com/#website"},"breadcrumb":{"@id":"https://tutoblackjack.com/roulette/strategies-roulette/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/photos/strategies-roulette.jpg","width":1600,"height":900},"datePublished":"2026-12-07","dateModified":"2026-12-07"},{"@type":"BreadcrumbList","@id":"https://tutoblackjack.com/roulette/strategies-roulette/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://tutoblackjack.com/"},{"@type":"ListItem","position":2,"name":"Roulette","item":"https://tutoblackjack.com/roulette/"},{"@type":"ListItem","position":3,"name":"Stratégies de roulette","item":"https://tutoblackjack.com/roulette/strategies-roulette/"}]},{"@type":"Article","headline":"Stratégie roulette : Martingale, Fibonacci et la vérité en chiffres","description":"Martingale, d'Alembert, Fibonacci, Paroli et James Bond expliquées et testées par simulation : aucune ne bat l'avantage de la maison, voici ce qu'elles changent vraiment.","image":"https://tutoblackjack.com/assets/img/photos/strategies-roulette.jpg","datePublished":"2026-12-07T09:00:00+01:00","dateModified":"2026-12-07T09:00:00+01:00","inLanguage":"fr","author":{"@id":"https://tutoblackjack.com/#org"},"publisher":{"@id":"https://tutoblackjack.com/#org"},"mainEntityOfPage":{"@id":"https://tutoblackjack.com/roulette/strategies-roulette/#webpage"},"@id":"https://tutoblackjack.com/roulette/strategies-roulette/#article"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Existe-t-il une stratégie gagnante à la roulette ?","acceptedAnswer":{"@type":"Answer","text":"Non. Chaque coup est indépendant et chaque mise perd en moyenne 2,70 % à la roulette européenne. Une progression change la façon dont tes gains et tes pertes se répartissent, jamais leur moyenne."}},{"@type":"Question","name":"La Martingale fonctionne-t-elle ?","acceptedAnswer":{"@type":"Answer","text":"Elle gagne souvent de petites sommes, puis perd d'un coup une grosse partie de la bankroll. Dans notre simulation, elle atteint son objectif de +100 dans 88,7 % des sessions mais perd la bankroll dans 11,2 % des cas, pour un résultat moyen négatif."}},{"@type":"Question","name":"Quelle est la stratégie la moins risquée à la roulette ?","acceptedAnswer":{"@type":"Answer","text":"Miser une petite somme fixe, sur une roulette à un seul zéro, avec un budget et une durée décidés à l'avance. C'est la façon de jouer qui expose le moins ta bankroll aux grosses pertes, même si elle ne change pas l'avantage du casino."}},{"@type":"Question","name":"Peut-on prédire le prochain numéro en suivant les séries ?","acceptedAnswer":{"@type":"Answer","text":"Non. La roue n'a pas de mémoire : après dix rouges, le noir a toujours 18 chances sur 37. Croire qu'un résultat est dû après une série est une erreur connue sous le nom de sophisme du joueur."}},{"@type":"Question","name":"Combien vais-je perdre en moyenne à la roulette ?","acceptedAnswer":{"@type":"Answer","text":"Multiplie le total que tu mises par 2,70 % (roulette européenne) ou 5,26 % (américaine). À 10 € par coup pendant 100 coups, tu mises 1 000 € et tu perds en moyenne 27 € sur une roue à un seul zéro."}}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="/" aria-label="Tuto Blackjack, accueil"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+    <nav class="nav" aria-label="Navigation principale"><ul><li><a class="nav-link" href="/">Accueil</a></li><li class="has-sub"><a class="nav-link" href="/bonus/" aria-haspopup="true">Bonus<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Bonus</p><ul><li><a href="/bonus/bonus-casino-en-ligne/"><b>Bonus casino en ligne 2027</b><span>Types, wager et comparatif</span></a></li><li><a href="/bonus/bonus-casino-gratuit/"><b>Bonus casino gratuit</b><span>Ce qui est vraiment offert</span></a></li><li><a href="/bonus/casino-en-ligne/"><b>Casino en ligne 2027</b><span>Bien choisir un site sûr</span></a></li><li><a href="/bonus/bonus-sans-depot/"><b>Bonus sans dépôt</b><span>Jouer sans rien déposer</span></a></li><li><a href="/bonus/free-spins/"><b>Free spins</b><span>Les tours gratuits expliqués</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Guides</p><ul><li><a href="/bonus/bonus-de-bienvenue/"><b>Bonus de bienvenue</b><span>Le premier dépôt doublé</span></a></li><li><a href="/bonus/bonus-blackjack/"><b>Bonus blackjack</b><span>Wager et jeux exclus</span></a></li><li><a href="/bonus/cashback-casino/"><b>Cashback casino</b><span>Une part des pertes rendue</span></a></li><li><a href="/casinos/"><b>Comparateur casinos</b><span>Avis sur les grandes marques</span></a></li></ul></div></div><a class="sub-all" href="/bonus/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/jeux/" aria-haspopup="true">Blackjack<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/jeux/blackjack/"><b>Blackjack gratuit</b><span>Une vraie table, jetons fictifs</span></a></li><li><a href="/jeux/entrainement-strategie/"><b>Entraînement éclair</b><span>La bonne décision en 5 secondes</span></a></li><li><a href="/jeux/quiz-blackjack/"><b>Quiz blackjack</b><span>20 questions pour tester tes bases</span></a></li><li><a href="/jeux/compteur-de-cartes/"><b>Compteur de cartes</b><span>Entraîne ton compte Hi-Lo</span></a></li><li><a href="/jeux/total-eclair/"><b>Total éclair</b><span>Calcule la valeur des mains, vite</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-du-blackjack/"><b>Règles du blackjack</b><span>Le guide complet, en 11 min de lecture</span></a></li><li><a href="/tuto/mains-dures-et-souples/"><b>Mains dures et souples</b><span>Compter une main avec un As</span></a></li><li><a href="/tuto/compter-les-cartes/"><b>Compter les cartes</b><span>La méthode Hi-Lo expliquée</span></a></li><li><a href="/tuto/gestion-de-bankroll/"><b>Gestion de bankroll</b><span>Fixer ses mises et ses limites</span></a></li><li><a href="/tuto/variantes-du-blackjack/"><b>Variantes du blackjack</b><span>Européen, américain, live…</span></a></li></ul></div></div><a class="sub-all" href="/jeux/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link active" href="/roulette/" aria-current="page" aria-haspopup="true">Roulette<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/roulette/roulette-europeenne/"><b>Roulette européenne</b><span>Une vraie roue, jetons fictifs</span></a></li><li><a href="/roulette/roulette-americaine/"><b>Roulette américaine</b><span>Avec le double zéro</span></a></li><li><a href="/roulette/quiz-mises/"><b>Quiz des mises</b><span>Combien paie chaque mise ?</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/roulette/regles-de-la-roulette/"><b>Règles de la roulette</b><span>Mises, gains et déroulé d'un tour</span></a></li><li><a href="/roulette/strategies-roulette/"><b>Stratégies de roulette</b><span>Martingale, d'Alembert : la vérité</span></a></li></ul></div></div><a class="sub-all" href="/roulette/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/poker/" aria-haspopup="true">Poker<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/poker/texas-holdem/"><b>Texas Hold'em</b><span>Table de 6 contre 5 bots</span></a></li><li><a href="/poker/heads-up/"><b>Heads-up Hold'em</b><span>Un contre un face à un bot</span></a></li><li><a href="/poker/five-card-draw/"><b>Poker 5 cartes</b><span>Le poker fermé classique</span></a></li><li><a href="/poker/video-poker/"><b>Vidéo poker</b><span>Jacks or Better en solo</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-texas-holdem/"><b>Règles du Texas Hold'em</b><span>La variante de poker la plus répandue</span></a></li><li><a href="/tuto/classement-mains-poker/"><b>Classement des mains</b><span>De la quinte flush royale à la carte haute</span></a></li></ul></div></div><a class="sub-all" href="/poker/">Tout voir</a></div></li><li><a class="nav-link" href="/tableau/">Tableau</a></li><li><a class="nav-link" href="/blog/">Blog</a></li></ul></nav>
+    <div class="topbar-right" id="account">
+      <button class="btn btn-ghost btn-sm" type="button" data-auth="login">Connexion</button>
+      <button class="btn btn-primary btn-sm" type="button" data-auth="signup">Inscription</button>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-controls="mnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Navigation mobile"><a class="mnav-link" href="/">Accueil</a><details class="mnav-group"><summary class="mnav-link">Bonus</summary>
+      <a class="mnav-sub" href="/bonus/">Tout voir</a><a class="mnav-sub" href="/bonus/bonus-casino-en-ligne/">Bonus casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-casino-gratuit/">Bonus casino gratuit</a><a class="mnav-sub" href="/bonus/casino-en-ligne/">Casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-sans-depot/">Bonus sans dépôt</a><a class="mnav-sub" href="/bonus/free-spins/">Free spins</a><a class="mnav-sub" href="/bonus/bonus-de-bienvenue/">Bonus de bienvenue</a><a class="mnav-sub" href="/bonus/bonus-blackjack/">Bonus blackjack</a><a class="mnav-sub" href="/bonus/cashback-casino/">Cashback casino</a><a class="mnav-sub" href="/casinos/">Comparateur casinos</a></details><details class="mnav-group"><summary class="mnav-link">Blackjack</summary>
+      <a class="mnav-sub" href="/jeux/">Tout voir</a><a class="mnav-sub" href="/jeux/blackjack/">Blackjack gratuit</a><a class="mnav-sub" href="/jeux/entrainement-strategie/">Entraînement éclair</a><a class="mnav-sub" href="/jeux/quiz-blackjack/">Quiz blackjack</a><a class="mnav-sub" href="/jeux/compteur-de-cartes/">Compteur de cartes</a><a class="mnav-sub" href="/jeux/total-eclair/">Total éclair</a><a class="mnav-sub" href="/tuto/regles-du-blackjack/">Règles du blackjack</a><a class="mnav-sub" href="/tuto/mains-dures-et-souples/">Mains dures et souples</a><a class="mnav-sub" href="/tuto/compter-les-cartes/">Compter les cartes</a><a class="mnav-sub" href="/tuto/gestion-de-bankroll/">Gestion de bankroll</a><a class="mnav-sub" href="/tuto/variantes-du-blackjack/">Variantes du blackjack</a></details><details class="mnav-group" open><summary class="mnav-link active">Roulette</summary>
+      <a class="mnav-sub" href="/roulette/">Tout voir</a><a class="mnav-sub" href="/roulette/roulette-europeenne/">Roulette européenne</a><a class="mnav-sub" href="/roulette/roulette-americaine/">Roulette américaine</a><a class="mnav-sub" href="/roulette/quiz-mises/">Quiz des mises</a><a class="mnav-sub" href="/roulette/regles-de-la-roulette/">Règles de la roulette</a><a class="mnav-sub" href="/roulette/strategies-roulette/">Stratégies de roulette</a></details><details class="mnav-group"><summary class="mnav-link">Poker</summary>
+      <a class="mnav-sub" href="/poker/">Tout voir</a><a class="mnav-sub" href="/poker/texas-holdem/">Texas Hold'em</a><a class="mnav-sub" href="/poker/heads-up/">Heads-up Hold'em</a><a class="mnav-sub" href="/poker/five-card-draw/">Poker 5 cartes</a><a class="mnav-sub" href="/poker/video-poker/">Vidéo poker</a><a class="mnav-sub" href="/tuto/regles-texas-holdem/">Règles du Texas Hold'em</a><a class="mnav-sub" href="/tuto/classement-mains-poker/">Classement des mains</a></details><a class="mnav-link" href="/tableau/">Tableau</a><a class="mnav-link" href="/blog/">Blog</a>
+    <div class="mnav-auth"><button class="btn btn-ghost" type="button" data-auth="login">Connexion</button><button class="btn btn-primary" type="button" data-auth="signup">Inscription</button></div>
+  </nav>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<nav class="crumbs container" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/roulette/">Roulette</a></li><li aria-current="page">Stratégies de roulette</li></ol></nav>
+<main id="contenu" tabindex="-1">
+<section class="page-hero tuto-hero">
+  <div class="container split">
+    <div>
+      <h1>Stratégie roulette&nbsp;: <span class="accent">la vérité en chiffres</span></h1>
+      <div class="tuto-meta">
+        <span class="badge gold">Intermédiaire</span>
+        <span class="rt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>11 min de lecture</span>
+        <span class="upd">Mis à jour le 7 décembre 2026</span>
+      </div>
+      <p class="lead" style="margin-top:18px">Martingale, d'Alembert, Fibonacci, Paroli, James Bond : on a testé les cinq systèmes les plus connus sur 200 000 sessions simulées. Aucun ne bat le casino. Ce qu'ils font vraiment à ta bankroll, et comment jouer intelligemment malgré tout.</p>
+      <p class="byline"><img class="avatar" src="/assets/img/avatar-tuto-blackjack.webp" alt="" width="38" height="38" decoding="async">Par <a href="/a-propos/#qui">l'équipe Tuto Blackjack</a></p>
+    </div>
+    <figure class="tuto-figure">
+      <picture><source type="image/avif" srcset="/assets/img/photos/opt/strategies-roulette-480.avif 480w, /assets/img/photos/opt/strategies-roulette-800.avif 800w, /assets/img/photos/opt/strategies-roulette-1200.avif 1200w, /assets/img/photos/opt/strategies-roulette-1600.avif 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><source type="image/webp" srcset="/assets/img/photos/opt/strategies-roulette-480.webp 480w, /assets/img/photos/opt/strategies-roulette-800.webp 800w, /assets/img/photos/opt/strategies-roulette-1200.webp 1200w, /assets/img/photos/opt/strategies-roulette-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><img src="/assets/img/photos/strategies-roulette.jpg" alt="Piles de jetons bleus de hauteur croissante et carnet de notes sur une table de casino, roue de roulette en arrière-plan" width="1600" height="900" loading="eager" decoding="async" fetchpriority="high"></picture>
+    </figure>
+  </div>
+</section>
+
+<section class="tuto-body">
+  <div class="container article-layout">
+    <article class="prose">
+      <div class="callout blue en-bref"><span class="ic" aria-hidden="true">i</span><div><p><strong>En bref.</strong> Aucune stratégie de mise ne bat la roulette. Chaque coup est indépendant et chaque mise perd en moyenne 2,70 % sur une roue européenne (5,26 % sur l'américaine). Martingale, d'Alembert, Fibonacci ou Paroli changent la répartition de tes gains et de tes pertes, jamais leur moyenne : sur nos 200 000 sessions simulées, tous perdent environ 2,7 % du total misé.</p></div></div>
+
+      <nav class="toc" aria-label="Sommaire">
+        <p class="toc-title">Sommaire</p>
+        <ol>
+          <li><a href="#verite">Pourquoi aucune stratégie ne bat la roulette</a></li>
+          <li><a href="#martingale">La Martingale</a></li>
+          <li><a href="#dalembert">La d'Alembert</a></li>
+          <li><a href="#fibonacci">La suite de Fibonacci</a></li>
+          <li><a href="#paroli">Le Paroli</a></li>
+          <li><a href="#bond">La stratégie James Bond</a></li>
+          <li><a href="#simulation">Les simulations comparées</a></li>
+          <li><a href="#bankroll">Gérer sa bankroll à la roulette</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ol>
+      </nav>
+
+      <p class="lead-in">Chercher une <strong>stratégie roulette</strong>, c'est tomber sur des dizaines de méthodes « infaillibles ». Elles ont toutes un point commun : elles jouent sur la taille des mises, jamais sur les chances de gagner. Et comme les chances ne bougent pas, le résultat moyen ne bouge pas non plus. Ce guide t'explique chaque système honnêtement, avec des chiffres, pour que tu saches exactement à quoi t'attendre.</p>
+
+      <h2 id="verite">Pourquoi aucune stratégie ne bat la roulette</h2>
+      <p>Deux faits suffisent à comprendre la roulette.</p>
+      <p><strong>Premier fait : chaque coup est indépendant.</strong> La bille ne se souvient pas des tirages précédents. Après cinq, dix ou quinze rouges d'affilée, le noir a toujours exactement 18 chances sur 37 de sortir. Croire le contraire est une erreur si répandue qu'elle porte un nom : le sophisme du joueur. Les tableaux d'affichage des derniers numéros, présents sur toutes les tables, l'entretiennent volontiers.</p>
+      <p><strong>Second fait : chaque mise a un désavantage fixe.</strong> Sur la roulette européenne, toutes les mises perdent en moyenne 2,70 % de leur montant, parce que les paiements ignorent le zéro (le calcul est détaillé dans nos <a href="/roulette/regles-de-la-roulette/">règles de la roulette</a>). Sur la roulette américaine, c'est 5,26 %.</p>
+      <p>Une progression, c'est une règle qui te dit combien miser au coup suivant. Mais si chaque mise perd 2,70 % en moyenne, une suite de mises perd 2,70 % de leur total, quelle que soit la règle qui les a choisies. La seule chose qu'un système peut changer, c'est la <strong>forme</strong> de tes résultats : beaucoup de petits gains et quelques énormes pertes, ou l'inverse. La formule à retenir est simple :</p>
+      <div class="callout"><span class="ic" aria-hidden="true">=</span><div><p><strong>Perte moyenne = total misé × 2,70 %.</strong> Plus un système te fait miser, plus il te coûte en moyenne. Aucun ne peut rendre ce chiffre positif.</p></div></div>
+
+      <h2 id="martingale">La Martingale fonctionne-t-elle ? Doubler après chaque perte</h2>
+      <p>C'est la plus célèbre. Tu mises sur une chance simple, par exemple le rouge. Si tu perds, tu doubles ta mise. Dès que tu gagnes, tu reviens à la mise de départ. L'idée : le premier gain efface toutes les pertes précédentes et rapporte une unité.</p>
+      <p>Sur le papier, c'est imparable. Avec une mise de départ de 10 jetons, voici ce que coûte une série de pertes :</p>
+      <div class="table-wrap">
+        <table class="table rl-sim">
+          <thead><tr><th scope="col">Pertes d'affilée</th><th scope="col">Mise suivante</th><th scope="col">Total déjà perdu</th><th scope="col">Probabilité de la série</th></tr></thead>
+          <tbody>
+            <tr><td>3</td><td>80</td><td>70</td><td>13,5 %</td></tr>
+            <tr><td>5</td><td>320</td><td>310</td><td>3,6 %</td></tr>
+            <tr><td>6</td><td>640</td><td>630</td><td>1,8 %</td></tr>
+            <tr><td>7</td><td>1 280</td><td>1 270</td><td>0,9 %</td></tr>
+            <tr><td>10</td><td>10 240</td><td>10 230</td><td>0,13 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Le problème saute aux yeux : la mise explose. Avec 1 000 jetons, tu ne peux encaisser que six pertes de suite ; la septième mise demanderait 640 jetons alors qu'il ne t'en reste que 370. Une série de sept pertes n'a que 0,9 % de chances d'arriver à un moment donné, mais sur 200 coups, notre simulation montre qu'elle arrive au moins une fois dans <strong>60 % des cas</strong>. Et même avec une bankroll illimitée, la mise maximale de la table bloque la progression bien avant.</p>
+      <p>Résultat : la Martingale gagne très souvent un peu, et perd rarement beaucoup. Elle est même pire que la mise fixe pour ta tranquillité, car chaque perte est un gros choc.</p>
+
+      <h2 id="dalembert">La d'Alembert : monter et descendre d'une unité</h2>
+      <p>Version plus douce de la Martingale : après une perte, tu ajoutes une unité à ta mise ; après un gain, tu en retires une. L'idée repose sur un « équilibre » supposé entre rouges et noirs : si tu as perdu plus souvent, les gains devraient revenir et rapporter plus, puisque ta mise a augmenté.</p>
+      <p>Cet équilibre n'existe pas à court terme. Les écarts entre rouges et noirs ne se compensent pas : ils deviennent seulement petits <strong>en proportion</strong> du nombre de coups. Sur une mauvaise série, la d'Alembert fait grimper les mises lentement mais sûrement. Elle limite la violence des pertes par rapport à la Martingale, au prix d'un total misé plus élevé, donc d'une perte moyenne plus grande.</p>
+
+      <h2 id="fibonacci">La suite de Fibonacci</h2>
+      <p>Tes mises suivent la suite 1, 1, 2, 3, 5, 8, 13, 21, 34… où chaque terme est la somme des deux précédents. Après une perte, tu avances d'un cran ; après un gain, tu recules de deux. Un gain efface ainsi les deux dernières pertes.</p>
+      <p>La progression est moins brutale que le doublement, mais elle reste exponentielle : après dix pertes, tu mises 89 unités, et tu as déjà perdu 143 unités. Elle a exactement le même défaut que la Martingale, avec un décalage dans le temps : beaucoup de sessions légèrement gagnantes, et quelques sessions qui coûtent cher.</p>
+
+      <h2 id="paroli">Le Paroli : laisser courir les gains</h2>
+      <p>Le Paroli inverse la logique : tu doubles ta mise après un <strong>gain</strong>, et tu reviens à la mise de base après une perte ou après trois gains d'affilée. Tu ne risques jamais plus d'une unité de ta poche ; ce sont tes gains qui financent la progression.</p>
+      <p>C'est le système le plus raisonnable pour ta bankroll, car il ne peut pas la faire exploser. Mais il ne change pas l'espérance : trois gains d'affilée sur une chance simple n'arrivent que 11,5 % du temps, et le reste du temps, la petite perte revient. Le Paroli rend tes sessions plus « bosselées », avec de temps en temps un joli coup, rien de plus.</p>
+
+      <h2 id="bond">La stratégie James Bond</h2>
+      <p>Baptisée en référence à James Bond, sans que les romans de Ian Fleming décrivent cette répartition, elle place 200 jetons sur trois mises pour couvrir 25 numéros sur 37 :</p>
+      <ul>
+        <li>140 jetons sur <strong>passe</strong> (19 à 36) ;</li>
+        <li>50 jetons sur le <strong>sixain</strong> 13 à 18 ;</li>
+        <li>10 jetons sur le <strong>zéro</strong>.</li>
+      </ul>
+      <div class="table-wrap">
+        <table class="table rl-sim">
+          <thead><tr><th scope="col">Numéro sorti</th><th scope="col">Probabilité</th><th scope="col">Résultat pour 200 misés</th></tr></thead>
+          <tbody>
+            <tr><td>19 à 36</td><td>18 sur 37 (48,6 %)</td><td>+80</td></tr>
+            <tr><td>13 à 18</td><td>6 sur 37 (16,2 %)</td><td>+100</td></tr>
+            <tr><td>0</td><td>1 sur 37 (2,7 %)</td><td>+160</td></tr>
+            <tr><td>1 à 12</td><td>12 sur 37 (32,4 %)</td><td>−200</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Tu gagnes deux fois sur trois, ce qui donne une impression de contrôle. Mais fais le calcul : (18 × 80 + 6 × 100 + 160 − 12 × 200) ÷ 37 = <strong>−5,41 jetons par coup</strong>, soit exactement 2,70 % des 200 misés. Couvrir beaucoup de numéros augmente la fréquence des gains, pas leur rentabilité.</p>
+
+      <h2 id="simulation">Que donnent 200 000 sessions simulées ?</h2>
+      <p>Pour vérifier tout cela, on a simulé <strong>200 000 sessions</strong> par système sur une roulette européenne. Conditions : bankroll de 1 000 jetons, unité de 10 jetons sur le rouge, mise maximale de 500, arrêt dès que la bankroll atteint 1 100 (objectif +100), après 200 coups ou quand il ne reste plus de quoi miser.</p>
+      <div class="table-wrap">
+        <table class="table rl-sim">
+          <thead><tr><th scope="col">Système</th><th scope="col">Objectif +100 atteint</th><th scope="col">Bankroll perdue</th><th scope="col">Total misé moyen</th><th scope="col">Résultat moyen</th></tr></thead>
+          <tbody>
+            <tr><td>Mise fixe</td><td>35,7 %</td><td>0 %</td><td>1 583</td><td>−43</td></tr>
+            <tr><td>Martingale</td><td>88,7 %</td><td>11,2 %</td><td>822</td><td>−23</td></tr>
+            <tr><td>d'Alembert</td><td>86,3 %</td><td>13,7 %</td><td>1 636</td><td>−44</td></tr>
+            <tr><td>Fibonacci</td><td>85,8 %</td><td>12,0 %</td><td>1 407</td><td>−38</td></tr>
+            <tr><td>Paroli</td><td>61,0 %</td><td>0 %</td><td>1 830</td><td>−49</td></tr>
+          </tbody>
+          <caption>Dans tous les cas, le résultat moyen divisé par le total misé tombe à environ −2,7 %.</caption>
+        </table>
+      </div>
+      <p>Ce tableau résume tout. La Martingale atteint son objectif près de neuf fois sur dix : c'est ce qui la rend si séduisante, et ce que racontent ceux qui la recommandent. Mais une fois sur neuf, elle perd toute la bankroll, et ces désastres effacent largement les petits gains. Son résultat moyen paraît moins mauvais que celui de la mise fixe uniquement parce que les sessions s'arrêtent vite : elle fait moins miser au total. Rapporté à la somme misée, chaque système perd environ <strong>2,7 %</strong>, exactement l'avantage de la maison.</p>
+      <p>Tu peux refaire l'expérience toi-même sur notre <a href="/roulette/roulette-europeenne/">roulette européenne gratuite</a> avec 1 000 jetons fictifs. Sur la <a href="/roulette/roulette-americaine/">roulette américaine</a>, les mêmes systèmes perdent environ 5,3 % de tout ce que tu mises.</p>
+
+      <h2 id="bankroll">Gérer sa bankroll à la roulette</h2>
+      <p>S'il n'existe pas de stratégie gagnante, il existe une bonne façon de jouer : celle qui te permet de profiter du jeu sans mauvaise surprise. Elle tient en cinq règles.</p>
+      <ul class="checklist">
+        <li><span><strong>Choisis une roue à un seul zéro.</strong> C'est la seule décision qui réduit vraiment ce que tu paies : 2,70 % au lieu de 5,26 %, et 1,35 % sur les chances simples si la table applique la règle du partage.</span></li>
+        <li><span><strong>Fixe ton budget avant de jouer.</strong> C'est la somme que tu acceptes de perdre entièrement, comme le prix d'une sortie. Quand elle est épuisée, la session est finie.</span></li>
+        <li><span><strong>Mise petit et fixe.</strong> Une mise de 1 à 2 % de ton budget te laisse 50 à 100 coups et limite les écarts brutaux.</span></li>
+        <li><span><strong>Calcule le coût de ta session.</strong> Mise × nombre de coups × 2,70 %. À 5 € pendant 120 coups, tu mises 600 € et tu dépenses en moyenne 16,20 €. Si ce prix te convient, joue ; sinon, réduis la mise ou la durée.</span></li>
+        <li><span><strong>Ne cours jamais après tes pertes.</strong> Augmenter les mises pour te refaire, c'est appliquer une Martingale sans le savoir, avec les mêmes risques.</span></li>
+      </ul>
+      <p>Tu trouveras une méthode complète pour fixer ces limites dans notre guide de <a href="/tuto/gestion-de-bankroll/">gestion de bankroll</a>. Et si tu cherches un jeu où ta façon de jouer change vraiment le résultat, le blackjack est fait pour toi : avec le <a href="/tableau/">tableau de stratégie de base</a>, l'avantage du casino descend autour de 0,5 %. Pour revoir les paiements de chaque mise, passe par le <a href="/roulette/quiz-mises/">quiz des mises</a>, et retrouve tous nos jeux de roue sur la page <a href="/roulette/">roulette en ligne gratuite</a>.</p>
+
+      <p class="legal-note" style="margin-top:2em">Si tu joues un jour en argent réel : <a href="https://taap.it/zizobet" data-bonus="roulette-strategies" rel="sponsored nofollow noopener" target="_blank">voir l'offre de bienvenue de notre partenaire</a> ou notre page <a href="/bonus/">bonus</a>. 18+ · Jouer comporte des risques : endettement, dépendance. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays.</p>
+
+      <aside class="sources" aria-label="Sources">
+        <p class="src-title">Sources</p>
+        <ul>
+          <li>Calcul direct : chaque coup est indépendant et chaque mise perd en moyenne 1/37 ≈ 2,70 % sur une roue européenne (2/38 ≈ 5,26 % sur une américaine), quelle que soit la progression de mise.</li>
+          <li>William Feller, <em>An Introduction to Probability Theory and Its Applications</em>, vol. 1, 3e édition, Wiley, 1968 : la ruine du joueur et l'impossibilité d'un système de mise gagnant face à des coups indépendants.</li>
+          <li>Michael Shackleford, « The Truth about Betting Systems », <em>Wizard of Odds</em> (<a href="https://wizardofodds.com/gambling/betting-systems/" rel="noopener" target="_blank">wizardofodds.com</a>) : aucun système de mise ne résiste à l'avantage de la maison sur la durée.</li>
+          <li>Notre simulation : 200 000 sessions par système sur une roue européenne, paramètres détaillés dans la section <a href="#simulation">simulations comparées</a> (bankroll de 1 000 jetons, unité de 10, mise maximale de 500, arrêt à +100 ou après 200 coups).</li>
+        </ul>
+        <p>Les pourcentages issus de la simulation sont des fréquences observées, arrondies : une nouvelle simulation donnerait des valeurs très proches, pas identiques. Notre façon de vérifier les chiffres est décrite sur la page <a href="/a-propos/#methode">à propos</a>.</p>
+      </aside>
+
+      <section class="tuto-faq" id="faq" aria-labelledby="faq-titre">
+        <h2 id="faq-titre">Questions fréquentes sur les stratégies de roulette</h2>
+        <div class="faq">
+          <details open><summary>Existe-t-il une stratégie gagnante à la roulette ?</summary><div class="faq-a">Non. Chaque coup est indépendant et chaque mise perd en moyenne 2,70 % à la roulette européenne. Une progression change la façon dont tes gains et tes pertes se répartissent, jamais leur moyenne.</div></details>
+          <details><summary>La Martingale fonctionne-t-elle ?</summary><div class="faq-a">Elle gagne souvent de petites sommes, puis perd d'un coup une grosse partie de la bankroll. Dans notre simulation, elle atteint son objectif de +100 dans 88,7 % des sessions mais perd la bankroll dans 11,2 % des cas, pour un résultat moyen négatif.</div></details>
+          <details><summary>Quelle est la stratégie la moins risquée à la roulette ?</summary><div class="faq-a">Miser une petite somme fixe, sur une roulette à un seul zéro, avec un budget et une durée décidés à l'avance. C'est la façon de jouer qui expose le moins ta bankroll aux grosses pertes, même si elle ne change pas l'avantage du casino.</div></details>
+          <details><summary>Peut-on prédire le prochain numéro en suivant les séries ?</summary><div class="faq-a">Non. La roue n'a pas de mémoire : après dix rouges, le noir a toujours 18 chances sur 37. Croire qu'un résultat est dû après une série est une erreur connue sous le nom de sophisme du joueur.</div></details>
+          <details><summary>Combien vais-je perdre en moyenne à la roulette ?</summary><div class="faq-a">Multiplie le total que tu mises par 2,70 % (roulette européenne) ou 5,26 % (américaine). À 10 € par coup pendant 100 coups, tu mises 1 000 € et tu perds en moyenne 27 € sur une roue à un seul zéro.</div></details>
+        </div>
+      </section>
+
+      <div class="practice">
+        <div>
+          <p class="practice-title">Teste une progression sans risque</p>
+          <p>1 000 jetons fictifs et une vraie roue : regarde de tes yeux ce que la Martingale fait à une bankroll.</p>
+        </div>
+        <div class="row">
+          <a class="btn btn-primary btn-lg" href="/roulette/roulette-europeenne/">Jouer à la roulette</a>
+        </div>
+      </div>
+    </article>
+
+    <aside aria-label="Pour aller plus loin">
+      ﻿<div class="bonus-side">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="side-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+      <div class="side-card side-cta">
+        <p class="side-title">Le calcul à retenir</p>
+        <p>Perte moyenne = total misé × 2,70 %. Aucun système ne change ce calcul : seule la roue à un zéro le réduit.</p>
+        <a class="btn btn-primary btn-block" href="/roulette/regles-de-la-roulette/">Revoir les règles</a>
+      </div>
+      <div class="side-card">
+        <p class="side-title">Les systèmes en bref</p>
+        <ul class="rl-kv">
+          <li>Martingale<b>×2 après perte</b></li>
+          <li>d'Alembert<b>±1 unité</b></li>
+          <li>Fibonacci<b>1, 1, 2, 3, 5…</b></li>
+          <li>Paroli<b>×2 après gain</b></li>
+          <li>James Bond<b>25 numéros</b></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="f-brand">
+      <a class="logo" href="/"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+      <p>Le site pour apprendre le blackjack et le poker gratuitement : tutos, tableau de stratégie de base et jeux d'entraînement.</p>
+      <p class="f-18"><span class="pill-18">18+</span> Les jeux d'argent comportent des risques : endettement, dépendance. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays ou lis notre page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+    </div>
+    <div><p class="f-title">Apprendre</p><ul><li><a href="/tuto/">Tous les tutos</a></li><li><a href="/tableau/">Tableau de stratégie</a></li><li><a href="/tuto/regles-du-blackjack/">Règles du blackjack</a></li><li><a href="/tuto/compter-les-cartes/">Compter les cartes</a></li><li><a href="/blog/">Blog</a></li></ul></div><div><p class="f-title">Jouer gratuitement</p><ul><li><a href="/jeux/">Jeux de blackjack</a></li><li><a href="/jeux/blackjack/">Blackjack gratuit</a></li><li><a href="/roulette/">Roulette gratuite</a></li><li><a href="/poker/">Poker contre des bots</a></li><li><a href="/poker/texas-holdem/">Texas Hold'em gratuit</a></li></ul></div><div><p class="f-title">Tuto Blackjack</p><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/bonus/">Bonus</a></li><li><a href="/jeu-responsable/">Jeu responsable</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Tuto Blackjack</span><span>Site éducatif indépendant. Contient des liens affiliés.</span></div>
+</footer>
+</div>
+<div class="modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Fermer">×</button>
+    <div class="modal-head"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><h2 id="auth-title">Crée ton compte</h2><p id="auth-sub">Sauvegarde tes scores, ta progression et tes jetons fictifs.</p></div>
+    <div class="auth-providers">
+      <button class="btn btn-provider" type="button" data-provider="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Continuer avec Google</button>
+      <button class="btn btn-provider btn-discord" type="button" data-provider="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.3 20.3 0 0 0 .1 18a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.8 19.8 0 0 0 6-3c.5-5.4-.9-10-3.6-13.6zM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Continuer avec Discord</button>
+    </div>
+    <div class="sep"><span>ou par email</span></div>
+    <form class="auth-form" id="auth-form" novalidate>
+      <label class="field"><span>Adresse email</span><input class="input" type="email" name="email" autocomplete="email" placeholder="toi@exemple.fr" required></label>
+      <button class="btn btn-primary btn-block" type="submit">Recevoir mon lien de connexion</button>
+      <p class="form-note">Pas de mot de passe : on t'envoie un lien magique. En continuant, tu confirmes avoir 18 ans ou plus et acceptes la <a href="/confidentialite/">politique de confidentialité</a>.</p>
+    </form>
+    <p class="auth-switch" id="auth-switch"></p>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="/assets/js/site-CMUKLJRM.js"></script>
+  
+</body>
+</html>
