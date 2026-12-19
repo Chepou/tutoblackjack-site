@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Probabilité d'une paire au blackjack : 1 main sur 7</title>
+  <meta name="description" content="Probabilité d'une paire au blackjack : 14,5 % des mains, mais tu ne sépares qu'un tour sur 38. Calcul exact paire par paire et 10 millions de tours simulés.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://tutoblackjack.com/blog/probabilite-paire-blackjack/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tuto Blackjack">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Probabilité d'une paire au blackjack : 1 main sur 7, 1 séparation sur 38">
+  <meta property="og:description" content="Probabilité d'une paire au blackjack : 14,5 % des mains, mais tu ne sépares qu'un tour sur 38. Calcul exact paire par paire et 10 millions de tours simulés.">
+  <meta property="og:url" content="https://tutoblackjack.com/blog/probabilite-paire-blackjack/">
+  <meta property="og:image" content="https://tutoblackjack.com/assets/img/photos/split-blackjack.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Joueur de blackjack qui sépare une paire de 8 en deux mains sur un tapis bleu, deux piles de jetons identiques devant les cartes">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Probabilité d'une paire au blackjack : 1 main sur 7, 1 séparation sur 38">
+  <meta name="twitter:description" content="Probabilité d'une paire au blackjack : 14,5 % des mains, mais tu ne sépares qu'un tour sur 38. Calcul exact paire par paire et 10 millions de tours simulés.">
+  <meta name="twitter:image" content="https://tutoblackjack.com/assets/img/photos/split-blackjack.jpg">
+  <meta name="theme-color" content="#070d1c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/img/photos/split-blackjack.jpg" imagesrcset="/assets/img/photos/opt/split-blackjack-480.avif 480w, /assets/img/photos/opt/split-blackjack-800.avif 800w, /assets/img/photos/opt/split-blackjack-1200.avif 1200w, /assets/img/photos/opt/split-blackjack-1600.avif 1600w" imagesizes="(max-width: 1240px) 100vw, 1200px" type="image/avif" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/site-O7IF3EWV.css">
+  <link rel="stylesheet" href="/assets/css/blog-COACAJDI.css">
+  <link rel="modulepreload" href="/assets/js/chunks/chunk-FKJCXGJV.js">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tutoblackjack.com/#org","name":"Tuto Blackjack","url":"https://tutoblackjack.com/","description":"Site éducatif gratuit sur le blackjack, la roulette, le poker et les casinos en ligne : règles, tableau de stratégie de base, guides, avis de casinos et jeux d'entraînement avec jetons fictifs.","logo":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/logo-512.png","width":512,"height":512},"publishingPrinciples":"https://tutoblackjack.com/a-propos/","knowsAbout":["Blackjack","Stratégie de base","Comptage de cartes","Roulette","Texas hold'em","Casino en ligne","Bonus de casino","Machines à sous","Baccarat","Licences de jeux d'argent","Jeu responsable"]},{"@type":"WebSite","@id":"https://tutoblackjack.com/#website","url":"https://tutoblackjack.com/","name":"Tuto Blackjack","alternateName":"TutoBlackjack","inLanguage":"fr","publisher":{"@id":"https://tutoblackjack.com/#org"}},{"@type":"WebPage","@id":"https://tutoblackjack.com/blog/probabilite-paire-blackjack/#webpage","url":"https://tutoblackjack.com/blog/probabilite-paire-blackjack/","name":"Probabilité d'une paire au blackjack : 1 main sur 7","description":"Probabilité d'une paire au blackjack : 14,5 % des mains, mais tu ne sépares qu'un tour sur 38. Calcul exact paire par paire et 10 millions de tours simulés.","inLanguage":"fr","isPartOf":{"@id":"https://tutoblackjack.com/#website"},"breadcrumb":{"@id":"https://tutoblackjack.com/blog/probabilite-paire-blackjack/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/photos/split-blackjack.jpg","width":1600,"height":900},"datePublished":"2026-12-17","dateModified":"2026-12-17"},{"@type":"BreadcrumbList","@id":"https://tutoblackjack.com/blog/probabilite-paire-blackjack/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://tutoblackjack.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tutoblackjack.com/blog/"},{"@type":"ListItem","position":3,"name":"Probabilité d'une paire au blackjack","item":"https://tutoblackjack.com/blog/probabilite-paire-blackjack/"}]},{"@type":"BlogPosting","@id":"https://tutoblackjack.com/blog/probabilite-paire-blackjack/#article","headline":"Probabilité d'une paire au blackjack : 1 main sur 7, 1 séparation sur 38","description":"Chance de recevoir une paire au blackjack, paire par paire, et fréquence réelle des séparations selon la stratégie de base : calcul exact sur 6 jeux et 10 millions de tours simulés.","image":"https://tutoblackjack.com/assets/img/photos/split-blackjack.jpg","datePublished":"2026-12-17T09:00:00+01:00","dateModified":"2026-12-17T09:00:00+01:00","inLanguage":"fr","author":{"@id":"https://tutoblackjack.com/#org"},"publisher":{"@id":"https://tutoblackjack.com/#org"},"mainEntityOfPage":{"@id":"https://tutoblackjack.com/blog/probabilite-paire-blackjack/#webpage"},"isPartOf":{"@type":"Blog","@id":"https://tutoblackjack.com/blog/#blog","name":"Blog Tuto Blackjack","url":"https://tutoblackjack.com/blog/"},"articleSection":"Blackjack","keywords":"probabilité paire blackjack, probabilité de recevoir une paire, séparer une paire, split blackjack, paire d'as probabilité"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quelle est la probabilité d'avoir une paire au blackjack ?","acceptedAnswer":{"@type":"Answer","text":"Avec 6 jeux, tes deux premières cartes forment une paire de même valeur dans 14,5 % des mains (environ 1 sur 7). Si on exige deux cartes strictement identiques, c'est 7,4 % (1 sur 13,5)."}},{"@type":"Question","name":"Quelle est la probabilité de recevoir une paire d'As ?","acceptedAnswer":{"@type":"Answer","text":"0,57 %, soit environ 1 main sur 176 avec 6 jeux (24/312 × 23/311). Elle est identique à celle de 2-2, 6-6 ou 8-8. Avec un seul jeu, c'est 1 fois sur 221."}},{"@type":"Question","name":"À quelle fréquence faut-il séparer une paire ?","acceptedAnswer":{"@type":"Answer","text":"Avec la stratégie de base (6 jeux, S17, DAS), tu sépares 2,6 % des tours, un peu plus d'un tour sur 38. Les paires de 10 et de 5 ne sont jamais séparées, et A-A et 8-8 le sont toujours."}},{"@type":"Question","name":"Pourquoi la paire de 10 est-elle si fréquente ?","acceptedAnswer":{"@type":"Answer","text":"Parce que 10, valet, dame et roi valent tous 10 : 96 cartes sur 312. Si ta première carte vaut 10, la deuxième vaut aussi 10 dans 30,5 % des cas. Résultat : 9,4 % des mains sont une paire de 10, mais on ne la sépare jamais."}},{"@type":"Question","name":"Quelles paires faut-il toujours séparer ?","acceptedAnswer":{"@type":"Answer","text":"As-As et 8-8, contre toutes les cartes du croupier. Elles arrivent ensemble dans 1,14 % des tours, soit 1 fois sur 88. Les détails sont dans nos pages sur la paire d'As et la paire de 8."}},{"@type":"Question","name":"Une paire reçue augmente-t-elle ma chance d'en recevoir une autre ?","acceptedAnswer":{"@type":"Answer","text":"Non. Chaque tour repart d'un sabot presque inchangé : avoir reçu une paire au tour précédent ne change pas la probabilité du suivant, pas plus qu'une série de défaites ne change la suite."}}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="/" aria-label="Tuto Blackjack, accueil"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+    <nav class="nav" aria-label="Navigation principale"><ul><li><a class="nav-link" href="/">Accueil</a></li><li class="has-sub"><a class="nav-link" href="/bonus/" aria-haspopup="true">Bonus<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Bonus</p><ul><li><a href="/bonus/bonus-casino-en-ligne/"><b>Bonus casino en ligne 2027</b><span>Types, wager et comparatif</span></a></li><li><a href="/bonus/bonus-casino-gratuit/"><b>Bonus casino gratuit</b><span>Ce qui est vraiment offert</span></a></li><li><a href="/bonus/casino-en-ligne/"><b>Casino en ligne 2027</b><span>Bien choisir un site sûr</span></a></li><li><a href="/bonus/bonus-sans-depot/"><b>Bonus sans dépôt</b><span>Jouer sans rien déposer</span></a></li><li><a href="/bonus/free-spins/"><b>Free spins</b><span>Les tours gratuits expliqués</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Guides</p><ul><li><a href="/bonus/bonus-de-bienvenue/"><b>Bonus de bienvenue</b><span>Le premier dépôt doublé</span></a></li><li><a href="/bonus/bonus-blackjack/"><b>Bonus blackjack</b><span>Wager et jeux exclus</span></a></li><li><a href="/bonus/cashback-casino/"><b>Cashback casino</b><span>Une part des pertes rendue</span></a></li><li><a href="/casinos/"><b>Comparateur casinos</b><span>Avis sur les grandes marques</span></a></li></ul></div></div><a class="sub-all" href="/bonus/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/jeux/" aria-haspopup="true">Blackjack<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/jeux/blackjack/"><b>Blackjack gratuit</b><span>Une vraie table, jetons fictifs</span></a></li><li><a href="/jeux/entrainement-strategie/"><b>Entraînement éclair</b><span>La bonne décision en 5 secondes</span></a></li><li><a href="/jeux/quiz-blackjack/"><b>Quiz blackjack</b><span>20 questions pour tester tes bases</span></a></li><li><a href="/jeux/compteur-de-cartes/"><b>Compteur de cartes</b><span>Entraîne ton compte Hi-Lo</span></a></li><li><a href="/jeux/total-eclair/"><b>Total éclair</b><span>Calcule la valeur des mains, vite</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-du-blackjack/"><b>Règles du blackjack</b><span>Le guide complet, en 11 min de lecture</span></a></li><li><a href="/tuto/mains-dures-et-souples/"><b>Mains dures et souples</b><span>Compter une main avec un As</span></a></li><li><a href="/tuto/compter-les-cartes/"><b>Compter les cartes</b><span>La méthode Hi-Lo expliquée</span></a></li><li><a href="/tuto/gestion-de-bankroll/"><b>Gestion de bankroll</b><span>Fixer ses mises et ses limites</span></a></li><li><a href="/tuto/variantes-du-blackjack/"><b>Variantes du blackjack</b><span>Européen, américain, live…</span></a></li></ul></div></div><a class="sub-all" href="/jeux/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/roulette/" aria-haspopup="true">Roulette<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/roulette/roulette-europeenne/"><b>Roulette européenne</b><span>Une vraie roue, jetons fictifs</span></a></li><li><a href="/roulette/roulette-americaine/"><b>Roulette américaine</b><span>Avec le double zéro</span></a></li><li><a href="/roulette/quiz-mises/"><b>Quiz des mises</b><span>Combien paie chaque mise ?</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/roulette/regles-de-la-roulette/"><b>Règles de la roulette</b><span>Mises, gains et déroulé d'un tour</span></a></li><li><a href="/roulette/strategies-roulette/"><b>Stratégies de roulette</b><span>Martingale, d'Alembert : la vérité</span></a></li></ul></div></div><a class="sub-all" href="/roulette/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/poker/" aria-haspopup="true">Poker<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/poker/texas-holdem/"><b>Texas Hold'em</b><span>Table de 6 contre 5 bots</span></a></li><li><a href="/poker/heads-up/"><b>Heads-up Hold'em</b><span>Un contre un face à un bot</span></a></li><li><a href="/poker/five-card-draw/"><b>Poker 5 cartes</b><span>Le poker fermé classique</span></a></li><li><a href="/poker/video-poker/"><b>Vidéo poker</b><span>Jacks or Better en solo</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-texas-holdem/"><b>Règles du Texas Hold'em</b><span>La variante de poker la plus répandue</span></a></li><li><a href="/tuto/classement-mains-poker/"><b>Classement des mains</b><span>De la quinte flush royale à la carte haute</span></a></li></ul></div></div><a class="sub-all" href="/poker/">Tout voir</a></div></li><li><a class="nav-link" href="/tableau/">Tableau</a></li><li><a class="nav-link active" href="/blog/" aria-current="page">Blog</a></li></ul></nav>
+    <div class="topbar-right" id="account">
+      <button class="btn btn-ghost btn-sm" type="button" data-auth="login">Connexion</button>
+      <button class="btn btn-primary btn-sm" type="button" data-auth="signup">Inscription</button>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-controls="mnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Navigation mobile"><a class="mnav-link" href="/">Accueil</a><details class="mnav-group"><summary class="mnav-link">Bonus</summary>
+      <a class="mnav-sub" href="/bonus/">Tout voir</a><a class="mnav-sub" href="/bonus/bonus-casino-en-ligne/">Bonus casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-casino-gratuit/">Bonus casino gratuit</a><a class="mnav-sub" href="/bonus/casino-en-ligne/">Casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-sans-depot/">Bonus sans dépôt</a><a class="mnav-sub" href="/bonus/free-spins/">Free spins</a><a class="mnav-sub" href="/bonus/bonus-de-bienvenue/">Bonus de bienvenue</a><a class="mnav-sub" href="/bonus/bonus-blackjack/">Bonus blackjack</a><a class="mnav-sub" href="/bonus/cashback-casino/">Cashback casino</a><a class="mnav-sub" href="/casinos/">Comparateur casinos</a></details><details class="mnav-group"><summary class="mnav-link">Blackjack</summary>
+      <a class="mnav-sub" href="/jeux/">Tout voir</a><a class="mnav-sub" href="/jeux/blackjack/">Blackjack gratuit</a><a class="mnav-sub" href="/jeux/entrainement-strategie/">Entraînement éclair</a><a class="mnav-sub" href="/jeux/quiz-blackjack/">Quiz blackjack</a><a class="mnav-sub" href="/jeux/compteur-de-cartes/">Compteur de cartes</a><a class="mnav-sub" href="/jeux/total-eclair/">Total éclair</a><a class="mnav-sub" href="/tuto/regles-du-blackjack/">Règles du blackjack</a><a class="mnav-sub" href="/tuto/mains-dures-et-souples/">Mains dures et souples</a><a class="mnav-sub" href="/tuto/compter-les-cartes/">Compter les cartes</a><a class="mnav-sub" href="/tuto/gestion-de-bankroll/">Gestion de bankroll</a><a class="mnav-sub" href="/tuto/variantes-du-blackjack/">Variantes du blackjack</a></details><details class="mnav-group"><summary class="mnav-link">Roulette</summary>
+      <a class="mnav-sub" href="/roulette/">Tout voir</a><a class="mnav-sub" href="/roulette/roulette-europeenne/">Roulette européenne</a><a class="mnav-sub" href="/roulette/roulette-americaine/">Roulette américaine</a><a class="mnav-sub" href="/roulette/quiz-mises/">Quiz des mises</a><a class="mnav-sub" href="/roulette/regles-de-la-roulette/">Règles de la roulette</a><a class="mnav-sub" href="/roulette/strategies-roulette/">Stratégies de roulette</a></details><details class="mnav-group"><summary class="mnav-link">Poker</summary>
+      <a class="mnav-sub" href="/poker/">Tout voir</a><a class="mnav-sub" href="/poker/texas-holdem/">Texas Hold'em</a><a class="mnav-sub" href="/poker/heads-up/">Heads-up Hold'em</a><a class="mnav-sub" href="/poker/five-card-draw/">Poker 5 cartes</a><a class="mnav-sub" href="/poker/video-poker/">Vidéo poker</a><a class="mnav-sub" href="/tuto/regles-texas-holdem/">Règles du Texas Hold'em</a><a class="mnav-sub" href="/tuto/classement-mains-poker/">Classement des mains</a></details><a class="mnav-link" href="/tableau/">Tableau</a><a class="mnav-link active" href="/blog/">Blog</a>
+    <div class="mnav-auth"><button class="btn btn-ghost" type="button" data-auth="login">Connexion</button><button class="btn btn-primary" type="button" data-auth="signup">Inscription</button></div>
+  </nav>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<nav class="crumbs container" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Probabilité d'une paire au blackjack</li></ol></nav>
+<main id="contenu" tabindex="-1">
+<section class="page-hero post-hero">
+  <div class="container">
+    <div class="row"><span class="badge">Blackjack</span><span class="badge">Calculs</span></div>
+    <h1>Probabilité d'une paire au blackjack : <span class="accent">1 main sur 7</span></h1>
+    <p class="lead">Une paire de départ, ça arrive souvent. Une paire qu'on sépare vraiment, beaucoup moins. On a compté les deux, paire par paire, avec un calcul exact sur 6 jeux puis une simulation de 10 millions de tours.</p>
+    <div class="byline"><img class="avatar" src="/assets/img/avatar-tuto-blackjack.webp" alt="" width="38" height="38" decoding="async"><span>Par <a href="/a-propos/#qui"><b>Tuto Blackjack</b></a></span><span>·</span><span>Publié le <time datetime="2026-12-17">17 décembre 2026</time></span><span>·</span><span>9 min de lecture</span></div>
+    <figure class="hero-figure post-cover">
+      <picture><source type="image/avif" srcset="/assets/img/photos/opt/split-blackjack-480.avif 480w, /assets/img/photos/opt/split-blackjack-800.avif 800w, /assets/img/photos/opt/split-blackjack-1200.avif 1200w, /assets/img/photos/opt/split-blackjack-1600.avif 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><source type="image/webp" srcset="/assets/img/photos/opt/split-blackjack-480.webp 480w, /assets/img/photos/opt/split-blackjack-800.webp 800w, /assets/img/photos/opt/split-blackjack-1200.webp 1200w, /assets/img/photos/opt/split-blackjack-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><img src="/assets/img/photos/split-blackjack.jpg" alt="Joueur de blackjack qui sépare une paire de 8 en deux mains sur un tapis bleu, deux piles de jetons identiques devant les cartes" width="1600" height="900" fetchpriority="high" decoding="async"></picture>
+    </figure>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container article-layout">
+    <article class="prose">
+      <div class="answer"><b>La réponse</b><span>Avec 6 jeux, tes deux premières cartes forment une paire de même valeur dans <strong>14,5 %</strong> des mains (environ 1 sur 7), et une paire de cartes strictement identiques dans <strong>7,4 %</strong> (1 sur 13,5). Mais la stratégie de base ne sépare qu'<strong>un tour sur 38 environ (2,6 %)</strong> : les paires de 10 ne se séparent jamais, et la plupart des autres seulement contre une carte faible du croupier. Chaque paire précise (A-A, 8-8, 2-2...) arrive <strong>1 fois sur 176</strong>. Calculé par nos soins.</span></div>
+
+      <nav class="toc" aria-label="Sommaire">
+        <h2>Sommaire</h2>
+        <ol>
+          <li><a href="#paire">La chance de recevoir une paire</a></li>
+          <li><a href="#par-paire">Paire par paire : A-A, 8-8, 10-10</a></li>
+          <li><a href="#separation">À quelle fréquence tu sépares vraiment</a></li>
+          <li><a href="#as-8">As et 8 : les deux séparations automatiques</a></li>
+          <li><a href="#resultat">Ce que rapportent les tours séparés</a></li>
+          <li><a href="#resplit">Après un partage : une nouvelle paire ?</a></li>
+          <li><a href="#pratique">Ce que ça change à ta façon de jouer</a></li>
+          <li><a href="#methode">Notre méthode de calcul</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="paire">La chance de recevoir une paire</h2>
+      <p>Tout part d'une question simple : ta première carte est posée, quelle est la chance que la deuxième lui corresponde ? Avec 6 jeux, soit 312 cartes, deux définitions de la « paire » donnent deux réponses différentes.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <caption>Chance de recevoir une paire parmi tes deux premières cartes (6 jeux, calcul exact).</caption>
+          <thead><tr><th scope="col">Définition de la paire</th><th scope="col">Chance</th><th scope="col">Une main sur</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Deux cartes de même valeur (roi et dame comptent comme une paire de 10)</th><td><strong>14,52 %</strong></td><td>6,9</td></tr>
+            <tr><th scope="row">Deux cartes strictement identiques (roi et roi)</th><td>7,40 %</td><td>13,5</td></tr>
+            <tr><th scope="row">Dont : paire de valeur 10 (10, valet, dame, roi)</th><td>9,40 %</td><td>10,6</td></tr>
+            <tr><th scope="row">Dont : les 9 autres paires réunies (A-A, 2-2 à 9-9)</th><td>5,12 %</td><td>19,5</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Pourquoi 14,5 % ? Parce que les cartes à 10 sont les plus nombreuses : 96 cartes sur 312, soit 30,8 %. Si ta première carte vaut 10, la deuxième vaut aussi 10 dans 95 cas sur 311, soit <strong>30,5 %</strong>. Si ta première carte est un 7, il reste 23 sept sur 311 cartes : <strong>7,4 %</strong>. Pondère les deux, et tu retrouves 14,5 %.</p>
+      <p>Presque les deux tiers de ces paires (9,4 sur 14,5 points) sont des paires de 10, et ce sont justement celles qu'on ne sépare pas. C'est la première raison pour laquelle « une paire sur sept » ne veut pas dire « une séparation sur sept ». Si tu ne sais plus pourquoi on reste sur 20, notre page sur la <a href="/blog/paire-de-10-blackjack/">paire de 10 au blackjack</a> chiffre ce choix.</p>
+      <p>Une précision sur les règles : certaines tables n'autorisent la séparation que pour deux cartes strictement identiques. Dans ce cas, la paire de roi et dame ne compte plus, et seule la ligne à 7,4 % te concerne. Vérifie l'aide du jeu avant de t'asseoir.</p>
+
+      <h2 id="par-paire">Paire par paire : A-A, 8-8, 10-10</h2>
+      <p>Chaque paire de valeur 2 à 9 ou As se calcule de la même façon. Pour A-A, par exemple : 24 As dans le sabot, donc 24 sur 312 pour la première carte, puis 23 sur 311 pour la deuxième.</p>
+      <p style="text-align:center"><strong>24 / 312 × 23 / 311 = 0,57 %, soit environ 1 main sur 176</strong></p>
+      <p>Le résultat est identique pour toutes les paires qui ne valent pas 10 : <strong>0,57 % chacune</strong>. Autrement dit, tu reçois A-A aussi souvent que 2-2, 6-6 ou 8-8. Le chiffre qui frappe, c'est l'écart avec les paires de 10, environ seize fois plus fréquentes que chacune des autres.</p>
+      <p>Autre détail, qu'on a vérifié : le nombre de jeux joue. Avec un seul jeu, la même paire d'As tombe 1 fois sur 221 (4/52 × 3/51 = 0,45 %). Avec 6 jeux, c'est 1 fois sur 176. Plus il y a de jeux, plus les paires sont fréquentes, parce que ta première carte retire une proportion de plus en plus faible des cartes identiques. Pour le reste des différences entre un jeu et six, voir notre page sur le <a href="/blog/blackjack-un-seul-jeu/">blackjack à un seul jeu</a>.</p>
+      <p>Pour te situer : au poker, on retrouve ce type de calcul avec le Texas Hold'em, où une paire de départ arrive environ 1 main sur 17. Nos chiffres sont dans la page <a href="/poker/probabilites-poker/">probabilités au poker</a>. Au blackjack, la paire est environ 2,5 fois plus courante, ce qui rend sa règle indispensable à connaître.</p>
+
+      <h2 id="separation">À quelle fréquence tu sépares vraiment</h2>
+      <p>Recevoir une paire ne veut pas dire la séparer. La <a href="/tableau/">stratégie de base</a> décide selon la carte visible du croupier : tu sépares A-A et 8-8 contre tout, tu ne sépares jamais 5-5 ni les paires de 10, et pour les autres, seulement quand le croupier est en position faible. Voici ce que cela donne, tour après tour, en excluant les tours où le croupier a blackjack (là, aucune décision n'est prise, la main s'arrête tout de suite) :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <caption>Fréquence de chaque paire et de sa séparation (6 jeux, S17, DAS ; calcul exact sur les tours où le croupier n'a pas blackjack).</caption>
+          <thead><tr><th scope="col">Ta paire</th><th scope="col">Tu la sépares contre</th><th scope="col">Part des fois où tu la sépares</th><th scope="col">Séparation tous les</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">A-A</th><td>Toutes les cartes</td><td>100 %</td><td>175 tours</td></tr>
+            <tr><th scope="row">8-8</th><td>Toutes les cartes</td><td>100 %</td><td>176 tours</td></tr>
+            <tr><th scope="row">9-9</th><td>2 à 6, 8 et 9</td><td>56,3 %</td><td>313 tours</td></tr>
+            <tr><th scope="row">2-2, 3-3, 7-7</th><td>2 à 7</td><td>48,1 %</td><td>366 tours (chacune)</td></tr>
+            <tr><th scope="row">6-6</th><td>2 à 6</td><td>40,0 %</td><td>440 tours</td></tr>
+            <tr><th scope="row">4-4</th><td>5 et 6</td><td>16,3 %</td><td>1 081 tours</td></tr>
+            <tr><th scope="row">5-5</th><td>Jamais (tu doubles)</td><td>0 %</td><td>-</td></tr>
+            <tr><th scope="row">Paire de 10</th><td>Jamais (tu restes sur 20)</td><td>0 %</td><td>-</td></tr>
+            <tr><th scope="row"><strong>Toutes paires confondues</strong></th><td>-</td><td>-</td><td><strong>38,5 tours (2,60 %)</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Au total, tu sépares <strong>2,6 % des tours</strong>, un peu plus d'un tour sur 38. Sur 100 tours, cela fait en moyenne 2 ou 3 séparations. Si tu joues 60 tours par heure (hypothèse de notre part : la cadence varie selon la table et le jeu), tu sépares donc environ une fois toutes les 38 minutes.</p>
+      <p>Si on compte aussi les tours où le croupier a blackjack, la proportion baisse à 2,48 % (1 tour sur 40), parce que ces tours s'arrêtent avant que tu puisses séparer quoi que ce soit. Notre simulation le confirme : 2,61 % des tours sans blackjack du croupier, contre 2,60 % par le calcul exact.</p>
+      <p>Pourquoi la 4-4 est-elle si rare ? Parce qu'elle ne se sépare que contre un 5 ou un 6, les deux cartes les plus faibles du croupier. Si tu veux comprendre ce choix précis, relis le détail dans notre article sur le <a href="/blog/split-blackjack/">split au blackjack</a> ou sur la <a href="/blog/paire-de-4-blackjack/">paire de 4</a>.</p>
+
+      <div class="bonus-side bonus-cta">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="inline-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+
+      <h2 id="as-8">As et 8 : les deux séparations automatiques</h2>
+      <p>Les deux seules paires qu'on sépare contre n'importe quelle carte sont A-A et 8-8. Réunies, elles arrivent dans <strong>1,14 % des tours, soit 1 fois sur 88</strong>. Sur une séance de 100 tours, tu en croises au moins une dans environ deux séances sur trois (68 %, calculé à partir de 1,14 % par tour). Si tu apprends par cœur une seule règle pour les paires, c'est celle-là.</p>
+      <ul>
+        <li><strong>A-A</strong> : deux mains qui démarrent à 11, au lieu d'une main souple de 12 peu utile. Le détail est dans l'article <a href="/blog/paire-d-as-blackjack/">paire d'As au blackjack</a>. À noter : sur la plupart des tables, chaque As séparé ne reçoit qu'une seule carte.</li>
+        <li><strong>8-8</strong> : un 16 est la pire main du blackjack, deux mains qui partent de 8 valent mieux. Le cas le plus pénible, une paire de 8 contre un 10, est calculé dans <a href="/blog/paire-de-8-contre-10-blackjack/">paire de 8 contre 10</a>.</li>
+      </ul>
+      <p>Ces séparations ne sont pas gratuites : elles doublent ta mise sur le tour. Une paire de 8 séparée contre un 10 te fait miser 2 unités sur deux mains qui, chacune, partent d'un 8 contre une carte forte. C'est le meilleur choix, mais pas un choix agréable. Garde-le en tête pour dimensionner ta mise : notre guide de <a href="/tuto/gestion-de-bankroll/">gestion de bankroll</a> explique comment compter en unités.</p>
+
+      <h2 id="resultat">Ce que rapportent les tours séparés</h2>
+      <p>On a simulé 10 millions de tours avec la stratégie de notre tableau et noté, pour chaque tour où une paire a été séparée, le résultat net en unités de la mise de départ (toutes les mains du tour, doublements compris). Un gain de +0,10 veut dire : en moyenne, tu récupères 10 % de ta mise de départ sur ce tour.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <caption>Résultat net moyen d'un tour où tu as séparé, en unités de la mise de départ (10 millions de tours simulés ; précision d'environ 0,02 à 0,03).</caption>
+          <thead><tr><th scope="col">Paire séparée</th><th scope="col">Tours séparés observés</th><th scope="col">Résultat net moyen par tour</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">A-A</th><td>54 776</td><td><strong>+0,38</strong></td></tr>
+            <tr><th scope="row">9-9</th><td>30 419</td><td>+0,24</td></tr>
+            <tr><th scope="row">4-4</th><td>8 974</td><td>+0,12</td></tr>
+            <tr><th scope="row">7-7</th><td>26 049</td><td>+0,06</td></tr>
+            <tr><th scope="row">2-2</th><td>26 068</td><td>+0,05</td></tr>
+            <tr><th scope="row">3-3</th><td>26 036</td><td>+0,01</td></tr>
+            <tr><th scope="row">6-6</th><td>21 672</td><td>-0,06</td></tr>
+            <tr><th scope="row">8-8</th><td>54 303</td><td>-0,08</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Deux lectures s'imposent. La première : les tours séparés sont, dans l'ensemble, <strong>favorables au joueur</strong>. Ils pèsent environ 2,5 % des tours, mais leur résultat moyen est de +0,11 par tour, ce qui ajoute à peu près 0,27 point au résultat moyen de toutes tes mains. C'est la raison d'être de la règle : on sépare quand le croupier est faible.</p>
+      <p>La seconde : <strong>8-8 reste négatif même une fois séparée</strong> (-0,08). Ne conclus pas que la séparation est une erreur. Ce chiffre mélange tous les cas, y compris les paires de 8 contre un 9, un 10 ou un As, où tu perds quoi que tu fasses. La stratégie de base ne rend pas la main gagnante, elle limite la casse, et la différence entre séparer et ne pas séparer n'est pas ce que mesure cette table. Pour savoir ce que coûte une règle de table, relis notre page sur l'<a href="/blog/avantage-de-la-maison/">avantage de la maison</a>.</p>
+      <p>Ces moyennes cachent aussi une forte dispersion : une paire d'As séparée peut te rapporter 2 unités ou t'en coûter 2 sur le même tour. La moyenne ne se vit qu'à long terme, comme le montre notre étude sur les <a href="/blog/serie-de-defaites-blackjack/">séries de défaites</a>.</p>
+
+      <h2 id="resplit">Après un partage : une nouvelle paire ?</h2>
+      <p>Quand tu sépares une paire, chaque main reçoit une nouvelle carte. Celle-ci peut de nouveau former une paire. Pour une paire de 8, la chance de retrouver un 8 est d'environ 7 % par carte reçue (22 huit parmi environ 309 cartes restantes). Avec deux mains, cela fait un peu moins de 14 % de chances d'avoir au moins une nouvelle paire de 8, à laquelle s'ajoutent les autres paires qui peuvent se former.</p>
+      <p>Dans notre simulation, <strong>10,5 % des tours séparés</strong> se terminent avec 3 mains ou plus. Autrement dit, après un partage, tu en revois un autre une fois sur dix environ. Cela suppose que le nouveau partage est autorisé (jusqu'à 4 mains), sauf pour les As, qu'on ne re-sépare pas. Beaucoup de tables limitent ces re-partages, et certaines les interdisent : la règle est dans l'aide du jeu, et elle change légèrement l'avantage du casino.</p>
+      <p>Ce détail compte pour ta mise : avec un re-partage, un tour peut te coûter 3 ou 4 unités, plus les doublements. Ton budget de séance doit pouvoir l'absorber, comme il doit absorber une mauvaise série.</p>
+
+      <h2 id="pratique">Ce que ça change à ta façon de jouer</h2>
+      <ol>
+        <li><strong>Ne compte pas sur une paire.</strong> Elle arrive 1 main sur 7, mais celles qu'on sépare vraiment sont rares. Le plus utile est de connaître par cœur les trois règles qui couvrent plus des trois quarts des paires (77 %) : As et 8 toujours, 10 et 5 jamais.</li>
+        <li><strong>N'attends pas une paire d'As.</strong> Elle arrive 1 fois sur 176, soit environ une fois toutes les 3 heures à 60 tours par heure. Une séance sans A-A est la norme, pas une anomalie : voir notre page sur l'<a href="/blog/erreur-du-joueur/">erreur du joueur</a>.</li>
+        <li><strong>Cherche les règles de ta table.</strong> Doublement après partage (DAS), nombre de re-partages, paire de 10 strictement identique ou non : chaque règle déplace un peu ces chiffres.</li>
+        <li><strong>Entraîne-toi sur les paires.</strong> Notre mode <a href="/jeux/entrainement-strategie/">entraînement à la stratégie</a> te fait travailler les mains sans risque, et le <a href="/jeux/blackjack/">blackjack gratuit</a> te laisse constater ces fréquences par toi-même.</li>
+      </ol>
+      <p>Une dernière remarque : si une offre de bienvenue te pousse à jouer beaucoup de mains, ces fréquences ne changent pas. Les paires, les séparations et l'avantage du casino restent les mêmes avec ou sans bonus. Lis les conditions de mise avant de t'engager, comme expliqué dans notre page <a href="/bonus/bonus-blackjack/">bonus blackjack</a>.</p>
+
+      <div class="callout">
+        <p><strong>Le blackjack reste un jeu où le casino garde un léger avantage.</strong> Connaître la fréquence des paires t'aide à décider vite et sans stress, mais aucune stratégie ne garantit un gain. Fixe ton budget avant de jouer et arrête-toi quand il est atteint.</p>
+      </div>
+
+      <div class="practice">
+        <div>
+          <p class="practice-title">Entraîne-toi sans risque</p>
+          <p>Joue des mains gratuites et vérifie toi-même la fréquence de tes paires.</p>
+        </div>
+        <div class="row">
+          <a class="btn btn-primary btn-lg" href="/jeux/blackjack/">Jouer au blackjack gratuit</a>
+          <a class="btn btn-ghost btn-lg" href="/tableau/">Voir le tableau</a>
+        </div>
+      </div>
+
+      <h2 id="methode">Notre méthode de calcul</h2>
+      <p>Tous les chiffres de cette page sont <strong>calculés par nos soins</strong>. Aucun ne vient d'un tiers. Voici les règles supposées, pour que tu puisses les vérifier :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <caption>Règles et paramètres du calcul</caption>
+          <tbody>
+            <tr><th scope="row">Sabot</th><td>6 jeux de 52 cartes (312 cartes, dont 96 de valeur 10)</td></tr>
+            <tr><th scope="row">Croupier</th><td>S17 (reste sur 17 souple) ; vérifie son blackjack avec un As ou une carte à 10 avant que tu joues</td></tr>
+            <tr><th scope="row">Blackjack</th><td>Payé 3:2</td></tr>
+            <tr><th scope="row">Doublement</th><td>Sur les deux premières cartes, y compris après partage (DAS)</td></tr>
+            <tr><th scope="row">Partage</th><td>Jusqu'à 4 mains ; une seule carte sur chaque As séparé ; pas de re-partage des As</td></tr>
+            <tr><th scope="row">Abandon, assurance</th><td>Non proposé, jamais prise</td></tr>
+            <tr><th scope="row">Joueur</th><td>Stratégie de base de notre <a href="/tableau/">tableau</a>, mise unique, sans comptage</td></tr>
+            <tr><th scope="row">Simulation</th><td>10 000 000 de tours en 5 séries de 2 millions, graines 20261217 à 20261221, sabot rebattu quand 75 % des cartes sont sorties</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>Calcul exact.</strong> Les chances de recevoir une paire sont des dénombrements : on tire les cartes dans l'ordre (première carte du joueur, carte visible du croupier, deuxième carte du joueur, puis carte cachée du croupier) en retirant chaque carte du sabot, et on additionne les probabilités des cas où la stratégie dit « séparer ». Pour les tours où le croupier vérifie son blackjack, on retire ceux où il l'a.</p>
+      <p><strong>Simulation.</strong> Elle sert à vérifier le calcul exact (14,49 % de paires de même valeur contre 14,52 %, 2,61 % de séparations contre 2,60 %) et à mesurer ce que le dénombrement ne donne pas facilement : le résultat des tours séparés et la fréquence des re-partages. Elle est de la même famille que notre <a href="/blog/etude-10-millions-de-mains-blackjack/">étude sur 10 millions de mains</a>.</p>
+      <p><strong>Limites.</strong> Un croupier qui tire sur 17 souple, un nombre de jeux différent ou une règle de re-partage plus stricte déplacent un peu les pourcentages, mais pas l'ordre de grandeur. Les résultats nets du tableau des tours séparés dépendent de la stratégie suivie : lis-les comme des ordres de grandeur, pas comme une promesse.</p>
+
+      <aside class="sources" aria-label="Sources">
+        <p class="src-title">Sources</p>
+        <ul>
+          <li>Calcul Tuto Blackjack (17 décembre 2026) : dénombrement exact sur 6 jeux, S17, DAS, 3:2, croupier qui vérifie son blackjack.</li>
+          <li>Simulation Tuto Blackjack (17 décembre 2026) : 10 000 000 de tours, graines 20261217 à 20261221, décisions issues de notre <a href="/tableau/">tableau de stratégie de base</a>.</li>
+        </ul>
+        <p>Aucun chiffre de cet article ne vient d'un tiers. Les règles de ta table font foi : vérifie dans l'aide du jeu les paiements, le doublement après partage et le nombre de re-partages. Notre méthode de vérification est décrite sur la page <a href="/a-propos/#methode">à propos</a>.</p>
+      </aside>
+
+      <div class="bonus-side bonus-cta">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="inline-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+
+      <h2 id="faq">Questions fréquentes</h2>
+      <div class="faq">
+        <details open><summary>Quelle est la probabilité d'avoir une paire au blackjack ?</summary><div class="faq-a">Avec 6 jeux, tes deux premières cartes forment une paire de même valeur dans 14,5 % des mains (environ 1 sur 7). Si on exige deux cartes strictement identiques, c'est 7,4 % (1 sur 13,5).</div></details>
+        <details><summary>Quelle est la probabilité de recevoir une paire d'As ?</summary><div class="faq-a">0,57 %, soit environ 1 main sur 176 avec 6 jeux (24/312 × 23/311). Elle est identique à celle de 2-2, 6-6 ou 8-8. Avec un seul jeu, c'est 1 fois sur 221.</div></details>
+        <details><summary>À quelle fréquence faut-il séparer une paire ?</summary><div class="faq-a">Avec la stratégie de base (6 jeux, S17, DAS), tu sépares 2,6 % des tours, un peu plus d'un tour sur 38. Les paires de 10 et de 5 ne sont jamais séparées, et A-A et 8-8 le sont toujours.</div></details>
+        <details><summary>Pourquoi la paire de 10 est-elle si fréquente ?</summary><div class="faq-a">Parce que 10, valet, dame et roi valent tous 10 : 96 cartes sur 312. Si ta première carte vaut 10, la deuxième vaut aussi 10 dans 30,5 % des cas. Résultat : 9,4 % des mains sont une paire de 10, mais on ne la sépare jamais.</div></details>
+        <details><summary>Quelles paires faut-il toujours séparer ?</summary><div class="faq-a">As-As et 8-8, contre toutes les cartes du croupier. Elles arrivent ensemble dans 1,14 % des tours, soit 1 fois sur 88. Les détails sont dans nos pages sur la <a href="/blog/paire-d-as-blackjack/">paire d'As</a> et la <a href="/blog/paire-de-8-contre-10-blackjack/">paire de 8</a>.</div></details>
+        <details><summary>Une paire reçue augmente-t-elle ma chance d'en recevoir une autre ?</summary><div class="faq-a">Non. Chaque tour repart d'un sabot presque inchangé : avoir reçu une paire au tour précédent ne change pas la probabilité du suivant, pas plus qu'une série de défaites ne change la suite.</div></details>
+      </div>
+    </article>
+    <aside aria-label="Pour aller plus loin">
+      ﻿<div class="bonus-side">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="side-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+      <div class="card aside-card">
+        <div class="icon-tile gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div>
+        <h3>Le tableau complet</h3>
+        <p>Toutes les décisions de la stratégie de base, paires comprises, par carte du croupier.</p>
+        <a class="btn btn-primary btn-sm btn-block" href="/tableau/">Voir le tableau</a>
+      </div>
+      <div class="card aside-list">
+        <h3>À lire ensuite</h3>
+        <ul>
+          <li><a href="/blog/split-blackjack/">Split au blackjack</a></li>
+          <li><a href="/blog/paire-d-as-blackjack/">Paire d'As</a></li>
+          <li><a href="/blog/probabilites-blackjack/">Probabilités au blackjack</a></li>
+          <li><a href="/blog/serie-de-defaites-blackjack/">Série de défaites</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section bg-alt">
+  <div class="container">
+    <div class="section-head"><h2>Continue ta <span class="accent">lecture</span></h2></div>
+    <div class="grid g3">
+      <a class="card post-card" href="/blog/split-blackjack/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/split-blackjack-480.avif 480w, /assets/img/photos/opt/split-blackjack-800.avif 800w, /assets/img/photos/opt/split-blackjack-1200.avif 1200w, /assets/img/photos/opt/split-blackjack-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/split-blackjack-480.webp 480w, /assets/img/photos/opt/split-blackjack-800.webp 800w, /assets/img/photos/opt/split-blackjack-1200.webp 1200w, /assets/img/photos/opt/split-blackjack-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/split-blackjack.jpg" alt="Joueur de blackjack qui sépare une paire de 8 en deux mains sur un tapis bleu, deux piles de jetons identiques devant les cartes" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Stratégie</span></div>
+        <h3>Split au blackjack</h3><p>Quand séparer une paire, paire par paire, selon la carte du croupier.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/blog/probabilites-blackjack/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/regles-du-blackjack-480.avif 480w, /assets/img/photos/opt/regles-du-blackjack-800.avif 800w, /assets/img/photos/opt/regles-du-blackjack-1200.avif 1200w, /assets/img/photos/opt/regles-du-blackjack-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/regles-du-blackjack-480.webp 480w, /assets/img/photos/opt/regles-du-blackjack-800.webp 800w, /assets/img/photos/opt/regles-du-blackjack-1200.webp 1200w, /assets/img/photos/opt/regles-du-blackjack-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/regles-du-blackjack.jpg" alt="Croupier distribuant les cartes sur une table de blackjack" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Calculs</span></div>
+        <h3>Probabilités au blackjack</h3><p>Gagner, sauter, voir le croupier dépasser 21 : les chiffres.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/blog/egalite-blackjack/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/regles-du-blackjack-480.avif 480w, /assets/img/photos/opt/regles-du-blackjack-800.avif 800w, /assets/img/photos/opt/regles-du-blackjack-1200.avif 1200w, /assets/img/photos/opt/regles-du-blackjack-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/regles-du-blackjack-480.webp 480w, /assets/img/photos/opt/regles-du-blackjack-800.webp 800w, /assets/img/photos/opt/regles-du-blackjack-1200.webp 1200w, /assets/img/photos/opt/regles-du-blackjack-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/regles-du-blackjack.jpg" alt="Croupier distribuant les cartes sur une table de blackjack bleu nuit" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Règles</span></div>
+        <h3>Égalité au blackjack</h3><p>À quelle fréquence tu récupères ta mise, et pourquoi.</p><span class="more">Lire</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="f-brand">
+      <a class="logo" href="/"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+      <p>Le site pour apprendre le blackjack et le poker gratuitement : tutos, tableau de stratégie de base et jeux d'entraînement.</p>
+      <p class="f-18"><span class="pill-18">18+</span> Les jeux d'argent comportent des risques : endettement, dépendance. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays ou lis notre page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+    </div>
+    <div><p class="f-title">Apprendre</p><ul><li><a href="/tuto/">Tous les tutos</a></li><li><a href="/tableau/">Tableau de stratégie</a></li><li><a href="/tuto/regles-du-blackjack/">Règles du blackjack</a></li><li><a href="/tuto/compter-les-cartes/">Compter les cartes</a></li><li><a href="/blog/">Blog</a></li></ul></div><div><p class="f-title">Jouer gratuitement</p><ul><li><a href="/jeux/">Jeux de blackjack</a></li><li><a href="/jeux/blackjack/">Blackjack gratuit</a></li><li><a href="/roulette/">Roulette gratuite</a></li><li><a href="/poker/">Poker contre des bots</a></li><li><a href="/poker/texas-holdem/">Texas Hold'em gratuit</a></li></ul></div><div><p class="f-title">Tuto Blackjack</p><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/bonus/">Bonus</a></li><li><a href="/jeu-responsable/">Jeu responsable</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Tuto Blackjack</span><span>Site éducatif indépendant. Contient des liens affiliés.</span></div>
+</footer>
+</div>
+<div class="modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Fermer">×</button>
+    <div class="modal-head"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><h2 id="auth-title">Crée ton compte</h2><p id="auth-sub">Sauvegarde tes scores, ta progression et tes jetons fictifs.</p></div>
+    <div class="auth-providers">
+      <button class="btn btn-provider" type="button" data-provider="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Continuer avec Google</button>
+      <button class="btn btn-provider btn-discord" type="button" data-provider="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.3 20.3 0 0 0 .1 18a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.8 19.8 0 0 0 6-3c.5-5.4-.9-10-3.6-13.6zM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Continuer avec Discord</button>
+    </div>
+    <div class="sep"><span>ou par email</span></div>
+    <form class="auth-form" id="auth-form" novalidate>
+      <label class="field"><span>Adresse email</span><input class="input" type="email" name="email" autocomplete="email" placeholder="toi@exemple.fr" required></label>
+      <button class="btn btn-primary btn-block" type="submit">Recevoir mon lien de connexion</button>
+      <p class="form-note">Pas de mot de passe : on t'envoie un lien magique. En continuant, tu confirmes avoir 18 ans ou plus et acceptes la <a href="/confidentialite/">politique de confidentialité</a>.</p>
+    </form>
+    <p class="auth-switch" id="auth-switch"></p>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="/assets/js/site-5GQDVQX3.js"></script>
+  
+</body>
+</html>

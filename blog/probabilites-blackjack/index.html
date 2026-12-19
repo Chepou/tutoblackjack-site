@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Probabilités au blackjack : tes chances, calculées</title>
+  <meta name="description" content="Probabilité de gagner au blackjack, chance que le croupier dépasse 21 selon sa carte, risque de bust en tirant : nos calculs exacts et un calculateur.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://tutoblackjack.com/blog/probabilites-blackjack/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tuto Blackjack">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Probabilités au blackjack : les vrais chiffres, main par main">
+  <meta property="og:description" content="Probabilité de gagner au blackjack, chance que le croupier dépasse 21 selon sa carte, risque de bust en tirant : nos calculs exacts et un calculateur.">
+  <meta property="og:url" content="https://tutoblackjack.com/blog/probabilites-blackjack/">
+  <meta property="og:image" content="https://tutoblackjack.com/assets/img/photos/jeux-blackjack.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Croupier qui distribue des cartes face cachée sur une table de blackjack bleu nuit, devant une pile de jetons">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Probabilités au blackjack : les vrais chiffres, main par main">
+  <meta name="twitter:description" content="Probabilité de gagner au blackjack, chance que le croupier dépasse 21 selon sa carte, risque de bust en tirant : nos calculs exacts et un calculateur.">
+  <meta name="twitter:image" content="https://tutoblackjack.com/assets/img/photos/jeux-blackjack.jpg">
+  <meta name="theme-color" content="#070d1c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/img/photos/jeux-blackjack.jpg" imagesrcset="/assets/img/photos/opt/jeux-blackjack-480.avif 480w, /assets/img/photos/opt/jeux-blackjack-800.avif 800w, /assets/img/photos/opt/jeux-blackjack-1200.avif 1200w, /assets/img/photos/opt/jeux-blackjack-1600.avif 1600w" imagesizes="(max-width: 1240px) 100vw, 1200px" type="image/avif" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/site-O7IF3EWV.css">
+  <link rel="stylesheet" href="/assets/css/blog-COACAJDI.css">
+  <link rel="modulepreload" href="/assets/js/chunks/chunk-FKJCXGJV.js">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tutoblackjack.com/#org","name":"Tuto Blackjack","url":"https://tutoblackjack.com/","description":"Site éducatif gratuit sur le blackjack, la roulette, le poker et les casinos en ligne : règles, tableau de stratégie de base, guides, avis de casinos et jeux d'entraînement avec jetons fictifs.","logo":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/logo-512.png","width":512,"height":512},"publishingPrinciples":"https://tutoblackjack.com/a-propos/","knowsAbout":["Blackjack","Stratégie de base","Comptage de cartes","Roulette","Texas hold'em","Casino en ligne","Bonus de casino","Machines à sous","Baccarat","Licences de jeux d'argent","Jeu responsable"]},{"@type":"WebSite","@id":"https://tutoblackjack.com/#website","url":"https://tutoblackjack.com/","name":"Tuto Blackjack","alternateName":"TutoBlackjack","inLanguage":"fr","publisher":{"@id":"https://tutoblackjack.com/#org"}},{"@type":"WebPage","@id":"https://tutoblackjack.com/blog/probabilites-blackjack/#webpage","url":"https://tutoblackjack.com/blog/probabilites-blackjack/","name":"Probabilités au blackjack : tes chances, calculées","description":"Probabilité de gagner au blackjack, chance que le croupier dépasse 21 selon sa carte, risque de bust en tirant : nos calculs exacts et un calculateur.","inLanguage":"fr","isPartOf":{"@id":"https://tutoblackjack.com/#website"},"breadcrumb":{"@id":"https://tutoblackjack.com/blog/probabilites-blackjack/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/photos/jeux-blackjack.jpg","width":1600,"height":900},"datePublished":"2026-12-12","dateModified":"2026-12-17"},{"@type":"BreadcrumbList","@id":"https://tutoblackjack.com/blog/probabilites-blackjack/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://tutoblackjack.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tutoblackjack.com/blog/"},{"@type":"ListItem","position":3,"name":"Probabilités","item":"https://tutoblackjack.com/blog/probabilites-blackjack/"}]},{"@type":"BlogPosting","@id":"https://tutoblackjack.com/blog/probabilites-blackjack/#article","headline":"Probabilités au blackjack : tes chances, calculées","description":"Probabilité de gagner une main, de voir le croupier dépasser 21 selon sa carte visible et de sauter en tirant, calculées par énumération exacte et comparées aux tables de référence.","image":"https://tutoblackjack.com/assets/img/photos/jeux-blackjack.jpg","datePublished":"2026-12-12T09:00:00+01:00","dateModified":"2026-12-12T09:00:00+01:00","inLanguage":"fr","author":{"@id":"https://tutoblackjack.com/#org"},"publisher":{"@id":"https://tutoblackjack.com/#org"},"mainEntityOfPage":{"@id":"https://tutoblackjack.com/blog/probabilites-blackjack/#webpage"},"isPartOf":{"@type":"Blog","@id":"https://tutoblackjack.com/blog/#blog","name":"Blog Tuto Blackjack","url":"https://tutoblackjack.com/blog/"},"articleSection":"Probabilités","keywords":"probabilité blackjack, probabilité de gagner au blackjack, probabilité que le croupier dépasse 21, chance de bust blackjack"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quelle est la probabilité de gagner une main de blackjack ?","acceptedAnswer":{"@type":"Answer","text":"Avec la stratégie de base, tu gagnes environ 42,4 % des mains, tu en perds environ 49,1 % et environ 8,5 % se terminent par une égalité, selon les calculs du Wizard of Odds."}},{"@type":"Question","name":"Quelle est la probabilité que le croupier dépasse 21 ?","acceptedAnswer":{"@type":"Answer","text":"Environ 28 % des mains, toutes cartes visibles confondues, sur un sabot de 6 jeux où le croupier reste sur 17 souple. Elle dépend surtout de sa carte visible : 42,3 % avec un 6, 26,2 % avec un 7, 23 % avec un 10 et 16,7 % avec un As une fois le blackjack écarté."}},{"@type":"Question","name":"Avec quelle carte le croupier saute-t-il le plus souvent ?","acceptedAnswer":{"@type":"Answer","text":"Avec un 6 (42,3 %), juste devant le 5 (41,8 %) et le 4 (39,6 %). Ce sont les cartes contre lesquelles le tableau de stratégie de base te fait le plus souvent rester ou doubler."}},{"@type":"Question","name":"Quelle est ma chance de bust si je tire sur 16 ?","acceptedAnswer":{"@type":"Answer","text":"Avec un 16 dur, huit valeurs sur treize te font dépasser 21 (du 6 au roi), soit environ 61,5 %. Contre un 7 ou plus, tirer reste pourtant le meilleur choix, car rester sur 16 ne gagne que si le croupier saute."}},{"@type":"Question","name":"Pourquoi rester sur 12 contre un 4, un 5 ou un 6 ?","acceptedAnswer":{"@type":"Answer","text":"Parce que le croupier saute environ 40 à 42 % du temps avec ces cartes. Rester coûte alors un peu moins cher que de tirer avec 30,8 % de risque de sauter toi-même. Contre un 2 ou un 3, il saute moins souvent et tu tires."}},{"@type":"Question","name":"Les probabilités sont-elles les mêmes au blackjack en ligne ?","acceptedAnswer":{"@type":"Answer","text":"Oui, si les règles sont les mêmes (nombre de jeux, croupier qui reste sur 17 souple). Un blackjack en ligne à générateur aléatoire mélange les cartes à chaque main, ce qui rend le comptage de cartes inutile, mais ne change pas les probabilités d'une main isolée."}}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="/" aria-label="Tuto Blackjack, accueil"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+    <nav class="nav" aria-label="Navigation principale"><ul><li><a class="nav-link" href="/">Accueil</a></li><li class="has-sub"><a class="nav-link" href="/bonus/" aria-haspopup="true">Bonus<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Bonus</p><ul><li><a href="/bonus/bonus-casino-en-ligne/"><b>Bonus casino en ligne 2027</b><span>Types, wager et comparatif</span></a></li><li><a href="/bonus/bonus-casino-gratuit/"><b>Bonus casino gratuit</b><span>Ce qui est vraiment offert</span></a></li><li><a href="/bonus/casino-en-ligne/"><b>Casino en ligne 2027</b><span>Bien choisir un site sûr</span></a></li><li><a href="/bonus/bonus-sans-depot/"><b>Bonus sans dépôt</b><span>Jouer sans rien déposer</span></a></li><li><a href="/bonus/free-spins/"><b>Free spins</b><span>Les tours gratuits expliqués</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Guides</p><ul><li><a href="/bonus/bonus-de-bienvenue/"><b>Bonus de bienvenue</b><span>Le premier dépôt doublé</span></a></li><li><a href="/bonus/bonus-blackjack/"><b>Bonus blackjack</b><span>Wager et jeux exclus</span></a></li><li><a href="/bonus/cashback-casino/"><b>Cashback casino</b><span>Une part des pertes rendue</span></a></li><li><a href="/casinos/"><b>Comparateur casinos</b><span>Avis sur les grandes marques</span></a></li></ul></div></div><a class="sub-all" href="/bonus/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/jeux/" aria-haspopup="true">Blackjack<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/jeux/blackjack/"><b>Blackjack gratuit</b><span>Une vraie table, jetons fictifs</span></a></li><li><a href="/jeux/entrainement-strategie/"><b>Entraînement éclair</b><span>La bonne décision en 5 secondes</span></a></li><li><a href="/jeux/quiz-blackjack/"><b>Quiz blackjack</b><span>20 questions pour tester tes bases</span></a></li><li><a href="/jeux/compteur-de-cartes/"><b>Compteur de cartes</b><span>Entraîne ton compte Hi-Lo</span></a></li><li><a href="/jeux/total-eclair/"><b>Total éclair</b><span>Calcule la valeur des mains, vite</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-du-blackjack/"><b>Règles du blackjack</b><span>Le guide complet, en 11 min de lecture</span></a></li><li><a href="/tuto/mains-dures-et-souples/"><b>Mains dures et souples</b><span>Compter une main avec un As</span></a></li><li><a href="/tuto/compter-les-cartes/"><b>Compter les cartes</b><span>La méthode Hi-Lo expliquée</span></a></li><li><a href="/tuto/gestion-de-bankroll/"><b>Gestion de bankroll</b><span>Fixer ses mises et ses limites</span></a></li><li><a href="/tuto/variantes-du-blackjack/"><b>Variantes du blackjack</b><span>Européen, américain, live…</span></a></li></ul></div></div><a class="sub-all" href="/jeux/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/roulette/" aria-haspopup="true">Roulette<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/roulette/roulette-europeenne/"><b>Roulette européenne</b><span>Une vraie roue, jetons fictifs</span></a></li><li><a href="/roulette/roulette-americaine/"><b>Roulette américaine</b><span>Avec le double zéro</span></a></li><li><a href="/roulette/quiz-mises/"><b>Quiz des mises</b><span>Combien paie chaque mise ?</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/roulette/regles-de-la-roulette/"><b>Règles de la roulette</b><span>Mises, gains et déroulé d'un tour</span></a></li><li><a href="/roulette/strategies-roulette/"><b>Stratégies de roulette</b><span>Martingale, d'Alembert : la vérité</span></a></li></ul></div></div><a class="sub-all" href="/roulette/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/poker/" aria-haspopup="true">Poker<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/poker/texas-holdem/"><b>Texas Hold'em</b><span>Table de 6 contre 5 bots</span></a></li><li><a href="/poker/heads-up/"><b>Heads-up Hold'em</b><span>Un contre un face à un bot</span></a></li><li><a href="/poker/five-card-draw/"><b>Poker 5 cartes</b><span>Le poker fermé classique</span></a></li><li><a href="/poker/video-poker/"><b>Vidéo poker</b><span>Jacks or Better en solo</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-texas-holdem/"><b>Règles du Texas Hold'em</b><span>La variante de poker la plus répandue</span></a></li><li><a href="/tuto/classement-mains-poker/"><b>Classement des mains</b><span>De la quinte flush royale à la carte haute</span></a></li></ul></div></div><a class="sub-all" href="/poker/">Tout voir</a></div></li><li><a class="nav-link" href="/tableau/">Tableau</a></li><li><a class="nav-link active" href="/blog/" aria-current="page">Blog</a></li></ul></nav>
+    <div class="topbar-right" id="account">
+      <button class="btn btn-ghost btn-sm" type="button" data-auth="login">Connexion</button>
+      <button class="btn btn-primary btn-sm" type="button" data-auth="signup">Inscription</button>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-controls="mnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Navigation mobile"><a class="mnav-link" href="/">Accueil</a><details class="mnav-group"><summary class="mnav-link">Bonus</summary>
+      <a class="mnav-sub" href="/bonus/">Tout voir</a><a class="mnav-sub" href="/bonus/bonus-casino-en-ligne/">Bonus casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-casino-gratuit/">Bonus casino gratuit</a><a class="mnav-sub" href="/bonus/casino-en-ligne/">Casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-sans-depot/">Bonus sans dépôt</a><a class="mnav-sub" href="/bonus/free-spins/">Free spins</a><a class="mnav-sub" href="/bonus/bonus-de-bienvenue/">Bonus de bienvenue</a><a class="mnav-sub" href="/bonus/bonus-blackjack/">Bonus blackjack</a><a class="mnav-sub" href="/bonus/cashback-casino/">Cashback casino</a><a class="mnav-sub" href="/casinos/">Comparateur casinos</a></details><details class="mnav-group"><summary class="mnav-link">Blackjack</summary>
+      <a class="mnav-sub" href="/jeux/">Tout voir</a><a class="mnav-sub" href="/jeux/blackjack/">Blackjack gratuit</a><a class="mnav-sub" href="/jeux/entrainement-strategie/">Entraînement éclair</a><a class="mnav-sub" href="/jeux/quiz-blackjack/">Quiz blackjack</a><a class="mnav-sub" href="/jeux/compteur-de-cartes/">Compteur de cartes</a><a class="mnav-sub" href="/jeux/total-eclair/">Total éclair</a><a class="mnav-sub" href="/tuto/regles-du-blackjack/">Règles du blackjack</a><a class="mnav-sub" href="/tuto/mains-dures-et-souples/">Mains dures et souples</a><a class="mnav-sub" href="/tuto/compter-les-cartes/">Compter les cartes</a><a class="mnav-sub" href="/tuto/gestion-de-bankroll/">Gestion de bankroll</a><a class="mnav-sub" href="/tuto/variantes-du-blackjack/">Variantes du blackjack</a></details><details class="mnav-group"><summary class="mnav-link">Roulette</summary>
+      <a class="mnav-sub" href="/roulette/">Tout voir</a><a class="mnav-sub" href="/roulette/roulette-europeenne/">Roulette européenne</a><a class="mnav-sub" href="/roulette/roulette-americaine/">Roulette américaine</a><a class="mnav-sub" href="/roulette/quiz-mises/">Quiz des mises</a><a class="mnav-sub" href="/roulette/regles-de-la-roulette/">Règles de la roulette</a><a class="mnav-sub" href="/roulette/strategies-roulette/">Stratégies de roulette</a></details><details class="mnav-group"><summary class="mnav-link">Poker</summary>
+      <a class="mnav-sub" href="/poker/">Tout voir</a><a class="mnav-sub" href="/poker/texas-holdem/">Texas Hold'em</a><a class="mnav-sub" href="/poker/heads-up/">Heads-up Hold'em</a><a class="mnav-sub" href="/poker/five-card-draw/">Poker 5 cartes</a><a class="mnav-sub" href="/poker/video-poker/">Vidéo poker</a><a class="mnav-sub" href="/tuto/regles-texas-holdem/">Règles du Texas Hold'em</a><a class="mnav-sub" href="/tuto/classement-mains-poker/">Classement des mains</a></details><a class="mnav-link" href="/tableau/">Tableau</a><a class="mnav-link active" href="/blog/">Blog</a>
+    <div class="mnav-auth"><button class="btn btn-ghost" type="button" data-auth="login">Connexion</button><button class="btn btn-primary" type="button" data-auth="signup">Inscription</button></div>
+  </nav>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<nav class="crumbs container" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Probabilités</li></ol></nav>
+<main id="contenu" tabindex="-1">
+<section class="page-hero post-hero">
+  <div class="container">
+    <div class="row"><span class="badge">Probabilités</span><span class="badge">Stratégie</span></div>
+    <h1><span class="accent">Probabilités</span> au blackjack : tes chances, calculées</h1>
+    <p class="lead">Combien de mains tu gagnes, combien de fois le croupier saute avec un 6 ou un 10, quel risque tu prends en tirant sur 15. On a fait tourner les calculs nous-mêmes, carte par carte, puis on les a comparés aux tables de référence.</p>
+    <div class="byline"><img class="avatar" src="/assets/img/avatar-tuto-blackjack.webp" alt="" width="38" height="38" decoding="async"><span>Par <a href="/a-propos/#qui"><b>Tuto Blackjack</b></a></span><span>·</span><span>Publié le <time datetime="2026-12-12">12 décembre 2026</time></span><span>·</span><span>9 min de lecture</span></div>
+    <figure class="hero-figure post-cover">
+      <picture><source type="image/avif" srcset="/assets/img/photos/opt/jeux-blackjack-480.avif 480w, /assets/img/photos/opt/jeux-blackjack-800.avif 800w, /assets/img/photos/opt/jeux-blackjack-1200.avif 1200w, /assets/img/photos/opt/jeux-blackjack-1600.avif 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><source type="image/webp" srcset="/assets/img/photos/opt/jeux-blackjack-480.webp 480w, /assets/img/photos/opt/jeux-blackjack-800.webp 800w, /assets/img/photos/opt/jeux-blackjack-1200.webp 1200w, /assets/img/photos/opt/jeux-blackjack-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><img src="/assets/img/photos/jeux-blackjack.jpg" alt="Croupier qui distribue des cartes face cachée sur une table de blackjack bleu nuit, devant une pile de jetons" width="1600" height="900" fetchpriority="high" decoding="async"></picture>
+    </figure>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container article-layout">
+    <article class="prose">
+      <div class="answer"><b>La réponse</b><span>En appliquant la stratégie de base, tu <strong>gagnes environ 42,4 %</strong> des mains, tu en <strong>perds environ 49,1 %</strong> et <strong>8,5 %</strong> finissent sur une égalité (calculs du Wizard of Odds). Le croupier dépasse 21 dans environ <strong>28 %</strong> des mains : 42 % quand il montre un 6, 23 % avec un 10, 12 % avec un As.</span></div>
+
+      <nav class="toc" aria-label="Sommaire">
+        <h2>Sommaire</h2>
+        <ol>
+          <li><a href="#gagner">Quelle est la probabilité de gagner au blackjack ?</a></li>
+          <li><a href="#croupier">La probabilité que le croupier dépasse 21</a></li>
+          <li><a href="#bust">Ta chance de bust quand tu tires une carte</a></li>
+          <li><a href="#douze">Pourquoi on reste sur 12 contre 4, 5 ou 6</a></li>
+          <li><a href="#strategie">Ce que ces chiffres changent pour ta stratégie</a></li>
+          <li><a href="#calculateur">Le calculateur de probabilités</a></li>
+          <li><a href="#methode">Comment on a calculé ces chiffres</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="gagner">Quelle est la probabilité de gagner au blackjack ?</h2>
+      <p>Avec la stratégie de base, voici comment se répartissent les mains, d'après les calculs publiés par le Wizard of Odds (Michael Shackleford), une référence mathématique du jeu. Ils sont donnés pour un sabot mélangé avec une carte de coupe ; le tableau de règles qui les précède sur la même page porte sur 6 jeux, croupier qui reste sur 17 souple : Pourquoi ce seuil : <a href="/blog/pourquoi-croupier-tire-jusqu-a-16/">pourquoi le croupier tire jusqu'à 16</a>.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Issue d'une main</th><th scope="col">Probabilité</th></tr></thead>
+          <tbody>
+            <tr><td>Tu gagnes</td><td>42,43 %</td></tr>
+            <tr><td>Égalité</td><td>8,48 %</td></tr>
+            <tr><td>Tu perds</td><td>49,09 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Tu perds donc plus souvent que tu ne gagnes, d'environ 6,7 points. Pourtant, l'avantage du casino tombe vers 0,5 % avec la stratégie de base. Pourquoi l'écart final est-il si petit ? Parce que toutes les mains gagnées ne rapportent pas la même chose :</p>
+      <ul>
+        <li><strong>Le blackjack paie 3 contre 2.</strong> Sur un sabot de 6 jeux, tu reçois un As et une carte à 10 points dans 4,75 % des mains (notre calcul : 2 × 24/312 × 96/311). Chacune rapporte 1,5 mise au lieu d'une.</li>
+        <li><strong>Les doublements.</strong> Tu doubles surtout quand tu es favori, donc tes mains gagnées pèsent plus lourd que tes mains perdues.</li>
+        <li><strong>Les partages.</strong> Séparer deux As ou deux 8 transforme une mauvaise main en deux départs corrects.</li>
+      </ul>
+      <p>Le pourcentage de mains gagnées ne dit donc pas tout, et il n'empêche pas les mauvais passages : nous avons chiffré les <a href="/blog/serie-de-defaites-blackjack/">séries de défaites au blackjack</a>. Ce qui compte, c'est l'argent gagné ou perdu en moyenne. Si la notion te paraît floue, notre article sur l'<a href="/blog/avantage-de-la-maison/">avantage de la maison</a> l'explique pas à pas. Et si tu découvres le jeu, commence par les <a href="/tuto/regles-du-blackjack/">règles du blackjack</a>.</p>
+      <p>Les égalités ont leur propre page : quels totaux les provoquent, contre quelle carte du croupier, et à quelle fréquence, mesurés sur 100 millions de tours dans notre article sur l'<a href="/blog/egalite-blackjack/">égalité au blackjack</a>.</p>
+
+      <h2 id="croupier">La probabilité que le croupier dépasse 21</h2>
+      <p>Le croupier n'a aucun choix : il tire jusqu'à 17 au moins, puis il s'arrête. Sa main finale dépend donc uniquement de sa carte visible et des cartes qui suivent. C'est ce qui permet de tout calculer à l'avance. Voici le résultat de notre programme pour un sabot de 6 jeux, croupier qui reste sur 17 souple, une fois qu'il a vérifié sa carte cachée et n'a pas blackjack :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <caption>Main finale du croupier selon sa carte visible (6 jeux, S17, après vérification du blackjack). Calcul Tuto Blackjack, arrondi à 0,1 point.</caption>
+          <thead><tr><th scope="col">Carte visible</th><th scope="col">17</th><th scope="col">18</th><th scope="col">19</th><th scope="col">20</th><th scope="col">21</th><th scope="col">Dépasse 21</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">2</th><td>14,0 %</td><td>13,4 %</td><td>13,0 %</td><td>12,4 %</td><td>11,8 %</td><td><strong>35,4 %</strong></td></tr>
+            <tr><th scope="row">3</th><td>13,4 %</td><td>13,1 %</td><td>12,5 %</td><td>12,1 %</td><td>11,5 %</td><td><strong>37,4 %</strong></td></tr>
+            <tr><th scope="row">4</th><td>13,1 %</td><td>12,4 %</td><td>12,1 %</td><td>11,6 %</td><td>11,2 %</td><td><strong>39,6 %</strong></td></tr>
+            <tr><th scope="row">5</th><td>12,2 %</td><td>12,2 %</td><td>11,8 %</td><td>11,2 %</td><td>10,8 %</td><td><strong>41,8 %</strong></td></tr>
+            <tr><th scope="row">6</th><td>16,6 %</td><td>10,6 %</td><td>10,6 %</td><td>10,2 %</td><td>9,7 %</td><td><strong>42,3 %</strong></td></tr>
+            <tr><th scope="row">7</th><td>36,9 %</td><td>13,8 %</td><td>7,8 %</td><td>7,9 %</td><td>7,4 %</td><td><strong>26,2 %</strong></td></tr>
+            <tr><th scope="row">8</th><td>12,9 %</td><td>36,0 %</td><td>12,9 %</td><td>6,9 %</td><td>6,9 %</td><td><strong>24,4 %</strong></td></tr>
+            <tr><th scope="row">9</th><td>12,0 %</td><td>11,7 %</td><td>35,2 %</td><td>12,0 %</td><td>6,1 %</td><td><strong>22,9 %</strong></td></tr>
+            <tr><th scope="row">10</th><td>12,1 %</td><td>12,1 %</td><td>12,1 %</td><td>36,8 %</td><td>3,8 %</td><td><strong>23,0 %</strong></td></tr>
+            <tr><th scope="row">As</th><td>18,8 %</td><td>18,9 %</td><td>18,9 %</td><td>18,9 %</td><td>7,7 %</td><td><strong>16,7 %</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Trois choses sautent aux yeux.</p>
+      <p><strong>Le 6 est la pire carte du croupier.</strong> Il dépasse 21 dans 42,3 % des cas. Avec un 4, un 5 ou un 6, il a beaucoup de chances de se retrouver sur 12 à 16 après sa deuxième carte, et il est obligé de tirer encore. Quatre valeurs sur treize valent 10 : chaque tirage sur 14, 15 ou 16 est risqué pour lui.</p>
+      <p><strong>Le saut entre 6 et 7 est brutal.</strong> On passe de 42,3 % à 26,2 %. Avec un 7 visible, une carte à 10 points lui donne 17 tout de suite, et il s'arrête. C'est pour ça que la colonne 7 du <a href="/tableau/">tableau de stratégie de base</a> ressemble à celle du 10, et pas à celle du 6.</p>
+      <p><strong>La carte visible se retrouve souvent dans le total final.</strong> Un 7 finit sur 17 dans 36,9 % des cas, un 8 sur 18 dans 36 %, un 9 sur 19 dans 35,2 %, un 10 sur 20 dans 36,8 %. Retiens le réflexe : « carte visible + 10 » est le total le plus probable du croupier.</p>
+      <p>Petit détail visible sur la ligne du 6 : il finit sur 17 dans 16,6 % des cas, plus que les autres petites cartes. C'est la règle S17 : avec As-6, le croupier a 17 souple et il reste.</p>
+      <p>Toutes cartes visibles confondues, le croupier dépasse 21 dans <strong>28,2 %</strong> des mains si l'on compte aussi celles où il a blackjack, et dans 29,6 % des mains où il n'a pas blackjack. Quand il montre un As, il a blackjack 30,9 % du temps avant vérification : la ligne As du tableau ne concerne que les mains restantes. Pour la question de l'assurance proposée à ce moment-là, la réponse détaillée est dans notre article sur l'<a href="/blog/assurance-blackjack/">assurance au blackjack</a> : tu la refuses. Le calcul complet, selon le nombre de jeux et après un As visible, est dans notre page <a href="/blog/probabilite-faire-blackjack/">probabilité de faire blackjack</a>.</p>
+
+      <h2 id="bust">Ta chance de bust quand tu tires une carte</h2>
+      <p>De ton côté, le calcul est plus simple : il suffit de compter les valeurs qui te font dépasser 21. Sur les treize valeurs d'un jeu, quatre comptent 10 (le 10, le valet, la dame et le roi), et l'As peut toujours compter 1. Pour un total dur, voici ta probabilité de sauter en tirant une seule carte :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <caption>Probabilité de dépasser 21 en tirant une carte, selon ton total dur (calcul en jeu infini : chaque valeur garde la même probabilité ; dans notre test à 6 jeux avec une main 10 + x contre un 6, l'écart reste sous 0,4 point).</caption>
+          <thead><tr><th scope="col">Ton total dur</th><th scope="col">Cartes qui te font sauter</th><th scope="col">Probabilité de bust</th></tr></thead>
+          <tbody>
+            <tr><td>11 ou moins</td><td>Aucune</td><td>0 %</td></tr>
+            <tr><td>12</td><td>10, J, Q, K (4 sur 13)</td><td>30,8 %</td></tr>
+            <tr><td>13</td><td>9 à K (5 sur 13)</td><td>38,5 %</td></tr>
+            <tr><td>14</td><td>8 à K (6 sur 13)</td><td>46,2 %</td></tr>
+            <tr><td>15</td><td>7 à K (7 sur 13)</td><td>53,8 %</td></tr>
+            <tr><td>16</td><td>6 à K (8 sur 13)</td><td>61,5 %</td></tr>
+            <tr><td>17</td><td>5 à K (9 sur 13)</td><td>69,2 %</td></tr>
+            <tr><td>18</td><td>4 à K (10 sur 13)</td><td>76,9 %</td></tr>
+            <tr><td>19</td><td>3 à K (11 sur 13)</td><td>84,6 %</td></tr>
+            <tr><td>20</td><td>2 à K (12 sur 13)</td><td>92,3 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Chaque point de plus ajoute une valeur dangereuse, soit environ 7,7 points de risque. Le cap symbolique se situe entre 14 et 15 : à partir de 15, tu sautes plus d'une fois sur deux.</p>
+      <p>Ce tableau ne vaut que pour les mains <strong>dures</strong>. Avec une main souple (un As compté 11), aucune carte ne peut te faire sauter : l'As repasse à 1. C'est pour ça qu'on tire sans hésiter sur 16 souple. La différence est détaillée dans notre tuto sur les <a href="/tuto/mains-dures-et-souples/">mains dures et souples</a>. Pour aller plus loin, la <a href="/blog/probabilite-bust-blackjack/">probabilité de bust au blackjack</a> est détaillée main par main (deux cartes, tirer jusqu'à 17, sabot de 6 jeux), nous avons chiffré s'il <a href="/blog/suivre-strategie-de-base-blackjack/">faut toujours suivre la stratégie de base</a>, et simulé <a href="/blog/combien-de-mains-blackjack-pour-gagner/">combien de mains de blackjack avant de gagner</a>.</p>
+      <p>Mais attention au piège : un risque de bust élevé ne veut pas dire qu'il faut rester. Avec 16 contre un 10, tu sautes 61,5 % du temps en tirant, et tu tires quand même. La bonne question n'est jamais « est-ce que je risque de sauter ? », mais « quel choix me fait perdre le moins en moyenne ? ».</p>
+
+      <h2 id="douze">Pourquoi on reste sur 12 contre 4, 5 ou 6</h2>
+      <p>Le 12 est la main où cette question est la plus serrée. Tu ne sautes que 30,8 % du temps en tirant, ce qui pousse beaucoup de joueurs à tirer contre tout. Pour trancher, on a calculé l'espérance de chaque choix : ce que tu gagnes ou perds en moyenne, en pourcentage de ta mise.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <caption>Espérance d'un 12 dur selon la carte du croupier (calcul Tuto Blackjack en jeu infini, S17, après vérification du blackjack ; « tirer » = tirer puis continuer au mieux).</caption>
+          <thead><tr><th scope="col">Carte du croupier</th><th scope="col">Rester</th><th scope="col">Tirer</th><th scope="col">Meilleur choix</th></tr></thead>
+          <tbody>
+            <tr><td>2</td><td>−29,3 %</td><td>−25,3 %</td><td>Tirer</td></tr>
+            <tr><td>3</td><td>−25,2 %</td><td>−23,4 %</td><td>Tirer</td></tr>
+            <tr><td>4</td><td>−21,1 %</td><td>−21,3 %</td><td><strong>Rester</strong></td></tr>
+            <tr><td>5</td><td>−16,7 %</td><td>−19,3 %</td><td><strong>Rester</strong></td></tr>
+            <tr><td>6</td><td>−15,4 %</td><td>−17,1 %</td><td><strong>Rester</strong></td></tr>
+            <tr><td>7</td><td>−47,5 %</td><td>−21,3 %</td><td>Tirer</td></tr>
+            <tr><td>10</td><td>−54,0 %</td><td>−38,1 %</td><td>Tirer</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Quand tu restes sur 12, tu ne gagnes que si le croupier saute : tu ne bats aucune main de 17 à 21. Ta chance dépend donc entièrement de la colonne « dépasse 21 » du premier tableau. Contre un 4, un 5 ou un 6, le croupier saute 40 à 42 % du temps : c'est assez pour que rester coûte moins cher que de prendre 30,8 % de risque de sauter toi-même.</p>
+      <p>Contre un 2 ou un 3, le croupier ne saute que 35 à 37 % du temps. Ces quelques points suffisent à faire basculer la décision : tu tires. Contre un 4, la différence est minuscule (0,2 point), mais elle penche du côté de rester.</p>
+      <p>Contre un 7 ou plus, aucune hésitation : rester te fait perdre près de la moitié de ta mise, voire plus. Le croupier ne saute qu'une fois sur quatre environ, et il termine souvent sur 17 ou mieux. Tirer coûte nettement moins cher.</p>
+      <p>Le même raisonnement explique le célèbre <a href="/blog/16-contre-10-blackjack/">16 contre 10</a> : rester ne gagne que les 23 % de mains où le croupier saute, tirer en sauve un peu plus, et les deux choix perdent environ 54 % de la mise. Notre calcul donne −54,04 % en restant et −53,98 % en tirant : c'est la décision la plus serrée de tout le tableau.</p>
+
+      <h2 id="strategie">Ce que ces chiffres changent pour ta stratégie</h2>
+      <p>Tu n'as pas besoin de retenir un seul pourcentage pour bien jouer. Le <a href="/tableau/">tableau de stratégie de base</a> les a déjà transformés en décisions. Mais comprendre la logique t'aide à le mémoriser (notre méthode pour <a href="/blog/memoriser-strategie-de-base-blackjack/">apprendre la stratégie de base</a> la découpe en quatre étapes) :</p>
+      <ul class="checklist">
+        <li><strong>Croupier sur 2 à 6</strong> : il est en danger. Avec 13 à 16 dur, tu restes et tu le laisses prendre le risque. Avec 12, tu restes contre 4 à 6.</li>
+        <li><strong>Croupier sur 7 à As</strong> : il finit souvent sur 17 ou plus. Avec 12 à 16 dur, tu tires, même si tu risques de sauter. L'écart entre tirer et rester, total par total, est chiffré dans <a href="/blog/quand-tirer-au-blackjack/">quand tirer au blackjack</a>.</li>
+        <li><strong>Doublements</strong> : ils se concentrent contre les cartes faibles du croupier, quand il a le plus de chances de sauter. Les cas sont détaillés dans <a href="/blog/quand-doubler-au-blackjack/">quand doubler au blackjack</a>.</li>
+        <li><strong>17 dur et plus</strong> : tu restes toujours. Tirer sur 17 te fait sauter 69,2 % du temps.</li>
+      </ul>
+      <p>Pour transformer tout ça en réflexes, joue des mains sans argent sur notre <a href="/jeux/blackjack/">blackjack gratuit</a> et vérifie tes décisions avec le tableau. Une fois la stratégie de base acquise, les probabilités changent légèrement selon les cartes déjà sorties : c'est le principe du <a href="/tuto/compter-les-cartes/">comptage de cartes</a>, qui ne fonctionne qu'à une table physique, pas sur un blackjack en ligne qui mélange à chaque main.</p>
+
+      <p>Si tu passes ensuite au jeu en ligne, ces probabilités ne changent pas avec une offre : lis les conditions de mise avant de la prendre.</p>
+      <div class="bonus-side bonus-cta">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="inline-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+
+      <h2 id="calculateur">Le calculateur de probabilités</h2>
+      <p>Choisis la carte du croupier et ton total dur. Le calculateur affiche ses chances de dépasser 21, ton risque de bust en tirant et, de 12 à 16, l'espérance de chaque choix.</p>
+      <div class="card" id="calc-proba">
+        <p><strong>Carte visible du croupier</strong></p>
+        <div class="row" role="group" aria-label="Carte visible du croupier">
+          <button type="button" class="btn btn-ghost btn-sm" data-up="2">2</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-up="3">3</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-up="4">4</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-up="5">5</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-up="6">6</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-up="7">7</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-up="8">8</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-up="9">9</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-up="10">10</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-up="As">As</button>
+        </div>
+        <p><strong>Ton total dur</strong></p>
+        <div class="row" role="group" aria-label="Ton total dur">
+          <button type="button" class="btn btn-ghost btn-sm" data-total="12">12</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-total="13">13</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-total="14">14</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-total="15">15</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-total="16">16</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-total="17">17</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-total="18">18</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-total="19">19</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-total="20">20</button>
+        </div>
+        <div data-out aria-live="polite"><noscript><p>Active JavaScript pour utiliser le calculateur, ou lis directement les tableaux ci-dessus.</p></noscript></div>
+      </div>
+
+      <h2 id="methode">Comment on a calculé ces chiffres</h2>
+      <p>Les tableaux du croupier et de l'espérance du 12 ne sont pas recopiés : ils sortent d'un petit programme écrit pour cet article. Il passe en revue toutes les suites de cartes possibles pour le croupier, en retirant à chaque fois la carte tirée du sabot de 6 jeux (312 cartes, moins sa carte visible). Il applique la règle S17, puis il additionne les probabilités de chaque total final.</p>
+      <p>On a ensuite comparé le résultat à la table « 6 decks, dealer stands on soft 17 » du Wizard of Odds, qui part de la même hypothèse (croupier ayant vérifié qu'il n'a pas blackjack). <strong>Les 60 valeurs sont identiques</strong> une fois arrondies à 0,01 point : par exemple 42,28 % de bust avec un 6, 23,02 % avec un 10 et 16,70 % avec un As, des deux côtés. Le taux global de 29,6 % et la probabilité de blackjack du croupier (4,75 %) concordent aussi.</p>
+      <p>Pour l'espérance du 12, on a utilisé un modèle à jeu infini (chaque valeur garde toujours la même probabilité), plus simple à calculer : il donne les mêmes décisions que la stratégie de base à 6 jeux, avec des écarts de l'ordre de quelques dixièmes de point sur les pourcentages. Les chances globales de gagner, perdre ou faire égalité viennent, elles, directement du Wizard of Odds : elles demandent de simuler toute la stratégie de base, doublements et partages compris. Nous l'avons fait ensuite dans notre <a href="/blog/etude-10-millions-de-mains-blackjack/">étude sur 10 millions de mains simulées</a>, qui compare aussi cinq profils de joueur.</p>
+
+      <div class="callout"><b>À retenir</b><span>Aucune probabilité ne te rend favori sur la durée : même en jouant parfaitement, tu perds un peu plus de mains que tu n'en gagnes, et le casino garde un léger avantage. Joue avec un budget fixé à l'avance, et lis notre tuto sur la <a href="/tuto/gestion-de-bankroll/">gestion de bankroll</a> avant de miser de l'argent réel.</span></div>
+
+      <aside class="sources" aria-label="Sources">
+        <p class="src-title">Sources</p>
+        <ul>
+          <li>Wizard of Odds (Michael Shackleford), <a href="https://wizardofodds.com/games/blackjack/dealer-odds-blackjack-us-rules/" rel="noopener" target="_blank">probabilités de la main finale du croupier après vérification du blackjack</a>, table « 6 Decks -- Dealer Stands on Soft 17 », consultée le 12 décembre 2026 : comparaison avec nos calculs, écart nul à 0,01 point près.</li>
+          <li>Wizard of Odds, <a href="https://wizardofodds.com/games/blackjack/appendix/4/" rel="noopener" target="_blank">variance au blackjack (appendice 4)</a>, consultée le 12 décembre 2026 : 42,43 % de mains gagnées, 8,48 % d'égalités et 49,09 % de mains perdues en stratégie de base, dans un jeu avec carte de coupe (la page ne précise pas les règles de ce résumé ; le tableau qui le précède porte sur 6 jeux, S17).</li>
+          <li>Calculs Tuto Blackjack (12 décembre 2026) : distribution finale du croupier par énumération exacte sur 6 jeux, règle S17 ; risque de bust et espérance rester/tirer en jeu infini.</li>
+        </ul>
+        <p>Les pourcentages sont arrondis et varient légèrement selon le nombre de jeux et les règles de la table. Notre façon de vérifier les chiffres est décrite sur la page <a href="/a-propos/#methode">à propos</a>.</p>
+      </aside>
+
+      <h2 id="faq">Questions fréquentes sur les probabilités au blackjack</h2>
+      <div class="faq">
+        <details open><summary>Quelle est la probabilité de gagner une main de blackjack ?</summary><div class="faq-a">Avec la stratégie de base, tu gagnes environ 42,4 % des mains, tu en perds environ 49,1 % et environ 8,5 % se terminent par une égalité, selon les calculs du Wizard of Odds.</div></details>
+        <details><summary>Quelle est la probabilité que le croupier dépasse 21 ?</summary><div class="faq-a">Environ 28 % des mains, toutes cartes visibles confondues, sur un sabot de 6 jeux où le croupier reste sur 17 souple. Elle dépend surtout de sa carte visible : 42,3 % avec un 6, 26,2 % avec un 7, 23 % avec un 10 et 16,7 % avec un As une fois le blackjack écarté.</div></details>
+        <details><summary>Avec quelle carte le croupier saute-t-il le plus souvent ?</summary><div class="faq-a">Avec un 6 (42,3 %), juste devant le 5 (41,8 %) et le 4 (39,6 %). Ce sont les cartes contre lesquelles le tableau de stratégie de base te fait le plus souvent rester ou doubler.</div></details>
+        <details><summary>Quelle est ma chance de bust si je tire sur 16 ?</summary><div class="faq-a">Avec un 16 dur, huit valeurs sur treize te font dépasser 21 (du 6 au roi), soit environ 61,5 %. Contre un 7 ou plus, tirer reste pourtant le meilleur choix, car rester sur 16 ne gagne que si le croupier saute.</div></details>
+        <details><summary>Pourquoi rester sur 12 contre un 4, un 5 ou un 6 ?</summary><div class="faq-a">Parce que le croupier saute environ 40 à 42 % du temps avec ces cartes. Rester coûte alors un peu moins cher que de tirer avec 30,8 % de risque de sauter toi-même. Contre un 2 ou un 3, il saute moins souvent et tu tires.</div></details>
+        <details><summary>Les probabilités sont-elles les mêmes au blackjack en ligne ?</summary><div class="faq-a">Oui, si les règles sont les mêmes (nombre de jeux, croupier qui reste sur 17 souple). Un blackjack en ligne à générateur aléatoire mélange les cartes à chaque main, ce qui rend le comptage de cartes inutile, mais ne change pas les probabilités d'une main isolée.</div></details>
+      </div>
+    </article>
+
+    <aside aria-label="Pour aller plus loin">
+      ﻿<div class="bonus-side">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="side-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+      <div class="card aside-card">
+        <div class="icon-tile gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div>
+        <h3>Le tableau complet</h3>
+        <p>Toutes ces probabilités, traduites en décisions main par main.</p>
+        <a class="btn btn-primary btn-sm btn-block" href="/tableau/">Voir le tableau</a>
+      </div>
+      <div class="card aside-list">
+        <h3>À lire ensuite</h3>
+        <ul>
+          <li><a href="/blog/16-contre-10-blackjack/">16 contre 10 : tirer ou rester ?</a></li>
+          <li><a href="/blog/quand-doubler-au-blackjack/">Quand doubler au blackjack ?</a></li>
+          <li><a href="/blog/avantage-de-la-maison/">L'avantage de la maison</a></li>
+          <li><a href="/tuto/compter-les-cartes/">Compter les cartes</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section bg-alt">
+  <div class="container">
+    <div class="section-head"><h2>Continue ta <span class="accent">progression</span></h2></div>
+    <div class="grid g3">
+      <a class="card post-card" href="/blog/16-contre-10-blackjack/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/16-contre-10-blackjack-480.avif 480w, /assets/img/photos/opt/16-contre-10-blackjack-800.avif 800w, /assets/img/photos/opt/16-contre-10-blackjack-1200.avif 1200w, /assets/img/photos/opt/16-contre-10-blackjack-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/16-contre-10-blackjack-480.webp 480w, /assets/img/photos/opt/16-contre-10-blackjack-800.webp 800w, /assets/img/photos/opt/16-contre-10-blackjack-1200.webp 1200w, /assets/img/photos/opt/16-contre-10-blackjack-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/16-contre-10-blackjack.jpg" alt="Main de 16 face à un 10 du croupier sur une table de blackjack" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge red">Stratégie</span></div>
+        <h3>16 contre 10 : tirer ou rester ?</h3><p>La main la plus serrée du blackjack, chiffres à l'appui.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/blog/assurance-blackjack/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/assurance-blackjack-480.avif 480w, /assets/img/photos/opt/assurance-blackjack-800.avif 800w, /assets/img/photos/opt/assurance-blackjack-1200.avif 1200w, /assets/img/photos/opt/assurance-blackjack-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/assurance-blackjack-480.webp 480w, /assets/img/photos/opt/assurance-blackjack-800.webp 800w, /assets/img/photos/opt/assurance-blackjack-1200.webp 1200w, /assets/img/photos/opt/assurance-blackjack-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/assurance-blackjack.jpg" alt="Croupier de blackjack qui montre un As et propose l'assurance" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Règles</span></div>
+        <h3>Faut-il prendre l'assurance ?</h3><p>Le calcul qui montre pourquoi c'est un pari perdant.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/tableau/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/tableau-480.avif 480w, /assets/img/photos/opt/tableau-800.avif 800w, /assets/img/photos/opt/tableau-1200.avif 1200w, /assets/img/photos/opt/tableau-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/tableau-480.webp 480w, /assets/img/photos/opt/tableau-800.webp 800w, /assets/img/photos/opt/tableau-1200.webp 1200w, /assets/img/photos/opt/tableau-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/tableau.jpg" alt="Tableau de stratégie de base au blackjack posé sur une table de jeu bleue, à côté de cartes et de jetons" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge gold">Outil</span></div>
+        <h3>Tableau de stratégie de base</h3><p>Toutes les décisions, main par main.</p><span class="more">Voir</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="f-brand">
+      <a class="logo" href="/"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+      <p>Le site pour apprendre le blackjack et le poker gratuitement : tutos, tableau de stratégie de base et jeux d'entraînement.</p>
+      <p class="f-18"><span class="pill-18">18+</span> Les jeux d'argent comportent des risques : endettement, dépendance. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays ou lis notre page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+    </div>
+    <div><p class="f-title">Apprendre</p><ul><li><a href="/tuto/">Tous les tutos</a></li><li><a href="/tableau/">Tableau de stratégie</a></li><li><a href="/tuto/regles-du-blackjack/">Règles du blackjack</a></li><li><a href="/tuto/compter-les-cartes/">Compter les cartes</a></li><li><a href="/blog/">Blog</a></li></ul></div><div><p class="f-title">Jouer gratuitement</p><ul><li><a href="/jeux/">Jeux de blackjack</a></li><li><a href="/jeux/blackjack/">Blackjack gratuit</a></li><li><a href="/roulette/">Roulette gratuite</a></li><li><a href="/poker/">Poker contre des bots</a></li><li><a href="/poker/texas-holdem/">Texas Hold'em gratuit</a></li></ul></div><div><p class="f-title">Tuto Blackjack</p><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/bonus/">Bonus</a></li><li><a href="/jeu-responsable/">Jeu responsable</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Tuto Blackjack</span><span>Site éducatif indépendant. Contient des liens affiliés.</span></div>
+</footer>
+</div>
+<div class="modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Fermer">×</button>
+    <div class="modal-head"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><h2 id="auth-title">Crée ton compte</h2><p id="auth-sub">Sauvegarde tes scores, ta progression et tes jetons fictifs.</p></div>
+    <div class="auth-providers">
+      <button class="btn btn-provider" type="button" data-provider="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Continuer avec Google</button>
+      <button class="btn btn-provider btn-discord" type="button" data-provider="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.3 20.3 0 0 0 .1 18a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.8 19.8 0 0 0 6-3c.5-5.4-.9-10-3.6-13.6zM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Continuer avec Discord</button>
+    </div>
+    <div class="sep"><span>ou par email</span></div>
+    <form class="auth-form" id="auth-form" novalidate>
+      <label class="field"><span>Adresse email</span><input class="input" type="email" name="email" autocomplete="email" placeholder="toi@exemple.fr" required></label>
+      <button class="btn btn-primary btn-block" type="submit">Recevoir mon lien de connexion</button>
+      <p class="form-note">Pas de mot de passe : on t'envoie un lien magique. En continuant, tu confirmes avoir 18 ans ou plus et acceptes la <a href="/confidentialite/">politique de confidentialité</a>.</p>
+    </form>
+    <p class="auth-switch" id="auth-switch"></p>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="/assets/js/site-5GQDVQX3.js"></script>
+  <script type="module" src="/assets/js/probabilites-blackjack-LJJVSCF2.js"></script>
+</body>
+</html>

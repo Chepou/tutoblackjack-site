@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Paroli roulette : la martingale inversée testée en chiffres</title>
+  <meta name="description" content="Paroli à la roulette : la martingale inversée expliquée, un exemple pas à pas, le calcul exact d'un cycle et 200 000 sessions simulées pour juger le risque.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://tutoblackjack.com/roulette/paroli/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tuto Blackjack">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Paroli roulette : la martingale inversée testée en chiffres">
+  <meta property="og:description" content="Paroli à la roulette : la martingale inversée expliquée, un exemple pas à pas, le calcul exact d'un cycle et 200 000 sessions simulées pour juger le risque.">
+  <meta property="og:url" content="https://tutoblackjack.com/roulette/paroli/">
+  <meta property="og:image" content="https://tutoblackjack.com/assets/img/photos/comment-gagner-a-la-roulette.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Bille blanche arrêtée dans une case rouge d'une roue de roulette européenne en bois, piles de jetons floues sur un tapis bleu nuit">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Paroli roulette : la martingale inversée testée en chiffres">
+  <meta name="twitter:description" content="Paroli à la roulette : la martingale inversée expliquée, un exemple pas à pas, le calcul exact d'un cycle et 200 000 sessions simulées pour juger le risque.">
+  <meta name="twitter:image" content="https://tutoblackjack.com/assets/img/photos/comment-gagner-a-la-roulette.jpg">
+  <meta name="theme-color" content="#070d1c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/img/photos/comment-gagner-a-la-roulette.jpg" imagesrcset="/assets/img/photos/opt/comment-gagner-a-la-roulette-480.avif 480w, /assets/img/photos/opt/comment-gagner-a-la-roulette-800.avif 800w, /assets/img/photos/opt/comment-gagner-a-la-roulette-1200.avif 1200w, /assets/img/photos/opt/comment-gagner-a-la-roulette-1600.avif 1600w" imagesizes="(max-width: 1240px) 100vw, 1200px" type="image/avif" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/site-O7IF3EWV.css">
+  <link rel="stylesheet" href="/assets/css/tuto-YXPL7REJ.css">
+  <link rel="stylesheet" href="/assets/css/roulette-OONJG7UX.css">
+  <link rel="modulepreload" href="/assets/js/chunks/chunk-FKJCXGJV.js">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tutoblackjack.com/#org","name":"Tuto Blackjack","url":"https://tutoblackjack.com/","description":"Site éducatif gratuit sur le blackjack, la roulette, le poker et les casinos en ligne : règles, tableau de stratégie de base, guides, avis de casinos et jeux d'entraînement avec jetons fictifs.","logo":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/logo-512.png","width":512,"height":512},"publishingPrinciples":"https://tutoblackjack.com/a-propos/","knowsAbout":["Blackjack","Stratégie de base","Comptage de cartes","Roulette","Texas hold'em","Casino en ligne","Bonus de casino","Machines à sous","Baccarat","Licences de jeux d'argent","Jeu responsable"]},{"@type":"WebSite","@id":"https://tutoblackjack.com/#website","url":"https://tutoblackjack.com/","name":"Tuto Blackjack","alternateName":"TutoBlackjack","inLanguage":"fr","publisher":{"@id":"https://tutoblackjack.com/#org"}},{"@type":"WebPage","@id":"https://tutoblackjack.com/roulette/paroli/#webpage","url":"https://tutoblackjack.com/roulette/paroli/","name":"Paroli roulette : la martingale inversée testée en chiffres","description":"Paroli à la roulette : la martingale inversée expliquée, un exemple pas à pas, le calcul exact d'un cycle et 200 000 sessions simulées pour juger le risque.","inLanguage":"fr","isPartOf":{"@id":"https://tutoblackjack.com/#website"},"breadcrumb":{"@id":"https://tutoblackjack.com/roulette/paroli/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/photos/comment-gagner-a-la-roulette.jpg","width":1600,"height":900},"datePublished":"2026-12-14","dateModified":"2026-12-14"},{"@type":"BreadcrumbList","@id":"https://tutoblackjack.com/roulette/paroli/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://tutoblackjack.com/"},{"@type":"ListItem","position":2,"name":"Roulette","item":"https://tutoblackjack.com/roulette/"},{"@type":"ListItem","position":3,"name":"Paroli","item":"https://tutoblackjack.com/roulette/paroli/"}]},{"@type":"Article","headline":"Paroli à la roulette : la martingale inversée expliquée et calculée","description":"Règles du Paroli, exemple chiffré pas à pas, espérance exacte d'un cycle selon l'objectif de 2, 3 ou 4 gains, et résultats de 200 000 sessions simulées.","image":"https://tutoblackjack.com/assets/img/photos/comment-gagner-a-la-roulette.jpg","datePublished":"2026-12-14T09:00:00+01:00","dateModified":"2026-12-14T09:00:00+01:00","inLanguage":"fr","author":{"@id":"https://tutoblackjack.com/#org"},"publisher":{"@id":"https://tutoblackjack.com/#org"},"mainEntityOfPage":{"@id":"https://tutoblackjack.com/roulette/paroli/#webpage"},"@id":"https://tutoblackjack.com/roulette/paroli/#article"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Le Paroli est-il gagnant à la roulette ?","acceptedAnswer":{"@type":"Answer","text":"Non. Un cycle rapporte 7 unités dans 11,51 % des cas et en coûte une dans les autres, ce qui donne une espérance de −2,70 % du total misé sur une roue européenne. Il limite les pertes brutales, pas la perte moyenne."}},{"@type":"Question","name":"Quelle est la différence entre le Paroli et la martingale ?","acceptedAnswer":{"@type":"Answer","text":"La martingale double après une perte pour récupérer une unité ; le Paroli double après un gain et revient à la base après une perte ou trois gains. La martingale risque toute une série pour une unité ; le Paroli risque une unité pour en gagner sept."}},{"@type":"Question","name":"Combien de gains d'affilée viser avec le Paroli ?","acceptedAnswer":{"@type":"Answer","text":"Trois est l'objectif classique (11,51 % de réussite, +7 unités). Deux gains réussissent dans 23,67 % des cas pour +3 unités, quatre gains dans 5,60 % des cas pour +15 unités. Dans tous les cas, le résultat rapporté au misé reste de −2,70 %."}},{"@type":"Question","name":"Le Paroli peut-il ruiner une bankroll ?","acceptedAnswer":{"@type":"Answer","text":"Très difficilement, car chaque cycle ne coûte qu'une unité. Dans notre simulation avec 1 000 jetons et une unité de 10, pratiquement aucune session ne perd toute la bankroll en 200 coups. En revanche, la bankroll s'érode lentement à force de cycles ratés."}},{"@type":"Question","name":"Pourquoi appelle-t-on le Paroli martingale inversée ?","acceptedAnswer":{"@type":"Answer","text":"Parce qu'il applique le doublement de la martingale à l'envers : après les gains au lieu des pertes. On le trouve aussi sous les noms d'anti-martingale ou de montante positive."}},{"@type":"Question","name":"Peut-on jouer le Paroli sur les douzaines ?","acceptedAnswer":{"@type":"Answer","text":"Oui, en remisant le gain sur la douzaine suivante, mais une douzaine ne gagne que 32,43 % du temps : trois gains d'affilée n'arrivent que dans 3,4 % des cycles. L'avantage du casino reste de 2,70 % par mise."}}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="/" aria-label="Tuto Blackjack, accueil"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+    <nav class="nav" aria-label="Navigation principale"><ul><li><a class="nav-link" href="/">Accueil</a></li><li class="has-sub"><a class="nav-link" href="/bonus/" aria-haspopup="true">Bonus<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Bonus</p><ul><li><a href="/bonus/bonus-casino-en-ligne/"><b>Bonus casino en ligne 2027</b><span>Types, wager et comparatif</span></a></li><li><a href="/bonus/bonus-casino-gratuit/"><b>Bonus casino gratuit</b><span>Ce qui est vraiment offert</span></a></li><li><a href="/bonus/casino-en-ligne/"><b>Casino en ligne 2027</b><span>Bien choisir un site sûr</span></a></li><li><a href="/bonus/bonus-sans-depot/"><b>Bonus sans dépôt</b><span>Jouer sans rien déposer</span></a></li><li><a href="/bonus/free-spins/"><b>Free spins</b><span>Les tours gratuits expliqués</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Guides</p><ul><li><a href="/bonus/bonus-de-bienvenue/"><b>Bonus de bienvenue</b><span>Le premier dépôt doublé</span></a></li><li><a href="/bonus/bonus-blackjack/"><b>Bonus blackjack</b><span>Wager et jeux exclus</span></a></li><li><a href="/bonus/cashback-casino/"><b>Cashback casino</b><span>Une part des pertes rendue</span></a></li><li><a href="/casinos/"><b>Comparateur casinos</b><span>Avis sur les grandes marques</span></a></li></ul></div></div><a class="sub-all" href="/bonus/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/jeux/" aria-haspopup="true">Blackjack<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/jeux/blackjack/"><b>Blackjack gratuit</b><span>Une vraie table, jetons fictifs</span></a></li><li><a href="/jeux/entrainement-strategie/"><b>Entraînement éclair</b><span>La bonne décision en 5 secondes</span></a></li><li><a href="/jeux/quiz-blackjack/"><b>Quiz blackjack</b><span>20 questions pour tester tes bases</span></a></li><li><a href="/jeux/compteur-de-cartes/"><b>Compteur de cartes</b><span>Entraîne ton compte Hi-Lo</span></a></li><li><a href="/jeux/total-eclair/"><b>Total éclair</b><span>Calcule la valeur des mains, vite</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-du-blackjack/"><b>Règles du blackjack</b><span>Le guide complet, en 11 min de lecture</span></a></li><li><a href="/tuto/mains-dures-et-souples/"><b>Mains dures et souples</b><span>Compter une main avec un As</span></a></li><li><a href="/tuto/compter-les-cartes/"><b>Compter les cartes</b><span>La méthode Hi-Lo expliquée</span></a></li><li><a href="/tuto/gestion-de-bankroll/"><b>Gestion de bankroll</b><span>Fixer ses mises et ses limites</span></a></li><li><a href="/tuto/variantes-du-blackjack/"><b>Variantes du blackjack</b><span>Européen, américain, live…</span></a></li></ul></div></div><a class="sub-all" href="/jeux/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link active" href="/roulette/" aria-current="page" aria-haspopup="true">Roulette<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/roulette/roulette-europeenne/"><b>Roulette européenne</b><span>Une vraie roue, jetons fictifs</span></a></li><li><a href="/roulette/roulette-americaine/"><b>Roulette américaine</b><span>Avec le double zéro</span></a></li><li><a href="/roulette/quiz-mises/"><b>Quiz des mises</b><span>Combien paie chaque mise ?</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/roulette/regles-de-la-roulette/"><b>Règles de la roulette</b><span>Mises, gains et déroulé d'un tour</span></a></li><li><a href="/roulette/strategies-roulette/"><b>Stratégies de roulette</b><span>Martingale, d'Alembert : la vérité</span></a></li></ul></div></div><a class="sub-all" href="/roulette/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/poker/" aria-haspopup="true">Poker<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/poker/texas-holdem/"><b>Texas Hold'em</b><span>Table de 6 contre 5 bots</span></a></li><li><a href="/poker/heads-up/"><b>Heads-up Hold'em</b><span>Un contre un face à un bot</span></a></li><li><a href="/poker/five-card-draw/"><b>Poker 5 cartes</b><span>Le poker fermé classique</span></a></li><li><a href="/poker/video-poker/"><b>Vidéo poker</b><span>Jacks or Better en solo</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-texas-holdem/"><b>Règles du Texas Hold'em</b><span>La variante de poker la plus répandue</span></a></li><li><a href="/tuto/classement-mains-poker/"><b>Classement des mains</b><span>De la quinte flush royale à la carte haute</span></a></li></ul></div></div><a class="sub-all" href="/poker/">Tout voir</a></div></li><li><a class="nav-link" href="/tableau/">Tableau</a></li><li><a class="nav-link" href="/blog/">Blog</a></li></ul></nav>
+    <div class="topbar-right" id="account">
+      <button class="btn btn-ghost btn-sm" type="button" data-auth="login">Connexion</button>
+      <button class="btn btn-primary btn-sm" type="button" data-auth="signup">Inscription</button>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-controls="mnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Navigation mobile"><a class="mnav-link" href="/">Accueil</a><details class="mnav-group"><summary class="mnav-link">Bonus</summary>
+      <a class="mnav-sub" href="/bonus/">Tout voir</a><a class="mnav-sub" href="/bonus/bonus-casino-en-ligne/">Bonus casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-casino-gratuit/">Bonus casino gratuit</a><a class="mnav-sub" href="/bonus/casino-en-ligne/">Casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-sans-depot/">Bonus sans dépôt</a><a class="mnav-sub" href="/bonus/free-spins/">Free spins</a><a class="mnav-sub" href="/bonus/bonus-de-bienvenue/">Bonus de bienvenue</a><a class="mnav-sub" href="/bonus/bonus-blackjack/">Bonus blackjack</a><a class="mnav-sub" href="/bonus/cashback-casino/">Cashback casino</a><a class="mnav-sub" href="/casinos/">Comparateur casinos</a></details><details class="mnav-group"><summary class="mnav-link">Blackjack</summary>
+      <a class="mnav-sub" href="/jeux/">Tout voir</a><a class="mnav-sub" href="/jeux/blackjack/">Blackjack gratuit</a><a class="mnav-sub" href="/jeux/entrainement-strategie/">Entraînement éclair</a><a class="mnav-sub" href="/jeux/quiz-blackjack/">Quiz blackjack</a><a class="mnav-sub" href="/jeux/compteur-de-cartes/">Compteur de cartes</a><a class="mnav-sub" href="/jeux/total-eclair/">Total éclair</a><a class="mnav-sub" href="/tuto/regles-du-blackjack/">Règles du blackjack</a><a class="mnav-sub" href="/tuto/mains-dures-et-souples/">Mains dures et souples</a><a class="mnav-sub" href="/tuto/compter-les-cartes/">Compter les cartes</a><a class="mnav-sub" href="/tuto/gestion-de-bankroll/">Gestion de bankroll</a><a class="mnav-sub" href="/tuto/variantes-du-blackjack/">Variantes du blackjack</a></details><details class="mnav-group" open><summary class="mnav-link active">Roulette</summary>
+      <a class="mnav-sub" href="/roulette/">Tout voir</a><a class="mnav-sub" href="/roulette/roulette-europeenne/">Roulette européenne</a><a class="mnav-sub" href="/roulette/roulette-americaine/">Roulette américaine</a><a class="mnav-sub" href="/roulette/quiz-mises/">Quiz des mises</a><a class="mnav-sub" href="/roulette/regles-de-la-roulette/">Règles de la roulette</a><a class="mnav-sub" href="/roulette/strategies-roulette/">Stratégies de roulette</a></details><details class="mnav-group"><summary class="mnav-link">Poker</summary>
+      <a class="mnav-sub" href="/poker/">Tout voir</a><a class="mnav-sub" href="/poker/texas-holdem/">Texas Hold'em</a><a class="mnav-sub" href="/poker/heads-up/">Heads-up Hold'em</a><a class="mnav-sub" href="/poker/five-card-draw/">Poker 5 cartes</a><a class="mnav-sub" href="/poker/video-poker/">Vidéo poker</a><a class="mnav-sub" href="/tuto/regles-texas-holdem/">Règles du Texas Hold'em</a><a class="mnav-sub" href="/tuto/classement-mains-poker/">Classement des mains</a></details><a class="mnav-link" href="/tableau/">Tableau</a><a class="mnav-link" href="/blog/">Blog</a>
+    <div class="mnav-auth"><button class="btn btn-ghost" type="button" data-auth="login">Connexion</button><button class="btn btn-primary" type="button" data-auth="signup">Inscription</button></div>
+  </nav>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<nav class="crumbs container" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/roulette/">Roulette</a></li><li aria-current="page">Paroli</li></ol></nav>
+<main id="contenu" tabindex="-1">
+<section class="page-hero tuto-hero">
+  <div class="container split">
+    <div>
+      <h1>Paroli à la roulette&nbsp;: <span class="accent">la martingale inversée testée</span></h1>
+      <div class="tuto-meta">
+        <span class="badge gold">Débutant</span>
+        <span class="rt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>8 min de lecture</span>
+        <span class="upd">Mis à jour le 14 décembre 2026</span>
+      </div>
+      <p class="lead" style="margin-top:18px">Doubler quand tu gagnes plutôt que quand tu perds : le Paroli protège ta bankroll mieux que n'importe quelle montante. Mais protège-t-il aussi ton espérance ? Exemple, calcul exact et 200 000 sessions simulées.</p>
+      <p class="byline"><img class="avatar" src="/assets/img/avatar-tuto-blackjack.webp" alt="" width="38" height="38" decoding="async">Par <a href="/a-propos/#qui">l'équipe Tuto Blackjack</a></p>
+    </div>
+    <figure class="tuto-figure">
+      <picture><source type="image/avif" srcset="/assets/img/photos/opt/comment-gagner-a-la-roulette-480.avif 480w, /assets/img/photos/opt/comment-gagner-a-la-roulette-800.avif 800w, /assets/img/photos/opt/comment-gagner-a-la-roulette-1200.avif 1200w, /assets/img/photos/opt/comment-gagner-a-la-roulette-1600.avif 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><source type="image/webp" srcset="/assets/img/photos/opt/comment-gagner-a-la-roulette-480.webp 480w, /assets/img/photos/opt/comment-gagner-a-la-roulette-800.webp 800w, /assets/img/photos/opt/comment-gagner-a-la-roulette-1200.webp 1200w, /assets/img/photos/opt/comment-gagner-a-la-roulette-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><img src="/assets/img/photos/comment-gagner-a-la-roulette.jpg" alt="Bille blanche arrêtée dans une case rouge d'une roue de roulette européenne en bois, piles de jetons floues sur un tapis bleu nuit" width="1600" height="900" loading="eager" decoding="async" fetchpriority="high"></picture>
+    </figure>
+  </div>
+</section>
+
+<section class="tuto-body">
+  <div class="container article-layout">
+    <article class="prose">
+      <div class="callout blue en-bref"><span class="ic" aria-hidden="true">i</span><div><p><strong>En bref.</strong> Le Paroli double la mise après chaque gain et revient à la mise de base après une perte ou après trois gains d'affilée. Un cycle ne coûte jamais plus d'une unité, mais il ne rapporte 7 unités que dans 11,51 % des cas. En moyenne, tu perds 76,9 jetons (unité de 10) avant chaque série gagnante qui en rapporte 70. Résultat : −2,70 % du total misé, exactement l'avantage de la maison.</p></div></div>
+
+      <nav class="toc" aria-label="Sommaire">
+        <p class="toc-title">Sommaire</p>
+        <ol>
+          <li><a href="#principe">Comment fonctionne le Paroli</a></li>
+          <li><a href="#exemple">Un exemple pas à pas</a></li>
+          <li><a href="#cycle">Le calcul exact d'un cycle</a></li>
+          <li><a href="#objectif">2, 3 ou 4 gains : quel objectif ?</a></li>
+          <li><a href="#simulation">200 000 sessions simulées</a></li>
+          <li><a href="#comparaison">Paroli ou martingale ?</a></li>
+          <li><a href="#essayer">Bien jouer le Paroli</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ol>
+      </nav>
+
+      <p class="lead-in">Le <strong>Paroli à la roulette</strong>, qu'on appelle aussi martingale inversée, montante positive ou anti-martingale, prend le contre-pied de la <a href="/blog/martingale/">martingale</a> classique. Au lieu de courir après tes pertes, tu laisses courir tes gains : ce sont les jetons gagnés qui financent la mise suivante. L'idée séduit parce qu'elle limite la casse. Reste à savoir ce qu'elle rapporte vraiment.</p>
+
+      <h2 id="principe">Comment fonctionne le Paroli à la roulette ?</h2>
+      <ol class="steps">
+        <li><strong>Mise une unité sur une chance simple</strong>Rouge ou noir, pair ou impair, manque ou passe, qui paient 1 contre 1.</li>
+        <li><strong>Après un gain, double la mise</strong>Tu remises ta mise et ton gain : 10, puis 20, puis 40.</li>
+        <li><strong>Après trois gains d'affilée, encaisse</strong>Tu reviens à une unité avec 7 unités de bénéfice sur le cycle.</li>
+        <li><strong>Après une perte, reviens à une unité</strong>Le cycle est perdu, mais il ne t'a coûté qu'une unité.</li>
+      </ol>
+      <p>Le point clé : quelle que soit l'issue, un cycle perdant coûte toujours exactement une unité. Si tu gagnes une fois puis perds, tu as gagné 10 puis perdu 20 : bilan −10. Si tu gagnes deux fois puis perds : +10 +20 −40 = −10. La perte maximale par cycle est connue d'avance, ce qui fait du Paroli la progression la moins dangereuse pour une bankroll.</p>
+
+      <h2 id="exemple">Un exemple de Paroli, pas à pas</h2>
+      <p>Unité de 10 jetons, mise sur le rouge, neuf coups :</p>
+      <div class="table-wrap">
+        <table class="table rl-sim">
+          <thead><tr><th scope="col">Coup</th><th scope="col">Mise</th><th scope="col">Résultat</th><th scope="col">Bilan cumulé</th><th scope="col">Commentaire</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>10</td><td>Gagné</td><td>+10</td><td>On double</td></tr>
+            <tr><td>2</td><td>20</td><td>Perdu</td><td>−10</td><td>Cycle perdu : −1 unité</td></tr>
+            <tr><td>3</td><td>10</td><td>Gagné</td><td>0</td><td>On double</td></tr>
+            <tr><td>4</td><td>20</td><td>Gagné</td><td>+20</td><td>On double</td></tr>
+            <tr><td>5</td><td>40</td><td>Gagné</td><td>+60</td><td>Trois gains : +7 unités, on encaisse</td></tr>
+            <tr><td>6</td><td>10</td><td>Perdu</td><td>+50</td><td>Cycle perdu : −1 unité</td></tr>
+            <tr><td>7</td><td>10</td><td>Gagné</td><td>+60</td><td>On double</td></tr>
+            <tr><td>8</td><td>20</td><td>Gagné</td><td>+80</td><td>On double</td></tr>
+            <tr><td>9</td><td>40</td><td>Perdu</td><td>+40</td><td>Cycle perdu : −1 unité</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Une belle séquence : un cycle réussi a payé trois cycles ratés. Le coup 9 montre aussi la frustration typique du Paroli : à un coup du but, la mise de 40 part, et deux gains d'affilée finissent en perte d'une unité.</p>
+
+      <h2 id="cycle">Le calcul exact d'un cycle de Paroli</h2>
+      <p>Sur une roulette européenne, une chance simple gagne avec une probabilité de 18/37, soit 48,65 %. Un cycle de Paroli a seulement deux issues :</p>
+      <div class="table-wrap">
+        <table class="table rl-sim">
+          <thead><tr><th scope="col">Issue du cycle</th><th scope="col">Probabilité</th><th scope="col">Bilan (unité 10)</th></tr></thead>
+          <tbody>
+            <tr><td>Trois gains d'affilée</td><td>(18/37)³ = 11,51 %</td><td>+70</td></tr>
+            <tr><td>Une perte avant le troisième gain</td><td>88,49 %</td><td>−10</td></tr>
+          </tbody>
+          <caption>Espérance d'un cycle : 0,1151 × 70 − 0,8849 × 10 ≈ −0,79 jeton, pour 29,20 jetons misés en moyenne : −2,70 %.</caption>
+        </table>
+      </div>
+      <p>Autre façon de voir les choses : il faut en moyenne <strong>8,7 cycles</strong> pour obtenir une série de trois gains, soit 7,7 cycles ratés. Ces cycles ratés coûtent en moyenne 76,9 jetons, et la série gagnante en rapporte 70. Le Paroli « attend » son jackpot en payant un peu plus que ce jackpot ne vaut. La différence, 6,9 jetons par série, c'est la part du zéro.</p>
+      <p>Sur 10 cycles, la probabilité de voir au moins une série de trois gains est de 70,6 % ; sur 20 cycles, de 91,3 %. Le Paroli donne donc régulièrement de jolis moments, ce qui entretient l'impression qu'il fonctionne.</p>
+
+      <h2 id="objectif">Paroli en 2, 3 ou 4 gains : quel objectif choisir ?</h2>
+      <p>Certains joueurs encaissent après deux gains, d'autres poussent jusqu'à quatre. Le calcul exact pour une unité de 10 :</p>
+      <div class="table-wrap">
+        <table class="table rl-sim">
+          <thead><tr><th scope="col">Objectif</th><th scope="col">Probabilité de réussir</th><th scope="col">Gain si réussi</th><th scope="col">Cycles en moyenne pour une réussite</th><th scope="col">Coût moyen des échecs avant une réussite</th><th scope="col">Résultat / misé</th></tr></thead>
+          <tbody>
+            <tr><td>2 gains</td><td>23,67 %</td><td>+30</td><td>4,2</td><td>32,3</td><td>−2,70 %</td></tr>
+            <tr><td>3 gains</td><td>11,51 %</td><td>+70</td><td>8,7</td><td>76,9</td><td>−2,70 %</td></tr>
+            <tr><td>4 gains</td><td>5,60 %</td><td>+150</td><td>17,9</td><td>168,5</td><td>−2,70 %</td></tr>
+          </tbody>
+          <caption>Calcul exact, roue européenne. Sur une roue américaine, la réussite en 3 gains tombe à 10,63 % et le résultat à −5,26 % du misé.</caption>
+        </table>
+      </div>
+      <p>Plus l'objectif est ambitieux, plus les gains sont gros et rares, mais le rapport au total misé ne bouge pas d'un centième. Choisir 2, 3 ou 4 gains revient à choisir la forme de ta session, pas sa rentabilité.</p>
+
+      <h2 id="simulation">Que donnent 200 000 sessions de Paroli simulées ?</h2>
+      <p>Mêmes conditions que dans notre comparatif des <a href="/roulette/strategies-roulette/">stratégies de roulette</a> : bankroll de 1 000 jetons, unité de 10 sur le rouge, objectif de 3 gains, arrêt à +100 ou après 200 coups.</p>
+      <div class="table-wrap">
+        <table class="table rl-sim">
+          <thead><tr><th scope="col">Roue</th><th scope="col">Objectif +100 atteint</th><th scope="col">200 coups sans atteindre +100</th><th scope="col">Bankroll perdue</th><th scope="col">Total misé moyen</th><th scope="col">Résultat moyen</th><th scope="col">Résultat / misé</th></tr></thead>
+          <tbody>
+            <tr><td>Européenne (un zéro)</td><td>61,1 %</td><td>38,9 %</td><td>0 %</td><td>1 826</td><td>−49,6</td><td>−2,72 %</td></tr>
+            <tr><td>Américaine (0 et 00)</td><td>52,1 %</td><td>47,8 %</td><td>0,1 %</td><td>2 017</td><td>−106,8</td><td>−5,30 %</td></tr>
+          </tbody>
+          <caption>Une session dure en moyenne 108 coups en européenne. Fluctuations de simulation incluses.</caption>
+        </table>
+      </div>
+      <p>Le profil est l'inverse de la <a href="/roulette/fibonacci/">méthode Fibonacci</a> ou de la martingale et de sa variante, la <a href="/roulette/grande-martingale/">grande martingale</a> : le Paroli ne ruine pratiquement jamais la bankroll, mais il atteint l'objectif bien moins souvent (61 % contre plus de 85 % pour les montantes). Les sessions perdantes sont des érosions lentes plutôt que des chutes brutales. Et comme les sessions durent plus longtemps, le total misé grimpe : le Paroli est même celui qui perd le plus en valeur absolue dans notre comparatif, simplement parce qu'il fait miser davantage.</p>
+
+      <h2 id="comparaison">Paroli ou martingale : le match des deux doublements</h2>
+      <div class="table-wrap">
+        <table class="table rl-sim">
+          <thead><tr><th scope="col">Critère</th><th scope="col">Martingale</th><th scope="col">Paroli (3 gains)</th></tr></thead>
+          <tbody>
+            <tr><td>On double après…</td><td>une perte</td><td>un gain</td></tr>
+            <tr><td>Perte maximale par cycle</td><td>Toute la série (plafond de table ou bankroll)</td><td>1 unité</td></tr>
+            <tr><td>Gain par cycle réussi</td><td>1 unité</td><td>7 unités</td></tr>
+            <tr><td>Fréquence de réussite d'un cycle</td><td>Très élevée</td><td>11,51 %</td></tr>
+            <tr><td>Profil de session</td><td>Petits gains fréquents, rares désastres</td><td>Petites pertes fréquentes, gains occasionnels</td></tr>
+            <tr><td>Résultat / misé</td><td>−2,70 %</td><td>−2,70 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Le Paroli est psychologiquement plus sain : il ne te pousse jamais à augmenter tes mises pour te refaire. C'est sa vraie qualité. La <a href="/roulette/labouchere/">Labouchère inversée</a> et la contre-<a href="/roulette/dalembert/">d'Alembert</a> reposent sur la même logique de mise croissante dans les séries gagnantes.</p>
+
+      <h2 id="essayer">Bien jouer le Paroli : 5 règles</h2>
+      <ul class="checklist">
+        <li><span><strong>Encaisse au bout de l'objectif.</strong> La tentation de « laisser courir » un quatrième coup est forte ; décide avant de jouer et tiens-toi à ta règle.</span></li>
+        <li><span><strong>Choisis une unité de 1 à 2 % de ton budget.</strong> Les cycles perdants s'enchaînent souvent : huit ou dix d'affilée n'ont rien d'exceptionnel.</span></li>
+        <li><span><strong>Joue sur une roue à un seul zéro</strong>, et si possible avec la règle du partage : sur les chances simples, l'avantage tombe à 1,35 %.</span></li>
+        <li><span><strong>Fixe une durée.</strong> Le Paroli te fait miser longtemps ; plus tu mises, plus tu paies en moyenne.</span></li>
+        <li><span><strong>Teste d'abord gratuitement</strong> sur notre <a href="/roulette/roulette-europeenne/">roulette européenne gratuite</a> et compte combien de cycles il te faut pour réussir trois gains d'affilée.</span></li>
+      </ul>
+      <p>Pour fixer ton budget, lis notre guide de <a href="/tuto/gestion-de-bankroll/">gestion de bankroll</a>, et pour revoir les chances de chaque mise, notre page sur les <a href="/roulette/probabilites-roulette/">probabilités de la roulette</a>.</p>
+
+      <aside class="sources" aria-label="Sources">
+        <p class="src-title">Sources</p>
+        <ul>
+          <li>« Paroli Strategy for Roulette », <em>PokerNews</em> (<a href="https://www.pokernews.com/casino/roulette/paroli-strategy-for-roulette.htm" rel="noopener" target="_blank">pokernews.com</a>, consulté le 14 décembre 2026) : règles courantes (doublement après un gain, retour à la mise de base après une perte ou trois gains d'affilée).</li>
+          <li>« Betting strategy », <em>Wikipedia</em> (<a href="https://en.wikipedia.org/wiki/Betting_strategy" rel="noopener" target="_blank">en.wikipedia.org</a>, consulté le 14 décembre 2026) : aucun système de mise ne modifie l'espérance à long terme d'un jeu à coups indépendants.</li>
+          <li>Michael Shackleford, « The Truth about Betting Systems », <em>Wizard of Odds</em> (<a href="https://wizardofodds.com/gambling/betting-systems/" rel="noopener" target="_blank">wizardofodds.com</a>, consulté le 14 décembre 2026) : le rapport perte / total misé de tout système tend vers l'avantage de la maison.</li>
+          <li>Notre simulation (14 décembre 2026) : 200 000 sessions par roue, bankroll de 1 000 jetons, unité de 10 sur le rouge, objectif de 3 gains, arrêt à +100 ou après 200 coups.</li>
+          <li>Calcul direct : probabilité de k gains d'affilée = (18/37)<sup>k</sup> ; nombre moyen de cycles avant une réussite = 1 / (18/37)<sup>k</sup> ; espérance d'une chance simple = −1/37 ≈ −2,70 %.</li>
+        </ul>
+        <p>Les pourcentages issus de la simulation sont des fréquences observées, arrondies : une nouvelle simulation donnerait des valeurs très proches, pas identiques. Notre façon de vérifier les chiffres est décrite sur la page <a href="/a-propos/#methode">à propos</a>.</p>
+      </aside>
+
+      <section class="tuto-faq" id="faq" aria-labelledby="faq-titre">
+        <h2 id="faq-titre">Questions fréquentes sur le Paroli</h2>
+        <div class="faq">
+          <details open><summary>Le Paroli est-il gagnant à la roulette ?</summary><div class="faq-a">Non. Un cycle rapporte 7 unités dans 11,51 % des cas et en coûte une dans les autres, ce qui donne une espérance de −2,70 % du total misé sur une roue européenne. Il limite les pertes brutales, pas la perte moyenne.</div></details>
+          <details><summary>Quelle est la différence entre le Paroli et la martingale ?</summary><div class="faq-a">La martingale double après une perte pour récupérer une unité ; le Paroli double après un gain et revient à la base après une perte ou trois gains. La martingale risque toute une série pour une unité ; le Paroli risque une unité pour en gagner sept.</div></details>
+          <details><summary>Combien de gains d'affilée viser avec le Paroli ?</summary><div class="faq-a">Trois est l'objectif classique (11,51 % de réussite, +7 unités). Deux gains réussissent dans 23,67 % des cas pour +3 unités, quatre gains dans 5,60 % des cas pour +15 unités. Dans tous les cas, le résultat rapporté au misé reste de −2,70 %.</div></details>
+          <details><summary>Le Paroli peut-il ruiner une bankroll ?</summary><div class="faq-a">Très difficilement, car chaque cycle ne coûte qu'une unité. Dans notre simulation avec 1 000 jetons et une unité de 10, pratiquement aucune session ne perd toute la bankroll en 200 coups. En revanche, la bankroll s'érode lentement à force de cycles ratés.</div></details>
+          <details><summary>Pourquoi appelle-t-on le Paroli martingale inversée ?</summary><div class="faq-a">Parce qu'il applique le doublement de la martingale à l'envers : après les gains au lieu des pertes. On le trouve aussi sous les noms d'anti-martingale ou de montante positive.</div></details>
+          <details><summary>Peut-on jouer le Paroli sur les douzaines ?</summary><div class="faq-a">Oui, en remisant le gain sur la douzaine suivante, mais une douzaine ne gagne que 32,43 % du temps : trois gains d'affilée n'arrivent que dans 3,4 % des cycles. L'avantage du casino reste de 2,70 % par mise.</div></details>
+        </div>
+      </section>
+
+      <p class="legal-note" style="margin-top:2em">18+ · Jouer comporte des risques : endettement, dépendance. Fixe tes limites avant de jouer et consulte notre page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+
+      <div class="practice">
+        <div>
+          <p class="practice-title">Teste le Paroli sans risque</p>
+          <p>1 000 jetons fictifs sur une vraie roue : joue 20 cycles de Paroli sur le rouge et compte combien atteignent trois gains.</p>
+        </div>
+        <div class="row">
+          <a class="btn btn-primary btn-lg" href="/roulette/roulette-europeenne/">Jouer à la roulette gratuite</a>
+        </div>
+      </div>
+    </article>
+
+    <aside aria-label="Pour aller plus loin">
+      ﻿<div class="bonus-side">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="side-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+      <div class="side-card side-cta">
+        <p class="side-title">La règle en une ligne</p>
+        <p>Gain : on double. Perte ou trois gains d'affilée : retour à une unité.</p>
+        <a class="btn btn-primary btn-block" href="/roulette/strategies-roulette/">Comparer les stratégies</a>
+      </div>
+      <div class="side-card">
+        <p class="side-title">Un cycle de Paroli</p>
+        <ul class="rl-kv">
+          <li>Trois gains d'affilée<b>11,51 %</b></li>
+          <li>Gain si réussi<b>+7 unités</b></li>
+          <li>Perte si raté<b>−1 unité</b></li>
+          <li>Perte rapportée au misé<b>2,70 %</b></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="f-brand">
+      <a class="logo" href="/"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+      <p>Le site pour apprendre le blackjack et le poker gratuitement : tutos, tableau de stratégie de base et jeux d'entraînement.</p>
+      <p class="f-18"><span class="pill-18">18+</span> Les jeux d'argent comportent des risques : endettement, dépendance. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays ou lis notre page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+    </div>
+    <div><p class="f-title">Apprendre</p><ul><li><a href="/tuto/">Tous les tutos</a></li><li><a href="/tableau/">Tableau de stratégie</a></li><li><a href="/tuto/regles-du-blackjack/">Règles du blackjack</a></li><li><a href="/tuto/compter-les-cartes/">Compter les cartes</a></li><li><a href="/blog/">Blog</a></li></ul></div><div><p class="f-title">Jouer gratuitement</p><ul><li><a href="/jeux/">Jeux de blackjack</a></li><li><a href="/jeux/blackjack/">Blackjack gratuit</a></li><li><a href="/roulette/">Roulette gratuite</a></li><li><a href="/poker/">Poker contre des bots</a></li><li><a href="/poker/texas-holdem/">Texas Hold'em gratuit</a></li></ul></div><div><p class="f-title">Tuto Blackjack</p><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/bonus/">Bonus</a></li><li><a href="/jeu-responsable/">Jeu responsable</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Tuto Blackjack</span><span>Site éducatif indépendant. Contient des liens affiliés.</span></div>
+</footer>
+</div>
+<div class="modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Fermer">×</button>
+    <div class="modal-head"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><h2 id="auth-title">Crée ton compte</h2><p id="auth-sub">Sauvegarde tes scores, ta progression et tes jetons fictifs.</p></div>
+    <div class="auth-providers">
+      <button class="btn btn-provider" type="button" data-provider="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Continuer avec Google</button>
+      <button class="btn btn-provider btn-discord" type="button" data-provider="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.3 20.3 0 0 0 .1 18a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.8 19.8 0 0 0 6-3c.5-5.4-.9-10-3.6-13.6zM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Continuer avec Discord</button>
+    </div>
+    <div class="sep"><span>ou par email</span></div>
+    <form class="auth-form" id="auth-form" novalidate>
+      <label class="field"><span>Adresse email</span><input class="input" type="email" name="email" autocomplete="email" placeholder="toi@exemple.fr" required></label>
+      <button class="btn btn-primary btn-block" type="submit">Recevoir mon lien de connexion</button>
+      <p class="form-note">Pas de mot de passe : on t'envoie un lien magique. En continuant, tu confirmes avoir 18 ans ou plus et acceptes la <a href="/confidentialite/">politique de confidentialité</a>.</p>
+    </form>
+    <p class="auth-switch" id="auth-switch"></p>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="/assets/js/site-5GQDVQX3.js"></script>
+  
+</body>
+</html>

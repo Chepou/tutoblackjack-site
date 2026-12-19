@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Blackjack seul contre le croupier : vitesse et coût horaire</title>
+  <meta name="description" content="Blackjack seul contre le croupier : 209 mains par heure contre 52 à table pleine. Même avantage par main, mais un coût horaire 4 fois plus élevé. Calculs.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://tutoblackjack.com/blog/blackjack-seul-contre-le-croupier/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tuto Blackjack">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Blackjack seul contre le croupier (heads-up) : vitesse, coût par heure, variance">
+  <meta property="og:description" content="Blackjack seul contre le croupier : 209 mains par heure contre 52 à table pleine. Même avantage par main, mais un coût horaire 4 fois plus élevé. Calculs.">
+  <meta property="og:url" content="https://tutoblackjack.com/blog/blackjack-seul-contre-le-croupier/">
+  <meta property="og:image" content="https://tutoblackjack.com/assets/img/photos/compteur-de-cartes.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Croupier qui distribue rapidement des cartes sur un tapis bleu nuit à côté d'un sabot transparent, comme à une table où l'on joue seul">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Blackjack seul contre le croupier (heads-up) : vitesse, coût par heure, variance">
+  <meta name="twitter:description" content="Blackjack seul contre le croupier : 209 mains par heure contre 52 à table pleine. Même avantage par main, mais un coût horaire 4 fois plus élevé. Calculs.">
+  <meta name="twitter:image" content="https://tutoblackjack.com/assets/img/photos/compteur-de-cartes.jpg">
+  <meta name="theme-color" content="#070d1c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/img/photos/compteur-de-cartes.jpg" imagesrcset="/assets/img/photos/opt/compteur-de-cartes-480.avif 480w, /assets/img/photos/opt/compteur-de-cartes-800.avif 800w, /assets/img/photos/opt/compteur-de-cartes-1200.avif 1200w, /assets/img/photos/opt/compteur-de-cartes-1600.avif 1600w" imagesizes="(max-width: 1240px) 100vw, 1200px" type="image/avif" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/site-O7IF3EWV.css">
+  <link rel="stylesheet" href="/assets/css/blog-COACAJDI.css">
+  <link rel="modulepreload" href="/assets/js/chunks/chunk-FKJCXGJV.js">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tutoblackjack.com/#org","name":"Tuto Blackjack","url":"https://tutoblackjack.com/","description":"Site éducatif gratuit sur le blackjack, la roulette, le poker et les casinos en ligne : règles, tableau de stratégie de base, guides, avis de casinos et jeux d'entraînement avec jetons fictifs.","logo":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/logo-512.png","width":512,"height":512},"publishingPrinciples":"https://tutoblackjack.com/a-propos/","knowsAbout":["Blackjack","Stratégie de base","Comptage de cartes","Roulette","Texas hold'em","Casino en ligne","Bonus de casino","Machines à sous","Baccarat","Licences de jeux d'argent","Jeu responsable"]},{"@type":"WebSite","@id":"https://tutoblackjack.com/#website","url":"https://tutoblackjack.com/","name":"Tuto Blackjack","alternateName":"TutoBlackjack","inLanguage":"fr","publisher":{"@id":"https://tutoblackjack.com/#org"}},{"@type":"WebPage","@id":"https://tutoblackjack.com/blog/blackjack-seul-contre-le-croupier/#webpage","url":"https://tutoblackjack.com/blog/blackjack-seul-contre-le-croupier/","name":"Blackjack seul contre le croupier : vitesse et coût horaire","description":"Blackjack seul contre le croupier : 209 mains par heure contre 52 à table pleine. Même avantage par main, mais un coût horaire 4 fois plus élevé. Calculs.","inLanguage":"fr","isPartOf":{"@id":"https://tutoblackjack.com/#website"},"breadcrumb":{"@id":"https://tutoblackjack.com/blog/blackjack-seul-contre-le-croupier/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/photos/compteur-de-cartes.jpg","width":1600,"height":900},"datePublished":"2026-12-18","dateModified":"2026-12-18"},{"@type":"BreadcrumbList","@id":"https://tutoblackjack.com/blog/blackjack-seul-contre-le-croupier/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://tutoblackjack.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tutoblackjack.com/blog/"},{"@type":"ListItem","position":3,"name":"Blackjack seul contre le croupier","item":"https://tutoblackjack.com/blog/blackjack-seul-contre-le-croupier/"}]},{"@type":"BlogPosting","@id":"https://tutoblackjack.com/blog/blackjack-seul-contre-le-croupier/#article","headline":"Blackjack seul contre le croupier (heads-up) : vitesse, coût par heure, variance","description":"Jouer seul contre le croupier au blackjack : mains par heure, coût horaire selon la mise et les règles, écart-type par heure et tours par sabot simulés.","image":"https://tutoblackjack.com/assets/img/photos/compteur-de-cartes.jpg","datePublished":"2026-12-18T09:00:00+01:00","dateModified":"2026-12-18T09:00:00+01:00","inLanguage":"fr","author":{"@id":"https://tutoblackjack.com/#org"},"publisher":{"@id":"https://tutoblackjack.com/#org"},"mainEntityOfPage":{"@id":"https://tutoblackjack.com/blog/blackjack-seul-contre-le-croupier/#webpage"},"isPartOf":{"@type":"Blog","@id":"https://tutoblackjack.com/blog/#blog","name":"Blog Tuto Blackjack","url":"https://tutoblackjack.com/blog/"},"articleSection":"Blackjack","keywords":"blackjack seul contre le croupier, blackjack heads-up, blackjack tête-à-tête, coût par heure blackjack, mains par heure"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Combien de mains joue-t-on par heure seul contre le croupier ?","acceptedAnswer":{"@type":"Answer","text":"Environ 209 mains par heure selon Jim Kilby, cité par le Wizard of Odds, contre 105 à 3 joueurs, 70 à 5 joueurs et 52 à une table pleine de 7 joueurs."}},{"@type":"Question","name":"Est-il plus avantageux de jouer seul au blackjack ?","acceptedAnswer":{"@type":"Answer","text":"Pas pour tes chances : l'avantage du casino par main est le même (environ 0,40 % sur 6 jeux, S17, 3:2). Mais tu joues quatre fois plus de mains, donc ta perte moyenne par heure est quatre fois plus élevée."}},{"@type":"Question","name":"Combien coûte une heure de blackjack en tête-à-tête ?","acceptedAnswer":{"@type":"Answer","text":"À 10 € la main : 8,38 € en moyenne sur une table S17 payée 3:2, 12,83 € si le croupier tire sur 17 souple, 36,78 € si le blackjack est payé 6:5."}},{"@type":"Question","name":"Les autres joueurs changent-ils mes chances au blackjack ?","acceptedAnswer":{"@type":"Answer","text":"Non. Sur 10 millions de tours par taille de table, l'avantage du casino reste dans la même marge d'erreur avec 1, 3, 5 ou 7 joueurs. Ils ralentissent seulement le jeu."}},{"@type":"Question","name":"Le tête-à-tête aide-t-il à compter les cartes ?","acceptedAnswer":{"@type":"Answer","text":"Il permet de jouer environ 43 tours par sabot de 6 jeux contre 11 à table pleine, donc plus de mains quand le compte est favorable. Il ne sert à rien en ligne quand le paquet est rebattu à chaque main."}},{"@type":"Question","name":"Comment réduire le coût du blackjack quand on joue seul ?","acceptedAnswer":{"@type":"Answer","text":"Baisse ta mise (divisée par quatre, elle ramène le coût horaire à celui d'une table pleine), ralentis le rythme, choisis une table payée 3:2 avec croupier qui reste sur 17 souple, et fixe une limite de temps."}}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="/" aria-label="Tuto Blackjack, accueil"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+    <nav class="nav" aria-label="Navigation principale"><ul><li><a class="nav-link" href="/">Accueil</a></li><li class="has-sub"><a class="nav-link" href="/bonus/" aria-haspopup="true">Bonus<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Bonus</p><ul><li><a href="/bonus/bonus-casino-en-ligne/"><b>Bonus casino en ligne 2027</b><span>Types, wager et comparatif</span></a></li><li><a href="/bonus/bonus-casino-gratuit/"><b>Bonus casino gratuit</b><span>Ce qui est vraiment offert</span></a></li><li><a href="/bonus/casino-en-ligne/"><b>Casino en ligne 2027</b><span>Bien choisir un site sûr</span></a></li><li><a href="/bonus/bonus-sans-depot/"><b>Bonus sans dépôt</b><span>Jouer sans rien déposer</span></a></li><li><a href="/bonus/free-spins/"><b>Free spins</b><span>Les tours gratuits expliqués</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Guides</p><ul><li><a href="/bonus/bonus-de-bienvenue/"><b>Bonus de bienvenue</b><span>Le premier dépôt doublé</span></a></li><li><a href="/bonus/bonus-blackjack/"><b>Bonus blackjack</b><span>Wager et jeux exclus</span></a></li><li><a href="/bonus/cashback-casino/"><b>Cashback casino</b><span>Une part des pertes rendue</span></a></li><li><a href="/casinos/"><b>Comparateur casinos</b><span>Avis sur les grandes marques</span></a></li></ul></div></div><a class="sub-all" href="/bonus/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/jeux/" aria-haspopup="true">Blackjack<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/jeux/blackjack/"><b>Blackjack gratuit</b><span>Une vraie table, jetons fictifs</span></a></li><li><a href="/jeux/entrainement-strategie/"><b>Entraînement éclair</b><span>La bonne décision en 5 secondes</span></a></li><li><a href="/jeux/quiz-blackjack/"><b>Quiz blackjack</b><span>20 questions pour tester tes bases</span></a></li><li><a href="/jeux/compteur-de-cartes/"><b>Compteur de cartes</b><span>Entraîne ton compte Hi-Lo</span></a></li><li><a href="/jeux/total-eclair/"><b>Total éclair</b><span>Calcule la valeur des mains, vite</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-du-blackjack/"><b>Règles du blackjack</b><span>Le guide complet, en 11 min de lecture</span></a></li><li><a href="/tuto/mains-dures-et-souples/"><b>Mains dures et souples</b><span>Compter une main avec un As</span></a></li><li><a href="/tuto/compter-les-cartes/"><b>Compter les cartes</b><span>La méthode Hi-Lo expliquée</span></a></li><li><a href="/tuto/gestion-de-bankroll/"><b>Gestion de bankroll</b><span>Fixer ses mises et ses limites</span></a></li><li><a href="/tuto/variantes-du-blackjack/"><b>Variantes du blackjack</b><span>Européen, américain, live…</span></a></li></ul></div></div><a class="sub-all" href="/jeux/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/roulette/" aria-haspopup="true">Roulette<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/roulette/roulette-europeenne/"><b>Roulette européenne</b><span>Une vraie roue, jetons fictifs</span></a></li><li><a href="/roulette/roulette-americaine/"><b>Roulette américaine</b><span>Avec le double zéro</span></a></li><li><a href="/roulette/quiz-mises/"><b>Quiz des mises</b><span>Combien paie chaque mise ?</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/roulette/regles-de-la-roulette/"><b>Règles de la roulette</b><span>Mises, gains et déroulé d'un tour</span></a></li><li><a href="/roulette/strategies-roulette/"><b>Stratégies de roulette</b><span>Martingale, d'Alembert : la vérité</span></a></li></ul></div></div><a class="sub-all" href="/roulette/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/poker/" aria-haspopup="true">Poker<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/poker/texas-holdem/"><b>Texas Hold'em</b><span>Table de 6 contre 5 bots</span></a></li><li><a href="/poker/heads-up/"><b>Heads-up Hold'em</b><span>Un contre un face à un bot</span></a></li><li><a href="/poker/five-card-draw/"><b>Poker 5 cartes</b><span>Le poker fermé classique</span></a></li><li><a href="/poker/video-poker/"><b>Vidéo poker</b><span>Jacks or Better en solo</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-texas-holdem/"><b>Règles du Texas Hold'em</b><span>La variante de poker la plus répandue</span></a></li><li><a href="/tuto/classement-mains-poker/"><b>Classement des mains</b><span>De la quinte flush royale à la carte haute</span></a></li></ul></div></div><a class="sub-all" href="/poker/">Tout voir</a></div></li><li><a class="nav-link" href="/tableau/">Tableau</a></li><li><a class="nav-link active" href="/blog/" aria-current="page">Blog</a></li></ul></nav>
+    <div class="topbar-right" id="account">
+      <button class="btn btn-ghost btn-sm" type="button" data-auth="login">Connexion</button>
+      <button class="btn btn-primary btn-sm" type="button" data-auth="signup">Inscription</button>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-controls="mnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Navigation mobile"><a class="mnav-link" href="/">Accueil</a><details class="mnav-group"><summary class="mnav-link">Bonus</summary>
+      <a class="mnav-sub" href="/bonus/">Tout voir</a><a class="mnav-sub" href="/bonus/bonus-casino-en-ligne/">Bonus casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-casino-gratuit/">Bonus casino gratuit</a><a class="mnav-sub" href="/bonus/casino-en-ligne/">Casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-sans-depot/">Bonus sans dépôt</a><a class="mnav-sub" href="/bonus/free-spins/">Free spins</a><a class="mnav-sub" href="/bonus/bonus-de-bienvenue/">Bonus de bienvenue</a><a class="mnav-sub" href="/bonus/bonus-blackjack/">Bonus blackjack</a><a class="mnav-sub" href="/bonus/cashback-casino/">Cashback casino</a><a class="mnav-sub" href="/casinos/">Comparateur casinos</a></details><details class="mnav-group"><summary class="mnav-link">Blackjack</summary>
+      <a class="mnav-sub" href="/jeux/">Tout voir</a><a class="mnav-sub" href="/jeux/blackjack/">Blackjack gratuit</a><a class="mnav-sub" href="/jeux/entrainement-strategie/">Entraînement éclair</a><a class="mnav-sub" href="/jeux/quiz-blackjack/">Quiz blackjack</a><a class="mnav-sub" href="/jeux/compteur-de-cartes/">Compteur de cartes</a><a class="mnav-sub" href="/jeux/total-eclair/">Total éclair</a><a class="mnav-sub" href="/tuto/regles-du-blackjack/">Règles du blackjack</a><a class="mnav-sub" href="/tuto/mains-dures-et-souples/">Mains dures et souples</a><a class="mnav-sub" href="/tuto/compter-les-cartes/">Compter les cartes</a><a class="mnav-sub" href="/tuto/gestion-de-bankroll/">Gestion de bankroll</a><a class="mnav-sub" href="/tuto/variantes-du-blackjack/">Variantes du blackjack</a></details><details class="mnav-group"><summary class="mnav-link">Roulette</summary>
+      <a class="mnav-sub" href="/roulette/">Tout voir</a><a class="mnav-sub" href="/roulette/roulette-europeenne/">Roulette européenne</a><a class="mnav-sub" href="/roulette/roulette-americaine/">Roulette américaine</a><a class="mnav-sub" href="/roulette/quiz-mises/">Quiz des mises</a><a class="mnav-sub" href="/roulette/regles-de-la-roulette/">Règles de la roulette</a><a class="mnav-sub" href="/roulette/strategies-roulette/">Stratégies de roulette</a></details><details class="mnav-group"><summary class="mnav-link">Poker</summary>
+      <a class="mnav-sub" href="/poker/">Tout voir</a><a class="mnav-sub" href="/poker/texas-holdem/">Texas Hold'em</a><a class="mnav-sub" href="/poker/heads-up/">Heads-up Hold'em</a><a class="mnav-sub" href="/poker/five-card-draw/">Poker 5 cartes</a><a class="mnav-sub" href="/poker/video-poker/">Vidéo poker</a><a class="mnav-sub" href="/tuto/regles-texas-holdem/">Règles du Texas Hold'em</a><a class="mnav-sub" href="/tuto/classement-mains-poker/">Classement des mains</a></details><a class="mnav-link" href="/tableau/">Tableau</a><a class="mnav-link active" href="/blog/">Blog</a>
+    <div class="mnav-auth"><button class="btn btn-ghost" type="button" data-auth="login">Connexion</button><button class="btn btn-primary" type="button" data-auth="signup">Inscription</button></div>
+  </nav>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<nav class="crumbs container" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Blackjack seul contre le croupier</li></ol></nav>
+<main id="contenu" tabindex="-1">
+<section class="page-hero post-hero">
+  <div class="container">
+    <div class="row"><span class="badge">Blackjack</span><span class="badge">Calculs</span></div>
+    <h1>Blackjack seul contre le croupier : <span class="accent">vitesse et coût par heure</span></h1>
+    <p class="lead">Une table vide, le croupier rien que pour toi : c'est confortable, rapide, et beaucoup plus cher qu'il n'y paraît. On a chiffré ce que change le jeu en tête-à-tête (heads-up) : mains par heure, perte horaire, variance et tours par sabot.</p>
+    <div class="byline"><img class="avatar" src="/assets/img/avatar-tuto-blackjack.webp" alt="" width="38" height="38" decoding="async"><span>Par <a href="/a-propos/#qui"><b>Tuto Blackjack</b></a></span><span>·</span><span>Publié le <time datetime="2026-12-18">18 décembre 2026</time></span><span>·</span><span>8 min de lecture</span></div>
+    <figure class="hero-figure post-cover">
+      <picture><source type="image/avif" srcset="/assets/img/photos/opt/compteur-de-cartes-480.avif 480w, /assets/img/photos/opt/compteur-de-cartes-800.avif 800w, /assets/img/photos/opt/compteur-de-cartes-1200.avif 1200w, /assets/img/photos/opt/compteur-de-cartes-1600.avif 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><source type="image/webp" srcset="/assets/img/photos/opt/compteur-de-cartes-480.webp 480w, /assets/img/photos/opt/compteur-de-cartes-800.webp 800w, /assets/img/photos/opt/compteur-de-cartes-1200.webp 1200w, /assets/img/photos/opt/compteur-de-cartes-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><img src="/assets/img/photos/compteur-de-cartes.jpg" alt="Croupier qui distribue rapidement des cartes sur un tapis bleu nuit à côté d'un sabot transparent, comme à une table où l'on joue seul" width="1600" height="900" fetchpriority="high" decoding="async"></picture>
+    </figure>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container article-layout">
+    <article class="prose">
+      <div class="answer"><b>La réponse</b><span>Au blackjack seul contre le croupier, tu joues environ <strong>209 mains par heure</strong>, contre 52 à une table pleine de 7 joueurs (chiffres de Jim Kilby cités par le Wizard of Odds). L'avantage du casino par main ne change pas, mais ta perte horaire est multipliée par quatre : à 10 € la main et 0,40 % d'avantage, compte <strong>8,38 € par heure</strong> en tête-à-tête contre 2,09 € à table pleine. Si tu joues seul, baisse ta mise ou ralentis.</span></div>
+
+      <nav class="toc" aria-label="Sommaire">
+        <h2>Sommaire</h2>
+        <ol>
+          <li><a href="#vitesse">Combien de mains par heure seul contre le croupier ?</a></li>
+          <li><a href="#chances">Tes chances par main changent-elles ?</a></li>
+          <li><a href="#cout">Le coût par heure en heads-up</a></li>
+          <li><a href="#variance">Une variance horaire deux fois plus forte</a></li>
+          <li><a href="#sabot">Ce qui change dans le sabot</a></li>
+          <li><a href="#conseils">Jouer seul sans payer plus cher</a></li>
+          <li><a href="#methode">Notre méthode</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="vitesse">Combien de mains par heure seul contre le croupier ?</h2>
+      <p>À une table de casino, le croupier distribue, attend chaque décision, joue sa main, paie et ramasse. Plus il y a de joueurs, plus chaque tour est long, et moins tu joues de mains. Les chiffres de référence viennent de Jim Kilby (<em>Casino Operations Management</em>), repris par le Wizard of Odds :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <caption>Mains jouées par heure et par joueur selon le nombre de joueurs à la table (Jim Kilby, cité par le Wizard of Odds).</caption>
+          <thead><tr><th scope="col">Joueurs à la table</th><th scope="col">Mains par heure</th><th scope="col">Comparé à la table pleine</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><strong>1 (seul contre le croupier)</strong></th><td><strong>209</strong></td><td><strong>× 4,0</strong></td></tr>
+            <tr><th scope="row">3</th><td>105</td><td>× 2,0</td></tr>
+            <tr><th scope="row">5</th><td>70</td><td>× 1,3</td></tr>
+            <tr><th scope="row">7 (table pleine)</th><td>52</td><td>référence</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Seul face au croupier, tu joues donc une main toutes les 17 secondes environ. Ces chiffres sont des moyennes : un croupier rapide ou une table avec mélangeur automatique va plus vite, une table où chacun hésite va plus lentement. Notre article sur les <a href="/blog/mains-par-heure-blackjack/">mains par heure au blackjack</a> détaille les autres facteurs de rythme.</p>
+
+      <h2 id="chances">Tes chances par main changent-elles ?</h2>
+      <p>Non. Que tu sois seul ou entouré de six joueurs, chaque main a la même espérance. Nous l'avons vérifié en simulant 10 millions de tours pour chaque taille de table (6 jeux, croupier sur 17 souple, stratégie de base) :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <caption>Avantage du casino mesuré sur la place 1 selon le nombre de joueurs (10 millions de tours par taille de table, marge d'erreur à 95 % de ± 0,07 point).</caption>
+          <thead><tr><th scope="col">Joueurs</th><th scope="col">Avantage du casino</th><th scope="col">Écart-type par main</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1</th><td>0,37 %</td><td>1,15 mise</td></tr>
+            <tr><th scope="row">2</th><td>0,36 %</td><td>1,15 mise</td></tr>
+            <tr><th scope="row">3</th><td>0,48 %</td><td>1,15 mise</td></tr>
+            <tr><th scope="row">5</th><td>0,45 %</td><td>1,15 mise</td></tr>
+            <tr><th scope="row">7</th><td>0,39 %</td><td>1,15 mise</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Les écarts entre lignes restent dans la marge d'erreur : la valeur exacte pour ces règles est d'environ 0,40 %. Les autres joueurs ne « mangent » pas tes bonnes cartes et ne te protègent pas des mauvaises, comme on le montre aussi dans notre article sur la <a href="/blog/place-table-blackjack/">place à la table de blackjack</a>. Ce qui change en tête-à-tête, c'est uniquement le <strong>nombre de mains</strong> par heure.</p>
+
+      <h2 id="cout">Le coût par heure en heads-up</h2>
+      <p>La perte moyenne par heure se calcule en une ligne : <strong>mains par heure × mise × avantage du casino</strong>. Voici ce que ça donne pour une mise de 10 € selon les règles de la table :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <caption>Perte moyenne par heure pour une mise de 10 € (avantage du casino calculé sur 6 jeux : 0,40 % en S17, 0,61 % en H17, 1,76 % avec un blackjack payé 6:5).</caption>
+          <thead><tr><th scope="col">Joueurs</th><th scope="col">Mains/heure</th><th scope="col">S17, 3:2</th><th scope="col">H17, 3:2</th><th scope="col">S17, 6:5</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><strong>1</strong></th><td>209</td><td><strong>8,38 €</strong></td><td>12,83 €</td><td>36,78 €</td></tr>
+            <tr><th scope="row">3</th><td>105</td><td>4,21 €</td><td>6,45 €</td><td>18,48 €</td></tr>
+            <tr><th scope="row">5</th><td>70</td><td>2,81 €</td><td>4,30 €</td><td>12,32 €</td></tr>
+            <tr><th scope="row">7</th><td>52</td><td>2,09 €</td><td>3,19 €</td><td>9,15 €</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Lis la première ligne : seul à une table 6:5, tu perds en moyenne près de 37 € par heure en misant 10 €, presque dix-huit fois plus qu'à une table pleine aux bonnes règles. Le tête-à-tête amplifie tout : les bonnes règles comme les mauvaises. Si tu ne connais pas encore l'écart entre ces règles, notre comparatif <a href="/blog/blackjack-6-pour-5/">6 pour 5 ou 3 pour 2</a> et notre article sur le <a href="/blog/soft-17-blackjack/">soft 17</a> les expliquent.</p>
+      <p>Autre façon de voir : à 10 € la main sur une bonne table, une perte moyenne de 100 € arrive au bout d'environ 12 heures en tête-à-tête, contre 48 heures à table pleine. En pratique, la variance fait que tu peux la subir bien plus tôt, comme le montre notre page <a href="/blog/perdre-100-euros-blackjack/">combien de mains pour perdre 100 €</a>.</p>
+
+      <div class="bonus-side bonus-cta">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="inline-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+
+      <h2 id="variance">Une variance horaire deux fois plus forte</h2>
+      <p>Une main de blackjack a un écart-type d'environ 1,15 mise. Sur une heure, l'écart-type grandit comme la racine carrée du nombre de mains. Jouer quatre fois plus de mains double donc l'amplitude de tes résultats :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <caption>Écart-type du résultat d'une heure de jeu, mise de 10 € (1,154 × √mains × 10 €).</caption>
+          <thead><tr><th scope="col">Joueurs</th><th scope="col">Mains/heure</th><th scope="col">Écart-type sur une heure</th><th scope="col">Perte moyenne</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1</th><td>209</td><td>167 €</td><td>8,38 €</td></tr>
+            <tr><th scope="row">3</th><td>105</td><td>118 €</td><td>4,21 €</td></tr>
+            <tr><th scope="row">5</th><td>70</td><td>97 €</td><td>2,81 €</td></tr>
+            <tr><th scope="row">7</th><td>52</td><td>83 €</td><td>2,09 €</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Sur une heure, la variance écrase largement l'avantage du casino : seul ou en groupe, tu finis gagnant un peu moins d'une fois sur deux. Dans notre simulation de séances, 47,2 % des séances de 200 mains (une heure en tête-à-tête) finissent en positif, contre 47,6 % des séances de 50 mains (une heure à table pleine). L'écart est mince sur une heure ; il se creuse à mesure que les heures s'additionnent, parce que le tête-à-tête accumule les mains quatre fois plus vite. Le détail, séance par séance, est dans notre article <a href="/blog/combien-de-mains-blackjack-pour-gagner/">combien de mains de blackjack avant de gagner</a>, et la notion d'écart-type dans notre page sur l'<a href="/blog/ecart-type-blackjack/">écart-type au blackjack</a>.</p>
+      <p>Conséquence pratique : en tête-à-tête, ta bankroll doit supporter des écarts deux fois plus grands sur la même durée. Notre <a href="/jeux/calculateur-risque-de-ruine/">calculateur de risque de ruine</a> permet d'en mesurer l'effet sur ton budget.</p>
+
+      <h2 id="sabot">Ce qui change dans le sabot</h2>
+      <p>Seul, tu consommes peu de cartes par tour, donc tu joues beaucoup plus de tours avant le mélange. Voici ce que mesure notre simulation avec un sabot de 6 jeux rebattu aux trois quarts :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <caption>Cartes utilisées par tour (croupier compris) et tours joués par sabot, 6 jeux rebattus quand 75 % des cartes sont sorties (10 millions de tours par taille de table).</caption>
+          <thead><tr><th scope="col">Joueurs</th><th scope="col">Cartes par tour</th><th scope="col">Tours par sabot</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1</th><td>5,5</td><td>43</td></tr>
+            <tr><th scope="row">2</th><td>8,3</td><td>29</td></tr>
+            <tr><th scope="row">3</th><td>11,1</td><td>22</td></tr>
+            <tr><th scope="row">5</th><td>16,5</td><td>15</td></tr>
+            <tr><th scope="row">7</th><td>22,0</td><td>11</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Pour un joueur qui suit la stratégie de base, ça ne change rien à l'espérance. Pour un compteur de cartes, c'est l'intérêt principal du tête-à-tête : il joue quatre fois plus de mains par sabot, donc davantage de mains quand le compte lui est favorable. Mais il joue aussi plus de mains quand le compte est défavorable, et son jeu est plus visible. Les bases sont dans notre tuto pour <a href="/tuto/compter-les-cartes/">compter les cartes</a>.</p>
+      <p>En ligne, sur un blackjack à générateur aléatoire, tu es toujours seul contre le croupier, et le paquet est souvent rebattu à chaque main : le comptage n'y sert à rien. Le rythme, lui, n'a plus de limite, puisque c'est toi qui cliques.</p>
+
+      <h2 id="conseils">Jouer seul sans payer plus cher</h2>
+      <p>Le tête-à-tête n'est pas un piège en soi : il est simplement plus rapide. Pour garder le même coût horaire qu'à une table pleine, tu as quatre leviers :</p>
+      <ol>
+        <li><strong>Diviser ta mise par quatre.</strong> 2,50 € la main seul coûte autant par heure que 10 € à table pleine.</li>
+        <li><strong>Ralentir.</strong> En ligne, fais une pause entre les mains ; une heure ne doit pas forcément contenir 209 mains.</li>
+        <li><strong>Choisir les bonnes règles.</strong> Blackjack payé 3:2 et croupier qui reste sur 17 souple : en tête-à-tête, une mauvaise règle coûte quatre fois plus cher par heure.</li>
+        <li><strong>Fixer un budget en temps et en argent.</strong> Décide avant de jouer combien de mains ou de minutes tu t'accordes, et arrête-toi à la première des deux limites.</li>
+      </ol>
+      <p>Et suis la <a href="/tableau/">stratégie de base</a> à chaque main : en tête-à-tête, les erreurs s'accumulent aussi quatre fois plus vite.</p>
+
+      <div class="callout">
+        <p><strong>Plus vite, c'est plus cher.</strong> Le blackjack seul contre le croupier n'améliore ni n'abîme tes chances par main, mais il multiplie par quatre ce que te coûte une heure. Aucune méthode ne garantit un gain : décide d'avance ce que tu acceptes de dépenser.</p>
+      </div>
+
+      <div class="practice">
+        <div>
+          <p class="practice-title">Joue à ton rythme, gratuitement</p>
+          <p>Entraîne-toi seul contre le croupier sans miser d'argent.</p>
+        </div>
+        <div class="row">
+          <a class="btn btn-primary btn-lg" href="/jeux/blackjack/">Jouer au blackjack gratuit</a>
+          <a class="btn btn-ghost btn-lg" href="/tableau/">Voir le tableau</a>
+        </div>
+      </div>
+
+      <h2 id="methode">Notre méthode</h2>
+      <p><strong>Mains par heure.</strong> Chiffres de Jim Kilby cités par le Wizard of Odds (voir les sources). Les coûts horaires sont calculés par nos soins : mains par heure × mise × avantage du casino, avec les avantages calculés pour 6 jeux sur notre page sur les mains par heure (0,40 % en S17, 0,61 % en H17, 1,76 % en 6:5).</p>
+      <p><strong>Simulation.</strong> 10 millions de tours pour chaque taille de table (1, 2, 3, 5 et 7 joueurs), tous en stratégie de base ; sabot de 6 jeux rebattu quand 75 % des cartes sont sorties ; croupier sur 17 souple qui vérifie son blackjack ; blackjack 3:2 ; doublement sur deux cartes et après séparation ; séparation jusqu'à 4 mains ; pas d'abandon ni d'assurance ; graines 20261220 à 20261226. Les séances de 50 et 200 mains viennent d'une seconde simulation de 50 millions de mains par longueur de séance (graine 20261220). L'écart-type par heure suppose des mains indépendantes de 1,154 mise d'écart-type, valeur mesurée dans la simulation.</p>
+
+      <aside class="sources" aria-label="Sources">
+        <p class="src-title">Sources</p>
+        <ul>
+          <li>Jim Kilby, <em>Casino Operations Management</em>, tableau des mains par heure cité par le Wizard of Odds (Ask the Wizard, blackjack), consulté le 18 décembre 2026.</li>
+          <li>Calcul Tuto Blackjack (18 décembre 2026) : simulations décrites ci-dessus, coûts horaires et écarts-types par heure.</li>
+          <li>Avantages du casino par jeu de règles : notre article sur les <a href="/blog/mains-par-heure-blackjack/">mains par heure au blackjack</a> (calcul exact Tuto Blackjack, 18 décembre 2026).</li>
+        </ul>
+        <p>Les règles de ta table font foi. Notre méthode de vérification est décrite sur la page <a href="/a-propos/#methode">à propos</a>.</p>
+      </aside>
+
+      <h2 id="faq">Questions fréquentes</h2>
+      <div class="faq">
+        <details open><summary>Combien de mains joue-t-on par heure seul contre le croupier ?</summary><div class="faq-a">Environ 209 mains par heure selon Jim Kilby, cité par le Wizard of Odds, contre 105 à 3 joueurs, 70 à 5 joueurs et 52 à une table pleine de 7 joueurs.</div></details>
+        <details><summary>Est-il plus avantageux de jouer seul au blackjack ?</summary><div class="faq-a">Pas pour tes chances : l'avantage du casino par main est le même (environ 0,40 % sur 6 jeux, S17, 3:2). Mais tu joues quatre fois plus de mains, donc ta perte moyenne par heure est quatre fois plus élevée.</div></details>
+        <details><summary>Combien coûte une heure de blackjack en tête-à-tête ?</summary><div class="faq-a">À 10 € la main : 8,38 € en moyenne sur une table S17 payée 3:2, 12,83 € si le croupier tire sur 17 souple, 36,78 € si le blackjack est payé 6:5.</div></details>
+        <details><summary>Les autres joueurs changent-ils mes chances au blackjack ?</summary><div class="faq-a">Non. Sur 10 millions de tours par taille de table, l'avantage du casino reste dans la même marge d'erreur avec 1, 3, 5 ou 7 joueurs. Ils ralentissent seulement le jeu.</div></details>
+        <details><summary>Le tête-à-tête aide-t-il à compter les cartes ?</summary><div class="faq-a">Il permet de jouer environ 43 tours par sabot de 6 jeux contre 11 à table pleine, donc plus de mains quand le compte est favorable. Il ne sert à rien en ligne quand le paquet est rebattu à chaque main.</div></details>
+        <details><summary>Comment réduire le coût du blackjack quand on joue seul ?</summary><div class="faq-a">Baisse ta mise (divisée par quatre, elle ramène le coût horaire à celui d'une table pleine), ralentis le rythme, choisis une table payée 3:2 avec croupier qui reste sur 17 souple, et fixe une limite de temps.</div></details>
+      </div>
+    </article>
+    <aside aria-label="Pour aller plus loin">
+      ﻿<div class="bonus-side">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="side-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+      <div class="card aside-card">
+        <div class="icon-tile gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div>
+        <h3>Le tableau complet</h3>
+        <p>Toutes les décisions de la stratégie de base, par main et par carte du croupier.</p>
+        <a class="btn btn-primary btn-sm btn-block" href="/tableau/">Voir le tableau</a>
+      </div>
+      <div class="card aside-list">
+        <h3>À lire ensuite</h3>
+        <ul>
+          <li><a href="/blog/mains-par-heure-blackjack/">Mains par heure</a></li>
+          <li><a href="/blog/place-table-blackjack/">Place à la table</a></li>
+          <li><a href="/blog/combien-de-mains-blackjack-pour-gagner/">Combien de mains avant de gagner</a></li>
+          <li><a href="/tuto/gestion-de-bankroll/">Gestion de bankroll</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section bg-alt">
+  <div class="container">
+    <div class="section-head"><h2>Continue ta <span class="accent">lecture</span></h2></div>
+    <div class="grid g3">
+      <a class="card post-card" href="/blog/mains-par-heure-blackjack/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/gestion-de-bankroll-480.avif 480w, /assets/img/photos/opt/gestion-de-bankroll-800.avif 800w, /assets/img/photos/opt/gestion-de-bankroll-1200.avif 1200w, /assets/img/photos/opt/gestion-de-bankroll-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/gestion-de-bankroll-480.webp 480w, /assets/img/photos/opt/gestion-de-bankroll-800.webp 800w, /assets/img/photos/opt/gestion-de-bankroll-1200.webp 1200w, /assets/img/photos/opt/gestion-de-bankroll-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/gestion-de-bankroll.jpg" alt="Jetons de casino rangés en piles égales à côté d'un carnet où l'on note le budget d'une séance de blackjack" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Calculs</span></div>
+        <h3>Mains par heure</h3><p>Le coût d'une heure de blackjack selon la table.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/blog/combien-de-mains-blackjack-pour-gagner/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/comment-gagner-au-blackjack-480.avif 480w, /assets/img/photos/opt/comment-gagner-au-blackjack-800.avif 800w, /assets/img/photos/opt/comment-gagner-au-blackjack-1200.avif 1200w, /assets/img/photos/opt/comment-gagner-au-blackjack-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/comment-gagner-au-blackjack-480.webp 480w, /assets/img/photos/opt/comment-gagner-au-blackjack-800.webp 800w, /assets/img/photos/opt/comment-gagner-au-blackjack-1200.webp 1200w, /assets/img/photos/opt/comment-gagner-au-blackjack-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/comment-gagner-au-blackjack.jpg" alt="Main de blackjack gagnante, un As et un roi, posée devant une pile de jetons sur une table de casino bleue" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Calculs</span></div>
+        <h3>Combien de mains avant de gagner</h3><p>Tes chances d'être gagnant après 10, 100 ou 10 000 mains.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/blog/blackjack-6-pour-5/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/avantage-de-la-maison-480.avif 480w, /assets/img/photos/opt/avantage-de-la-maison-800.avif 800w, /assets/img/photos/opt/avantage-de-la-maison-1200.avif 1200w, /assets/img/photos/opt/avantage-de-la-maison-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/avantage-de-la-maison-480.webp 480w, /assets/img/photos/opt/avantage-de-la-maison-800.webp 800w, /assets/img/photos/opt/avantage-de-la-maison-1200.webp 1200w, /assets/img/photos/opt/avantage-de-la-maison-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/avantage-de-la-maison.jpg" alt="Croupier qui ramasse des jetons sur une table de roulette éclairée en bleu nuit" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Règles</span></div>
+        <h3>Blackjack 6 pour 5</h3><p>Ce que coûte vraiment une table qui paie mal le blackjack.</p><span class="more">Lire</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="f-brand">
+      <a class="logo" href="/"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+      <p>Le site pour apprendre le blackjack et le poker gratuitement : tutos, tableau de stratégie de base et jeux d'entraînement.</p>
+      <p class="f-18"><span class="pill-18">18+</span> Les jeux d'argent comportent des risques : endettement, dépendance. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays ou lis notre page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+    </div>
+    <div><p class="f-title">Apprendre</p><ul><li><a href="/tuto/">Tous les tutos</a></li><li><a href="/tableau/">Tableau de stratégie</a></li><li><a href="/tuto/regles-du-blackjack/">Règles du blackjack</a></li><li><a href="/tuto/compter-les-cartes/">Compter les cartes</a></li><li><a href="/blog/">Blog</a></li></ul></div><div><p class="f-title">Jouer gratuitement</p><ul><li><a href="/jeux/">Jeux de blackjack</a></li><li><a href="/jeux/blackjack/">Blackjack gratuit</a></li><li><a href="/roulette/">Roulette gratuite</a></li><li><a href="/poker/">Poker contre des bots</a></li><li><a href="/poker/texas-holdem/">Texas Hold'em gratuit</a></li></ul></div><div><p class="f-title">Tuto Blackjack</p><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/bonus/">Bonus</a></li><li><a href="/jeu-responsable/">Jeu responsable</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Tuto Blackjack</span><span>Site éducatif indépendant. Contient des liens affiliés.</span></div>
+</footer>
+</div>
+<div class="modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Fermer">×</button>
+    <div class="modal-head"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><h2 id="auth-title">Crée ton compte</h2><p id="auth-sub">Sauvegarde tes scores, ta progression et tes jetons fictifs.</p></div>
+    <div class="auth-providers">
+      <button class="btn btn-provider" type="button" data-provider="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Continuer avec Google</button>
+      <button class="btn btn-provider btn-discord" type="button" data-provider="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.3 20.3 0 0 0 .1 18a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.8 19.8 0 0 0 6-3c.5-5.4-.9-10-3.6-13.6zM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Continuer avec Discord</button>
+    </div>
+    <div class="sep"><span>ou par email</span></div>
+    <form class="auth-form" id="auth-form" novalidate>
+      <label class="field"><span>Adresse email</span><input class="input" type="email" name="email" autocomplete="email" placeholder="toi@exemple.fr" required></label>
+      <button class="btn btn-primary btn-block" type="submit">Recevoir mon lien de connexion</button>
+      <p class="form-note">Pas de mot de passe : on t'envoie un lien magique. En continuant, tu confirmes avoir 18 ans ou plus et acceptes la <a href="/confidentialite/">politique de confidentialité</a>.</p>
+    </form>
+    <p class="auth-switch" id="auth-switch"></p>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="/assets/js/site-5GQDVQX3.js"></script>
+  
+</body>
+</html>
