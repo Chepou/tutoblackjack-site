@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Multiplicateur machine à sous : définition et calculs</title>
+  <meta name="description" content="Multiplicateur machine à sous : c'est quoi, 6 types sur des jeux réels, multiplicateurs additionnés ou multipliés, et pourquoi ils ne paient pas gratuitement.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://tutoblackjack.com/blog/multiplicateur-machine-a-sous/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tuto Blackjack">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Multiplicateur machine à sous : c'est quoi, comment il se calcule et ce qu'il coûte">
+  <meta property="og:description" content="Multiplicateur machine à sous : c'est quoi, 6 types sur des jeux réels, multiplicateurs additionnés ou multipliés, et pourquoi ils ne paient pas gratuitement.">
+  <meta property="og:url" content="https://tutoblackjack.com/blog/multiplicateur-machine-a-sous/">
+  <meta property="og:image" content="https://tutoblackjack.com/assets/img/photos/gates-of-olympus.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Colonnes de marbre grecques de nuit sous un ciel d'orage bleu nuit traversé par un éclair">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Multiplicateur machine à sous : c'est quoi, comment il se calcule et ce qu'il coûte">
+  <meta name="twitter:description" content="Multiplicateur machine à sous : c'est quoi, 6 types sur des jeux réels, multiplicateurs additionnés ou multipliés, et pourquoi ils ne paient pas gratuitement.">
+  <meta name="twitter:image" content="https://tutoblackjack.com/assets/img/photos/gates-of-olympus.jpg">
+  <meta name="theme-color" content="#070d1c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/img/photos/gates-of-olympus.jpg" imagesrcset="/assets/img/photos/opt/gates-of-olympus-480.avif 480w, /assets/img/photos/opt/gates-of-olympus-800.avif 800w, /assets/img/photos/opt/gates-of-olympus-1200.avif 1200w, /assets/img/photos/opt/gates-of-olympus-1600.avif 1600w" imagesizes="(max-width: 1240px) 100vw, 1200px" type="image/avif" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/site-UDWK4G5Z.css">
+  <link rel="stylesheet" href="/assets/css/blog-QE37CF32.css">
+  <link rel="modulepreload" href="/assets/js/chunks/chunk-FKJCXGJV.js">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tutoblackjack.com/#org","name":"Tuto Blackjack","url":"https://tutoblackjack.com/","description":"Site éducatif gratuit sur le blackjack, la roulette, le poker et les casinos en ligne : règles, tableau de stratégie de base, guides, avis de casinos et jeux d'entraînement avec jetons fictifs.","logo":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/logo-512.png","width":512,"height":512},"publishingPrinciples":"https://tutoblackjack.com/a-propos/","knowsAbout":["Blackjack","Stratégie de base","Comptage de cartes","Roulette","Texas hold'em","Casino en ligne","Bonus de casino","Machines à sous","Baccarat","Licences de jeux d'argent","Jeu responsable"]},{"@type":"WebSite","@id":"https://tutoblackjack.com/#website","url":"https://tutoblackjack.com/","name":"Tuto Blackjack","alternateName":"TutoBlackjack","inLanguage":"fr","publisher":{"@id":"https://tutoblackjack.com/#org"}},{"@type":"WebPage","@id":"https://tutoblackjack.com/blog/multiplicateur-machine-a-sous/#webpage","url":"https://tutoblackjack.com/blog/multiplicateur-machine-a-sous/","name":"Multiplicateur machine à sous : définition et calculs","description":"Multiplicateur machine à sous : c'est quoi, 6 types sur des jeux réels, multiplicateurs additionnés ou multipliés, et pourquoi ils ne paient pas gratuitement.","inLanguage":"fr","isPartOf":{"@id":"https://tutoblackjack.com/#website"},"breadcrumb":{"@id":"https://tutoblackjack.com/blog/multiplicateur-machine-a-sous/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/photos/gates-of-olympus.jpg","width":1600,"height":900},"datePublished":"2026-12-18","dateModified":"2026-12-18"},{"@type":"BreadcrumbList","@id":"https://tutoblackjack.com/blog/multiplicateur-machine-a-sous/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://tutoblackjack.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tutoblackjack.com/blog/"},{"@type":"ListItem","position":3,"name":"Multiplicateur machine à sous","item":"https://tutoblackjack.com/blog/multiplicateur-machine-a-sous/"}]},{"@type":"BlogPosting","@id":"https://tutoblackjack.com/blog/multiplicateur-machine-a-sous/#article","headline":"Multiplicateur machine à sous : c'est quoi, comment il se calcule et ce qu'il coûte","description":"Définition du multiplicateur dans les machines à sous et les jeux de casino, types de multiplicateurs illustrés par des jeux réels, calculs et financement par le reste de la table de paiement.","image":"https://tutoblackjack.com/assets/img/photos/gates-of-olympus.jpg","datePublished":"2026-12-18T09:00:00+01:00","dateModified":"2026-12-18T09:00:00+01:00","inLanguage":"fr","author":{"@id":"https://tutoblackjack.com/#org"},"publisher":{"@id":"https://tutoblackjack.com/#org"},"mainEntityOfPage":{"@id":"https://tutoblackjack.com/blog/multiplicateur-machine-a-sous/#webpage"},"isPartOf":{"@type":"Blog","@id":"https://tutoblackjack.com/blog/#blog","name":"Blog Tuto Blackjack","url":"https://tutoblackjack.com/blog/"},"articleSection":"Machines à sous","keywords":"multiplicateur machine à sous, multiplicateur casino, c'est quoi un multiplicateur, symbole multiplicateur, multiplicateur progressif, multiplicateur tours gratuits"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"C'est quoi un multiplicateur dans une machine à sous ?","acceptedAnswer":{"@type":"Answer","text":"C'est une fonction qui multiplie un gain par un facteur, par exemple ×2 ou ×100. Avec une mise de 0,20 € et un gain de base de 0,60 €, un multiplicateur ×5 porte le gain à 3 €."}},{"@type":"Question","name":"Un multiplicateur multiplie-t-il ma mise ?","acceptedAnswer":{"@type":"Answer","text":"Non, il multiplie le gain obtenu. Sans combinaison gagnante, même un multiplicateur ×500 ne rapporte rien."}},{"@type":"Question","name":"Les multiplicateurs s'additionnent-ils ou se multiplient-ils ?","acceptedAnswer":{"@type":"Answer","text":"Cela dépend du jeu. Sur Sweet Bonanza, et sur Gates of Olympus pendant les tours gratuits, ils s'additionnent : ×2, ×5 et ×10 donnent ×17. D'autres jeux les multiplient entre eux, ce qui donnerait ×100. La règle est écrite dans l'aide du jeu."}},{"@type":"Question","name":"Les jeux à multiplicateurs paient-ils plus ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les multiplicateurs sont inclus dans le RTP. Ils sont financés par des paiements de base plus faibles ou des gains moins fréquents, comme le plein payé 29 contre 1 au lieu de 35 à la Lightning Roulette."}},{"@type":"Question","name":"Qu'est-ce qu'un multiplicateur progressif ?","acceptedAnswer":{"@type":"Answer","text":"C'est un multiplicateur qui augmente pendant le bonus sans redescendre. Sur Bonanza Megaways, il gagne 1 à chaque réaction pendant les tours gratuits : après 9 réactions, il vaut ×10."}},{"@type":"Question","name":"Peut-on prévoir quand un gros multiplicateur va tomber ?","acceptedAnswer":{"@type":"Answer","text":"Non. Chaque tour est tiré au hasard, indépendamment des précédents. Une longue période sans gros multiplicateur ne rend pas le prochain plus probable."}}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="/" aria-label="Tuto Blackjack, accueil"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+    <nav class="nav" aria-label="Navigation principale"><ul><li><a class="nav-link" href="/">Accueil</a></li><li class="has-sub"><a class="nav-link" href="/bonus/" aria-haspopup="true">Bonus<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Bonus</p><ul><li><a href="/bonus/bonus-casino-en-ligne/"><b>Bonus casino en ligne 2027</b><span>Types, wager et comparatif</span></a></li><li><a href="/bonus/bonus-casino-gratuit/"><b>Bonus casino gratuit</b><span>Ce qui est vraiment offert</span></a></li><li><a href="/bonus/casino-en-ligne/"><b>Casino en ligne 2027</b><span>Bien choisir un site sûr</span></a></li><li><a href="/bonus/bonus-sans-depot/"><b>Bonus sans dépôt</b><span>Jouer sans rien déposer</span></a></li><li><a href="/bonus/free-spins/"><b>Free spins</b><span>Les tours gratuits expliqués</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Guides</p><ul><li><a href="/bonus/bonus-de-bienvenue/"><b>Bonus de bienvenue</b><span>Le premier dépôt doublé</span></a></li><li><a href="/bonus/bonus-blackjack/"><b>Bonus blackjack</b><span>Wager et jeux exclus</span></a></li><li><a href="/bonus/cashback-casino/"><b>Cashback casino</b><span>Une part des pertes rendue</span></a></li><li><a href="/casinos/"><b>Comparateur casinos</b><span>Avis sur les grandes marques</span></a></li></ul></div></div><a class="sub-all" href="/bonus/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/jeux/" aria-haspopup="true">Blackjack<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/jeux/blackjack/"><b>Blackjack gratuit</b><span>Une vraie table, jetons fictifs</span></a></li><li><a href="/jeux/entrainement-strategie/"><b>Entraînement éclair</b><span>La bonne décision en 5 secondes</span></a></li><li><a href="/jeux/quiz-blackjack/"><b>Quiz blackjack</b><span>20 questions pour tester tes bases</span></a></li><li><a href="/jeux/compteur-de-cartes/"><b>Compteur de cartes</b><span>Entraîne ton compte Hi-Lo</span></a></li><li><a href="/jeux/total-eclair/"><b>Total éclair</b><span>Calcule la valeur des mains, vite</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-du-blackjack/"><b>Règles du blackjack</b><span>Le guide complet, en 11 min de lecture</span></a></li><li><a href="/tuto/mains-dures-et-souples/"><b>Mains dures et souples</b><span>Compter une main avec un As</span></a></li><li><a href="/tuto/compter-les-cartes/"><b>Compter les cartes</b><span>La méthode Hi-Lo expliquée</span></a></li><li><a href="/tuto/gestion-de-bankroll/"><b>Gestion de bankroll</b><span>Fixer ses mises et ses limites</span></a></li><li><a href="/tuto/variantes-du-blackjack/"><b>Variantes du blackjack</b><span>Européen, américain, live…</span></a></li></ul></div></div><a class="sub-all" href="/jeux/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/roulette/" aria-haspopup="true">Roulette<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/roulette/roulette-europeenne/"><b>Roulette européenne</b><span>Une vraie roue, jetons fictifs</span></a></li><li><a href="/roulette/roulette-americaine/"><b>Roulette américaine</b><span>Avec le double zéro</span></a></li><li><a href="/roulette/quiz-mises/"><b>Quiz des mises</b><span>Combien paie chaque mise ?</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/roulette/regles-de-la-roulette/"><b>Règles de la roulette</b><span>Mises, gains et déroulé d'un tour</span></a></li><li><a href="/roulette/strategies-roulette/"><b>Stratégies de roulette</b><span>Martingale, d'Alembert : la vérité</span></a></li></ul></div></div><a class="sub-all" href="/roulette/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/poker/" aria-haspopup="true">Poker<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/poker/texas-holdem/"><b>Texas Hold'em</b><span>Table de 6 contre 5 bots</span></a></li><li><a href="/poker/heads-up/"><b>Heads-up Hold'em</b><span>Un contre un face à un bot</span></a></li><li><a href="/poker/five-card-draw/"><b>Poker 5 cartes</b><span>Le poker fermé classique</span></a></li><li><a href="/poker/video-poker/"><b>Vidéo poker</b><span>Jacks or Better en solo</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-texas-holdem/"><b>Règles du Texas Hold'em</b><span>La variante de poker la plus répandue</span></a></li><li><a href="/tuto/classement-mains-poker/"><b>Classement des mains</b><span>De la quinte flush royale à la carte haute</span></a></li></ul></div></div><a class="sub-all" href="/poker/">Tout voir</a></div></li><li><a class="nav-link" href="/tableau/">Tableau</a></li><li><a class="nav-link active" href="/blog/" aria-current="page">Blog</a></li></ul></nav>
+    <div class="topbar-right" id="account">
+      <button class="btn btn-ghost btn-sm" type="button" data-auth="login">Connexion</button>
+      <button class="btn btn-primary btn-sm" type="button" data-auth="signup">Inscription</button>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-controls="mnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Navigation mobile"><a class="mnav-link" href="/">Accueil</a><details class="mnav-group"><summary class="mnav-link">Bonus</summary>
+      <a class="mnav-sub" href="/bonus/">Tout voir</a><a class="mnav-sub" href="/bonus/bonus-casino-en-ligne/">Bonus casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-casino-gratuit/">Bonus casino gratuit</a><a class="mnav-sub" href="/bonus/casino-en-ligne/">Casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-sans-depot/">Bonus sans dépôt</a><a class="mnav-sub" href="/bonus/free-spins/">Free spins</a><a class="mnav-sub" href="/bonus/bonus-de-bienvenue/">Bonus de bienvenue</a><a class="mnav-sub" href="/bonus/bonus-blackjack/">Bonus blackjack</a><a class="mnav-sub" href="/bonus/cashback-casino/">Cashback casino</a><a class="mnav-sub" href="/casinos/">Comparateur casinos</a></details><details class="mnav-group"><summary class="mnav-link">Blackjack</summary>
+      <a class="mnav-sub" href="/jeux/">Tout voir</a><a class="mnav-sub" href="/jeux/blackjack/">Blackjack gratuit</a><a class="mnav-sub" href="/jeux/entrainement-strategie/">Entraînement éclair</a><a class="mnav-sub" href="/jeux/quiz-blackjack/">Quiz blackjack</a><a class="mnav-sub" href="/jeux/compteur-de-cartes/">Compteur de cartes</a><a class="mnav-sub" href="/jeux/total-eclair/">Total éclair</a><a class="mnav-sub" href="/tuto/regles-du-blackjack/">Règles du blackjack</a><a class="mnav-sub" href="/tuto/mains-dures-et-souples/">Mains dures et souples</a><a class="mnav-sub" href="/tuto/compter-les-cartes/">Compter les cartes</a><a class="mnav-sub" href="/tuto/gestion-de-bankroll/">Gestion de bankroll</a><a class="mnav-sub" href="/tuto/variantes-du-blackjack/">Variantes du blackjack</a></details><details class="mnav-group"><summary class="mnav-link">Roulette</summary>
+      <a class="mnav-sub" href="/roulette/">Tout voir</a><a class="mnav-sub" href="/roulette/roulette-europeenne/">Roulette européenne</a><a class="mnav-sub" href="/roulette/roulette-americaine/">Roulette américaine</a><a class="mnav-sub" href="/roulette/quiz-mises/">Quiz des mises</a><a class="mnav-sub" href="/roulette/regles-de-la-roulette/">Règles de la roulette</a><a class="mnav-sub" href="/roulette/strategies-roulette/">Stratégies de roulette</a></details><details class="mnav-group"><summary class="mnav-link">Poker</summary>
+      <a class="mnav-sub" href="/poker/">Tout voir</a><a class="mnav-sub" href="/poker/texas-holdem/">Texas Hold'em</a><a class="mnav-sub" href="/poker/heads-up/">Heads-up Hold'em</a><a class="mnav-sub" href="/poker/five-card-draw/">Poker 5 cartes</a><a class="mnav-sub" href="/poker/video-poker/">Vidéo poker</a><a class="mnav-sub" href="/tuto/regles-texas-holdem/">Règles du Texas Hold'em</a><a class="mnav-sub" href="/tuto/classement-mains-poker/">Classement des mains</a></details><a class="mnav-link" href="/tableau/">Tableau</a><a class="mnav-link active" href="/blog/">Blog</a>
+    <div class="mnav-auth"><button class="btn btn-ghost" type="button" data-auth="login">Connexion</button><button class="btn btn-primary" type="button" data-auth="signup">Inscription</button></div>
+  </nav>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<nav class="crumbs container" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Multiplicateur machine à sous</li></ol></nav>
+<main id="contenu" tabindex="-1">
+<section class="page-hero post-hero">
+  <div class="container">
+    <div class="row"><span class="badge">Débutant</span><span class="badge">Machines à sous</span></div>
+    <h1>Multiplicateur machine à sous : <span class="accent">définition et calculs</span></h1>
+    <p class="lead">Un « x500 » qui tombe sur l'écran fait rêver. Mais un multiplicateur ne tombe jamais du ciel : il est déjà compté dans le RTP du jeu, et le reste de la table de paiement le finance. Voici comment il fonctionne, ses différentes formes et ce qu'il change vraiment à tes gains.</p>
+    <div class="byline"><img class="avatar" src="/assets/img/avatar-tuto-blackjack.webp" alt="" width="38" height="38" decoding="async"><span>Par <a href="/a-propos/#qui"><b>Tuto Blackjack</b></a></span><span>·</span><span>Publié le <time datetime="2026-12-18">18 décembre 2026</time></span><span>·</span><span>9 min de lecture</span></div>
+    <figure class="hero-figure post-cover">
+      <picture><source type="image/avif" srcset="/assets/img/photos/opt/gates-of-olympus-480.avif 480w, /assets/img/photos/opt/gates-of-olympus-800.avif 800w, /assets/img/photos/opt/gates-of-olympus-1200.avif 1200w, /assets/img/photos/opt/gates-of-olympus-1600.avif 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><source type="image/webp" srcset="/assets/img/photos/opt/gates-of-olympus-480.webp 480w, /assets/img/photos/opt/gates-of-olympus-800.webp 800w, /assets/img/photos/opt/gates-of-olympus-1200.webp 1200w, /assets/img/photos/opt/gates-of-olympus-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><img src="/assets/img/photos/gates-of-olympus.jpg" alt="Colonnes de marbre grecques de nuit sous un ciel d'orage bleu nuit traversé par un éclair" width="1600" height="900" fetchpriority="high" decoding="async"></picture>
+    </figure>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container article-layout">
+    <article class="prose">
+      <p>Un <strong>multiplicateur de machine à sous</strong> est une fonction qui multiplie le montant d'un gain par un facteur : ×2, ×10, ×500. On le retrouve sous forme de symbole, de case, de compteur qui grimpe pendant les tours gratuits, et même dans les jeux en direct et les jeux crash. Le principe est toujours le même ; la façon dont il se calcule, elle, change beaucoup d'un jeu à l'autre.</p>
+
+      <div class="answer"><b>La réponse</b><span>Un <strong>multiplicateur</strong> multiplie un gain déjà obtenu : avec une mise de 0,20 €, une combinaison qui paie 3 fois la mise rapporte 0,60 €, et 3 € avec un multiplicateur ×5. Sans combinaison gagnante, il ne rapporte rien. Il ne rend pas le jeu plus généreux : il est inclus dans le RTP. À la Lightning Roulette, par exemple, le plein payé 29 contre 1 au lieu de 35 ne rendrait que 81,08 % sans les multiplicateurs, qui apportent les 16 points manquants.</span></div>
+
+      <nav class="toc" aria-label="Sommaire">
+        <h2>Sommaire</h2>
+        <ol>
+          <li><a href="#definition">C'est quoi un multiplicateur au casino ?</a></li>
+          <li><a href="#types">Les 6 types de multiplicateurs, avec des jeux réels</a></li>
+          <li><a href="#additionnes">Multiplicateurs additionnés ou multipliés : la grosse différence</a></li>
+          <li><a href="#progressif">Le multiplicateur progressif des tours gratuits</a></li>
+          <li><a href="#financement">Qui paie le multiplicateur ? Le calcul</a></li>
+          <li><a href="#crash">Le multiplicateur des jeux crash</a></li>
+          <li><a href="#erreurs">Les idées fausses sur les multiplicateurs</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="definition">C'est quoi un multiplicateur au casino ?</h2>
+      <p>Le multiplicateur s'applique à un gain, jamais à ta mise seule. La formule est : <strong>gain final = gain de base × multiplicateur</strong>. Le gain de base vient de la table de paiement (une ligne, un groupe de symboles, une case de roue).</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Mise</th><th scope="col">Gain de base</th><th scope="col">Multiplicateur</th><th scope="col">Gain final</th></tr></thead>
+          <tbody>
+            <tr><td>0,20 €</td><td>3 fois la mise = 0,60 €</td><td>×5</td><td>3,00 €</td></tr>
+            <tr><td>0,20 €</td><td>0,5 fois la mise = 0,10 €</td><td>×10</td><td>1,00 €</td></tr>
+            <tr><td>0,20 €</td><td>aucun</td><td>×100</td><td>0 €</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>La troisième ligne est la plus importante : un multiplicateur géant sans combinaison gagnante ne vaut rien. Et un gros multiplicateur appliqué à un petit gain donne souvent un résultat modeste, comme la deuxième ligne le montre.</p>
+
+      <h2 id="types">Les 6 types de multiplicateurs, avec des jeux réels</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Type</th><th scope="col">Comment il marche</th><th scope="col">Exemple publié par l'éditeur</th></tr></thead>
+          <tbody>
+            <tr><td>Fixe pendant les tours gratuits</td><td>Tous les gains du bonus sont multipliés par la même valeur</td><td><a href="/blog/blood-suckers/">Blood Suckers</a> : 10 tours gratuits à gains triplés</td></tr>
+            <tr><td>Symbole multiplicateur</td><td>Un symbole porte une valeur qui s'applique aux gains du tour</td><td><a href="/blog/gates-of-olympus/">Gates of Olympus</a> : symboles jusqu'à ×500</td></tr>
+            <tr><td>Multiplicateurs additionnés</td><td>Les valeurs tombées pendant une cascade sont additionnées puis appliquées au gain total</td><td><a href="/blog/sweet-bonanza/">Sweet Bonanza</a> : bombes de ×2 à ×100</td></tr>
+            <tr><td>Case multiplicatrice</td><td>Les cases marquées par un gain portent un multiplicateur qui s'applique aux gains suivants qui les touchent</td><td><a href="/blog/sugar-rush/">Sugar Rush</a> : cases de ×2 à ×128</td></tr>
+            <tr><td>Progressif</td><td>Le multiplicateur augmente à chaque cascade ou révélation, sans redescendre pendant le bonus</td><td><a href="/blog/bonanza-megaways/">Bonanza Megaways</a> : +1 par réaction, sans plafond</td></tr>
+            <tr><td>Par paliers</td><td>Le multiplicateur passe au niveau suivant quand un compteur est rempli</td><td><a href="/blog/big-bass-bonanza/">Big Bass Bonanza</a> : ×2, ×3 puis ×10 tous les 4 wilds collectés</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>On trouve aussi des multiplicateurs hors des machines à sous : la <a href="/blog/lightning-roulette/">Lightning Roulette</a> frappe 1 à 5 numéros d'un multiplicateur de ×50 à ×500 sur le plein, et <a href="/blog/crazy-time/">Crazy Time</a> ajoute un Top Slot qui peut multiplier une case jusqu'à ×50. Les wilds multiplicateurs, eux, sont expliqués dans notre article sur les <a href="/blog/symboles-wild-scatter/">symboles wild et scatter</a>.</p>
+
+      <h2 id="additionnes">Multiplicateurs additionnés ou multipliés : la grosse différence</h2>
+      <p>Quand plusieurs multiplicateurs tombent sur le même tour, deux règles existent, et elles ne donnent pas du tout le même résultat. Prenons trois multiplicateurs ×2, ×5 et ×10 sur un gain de base de 1 € :</p>
+      <div class="vs">
+        <div><h3>Additionnés</h3><p>2 + 5 + 10 = ×17. Le gain final est de 17 €. C'est la règle de Sweet Bonanza, et de Gates of Olympus pendant les tours gratuits : les valeurs sont additionnées avant d'être appliquées.</p></div>
+        <div class="win"><h3>Multipliés entre eux</h3><p>2 × 5 × 10 = ×100. Le gain final est de 100 €. Cette règle, appliquée par certains jeux aux wilds multiplicateurs, produit des résultats beaucoup plus extrêmes.</p></div>
+      </div>
+      <p>La règle est toujours écrite dans l'aide du jeu, souvent en une phrase : « les multiplicateurs sont additionnés » ou « les multiplicateurs se multiplient ». Elle pèse lourd sur la <a href="/blog/volatilite-machine-a-sous/">volatilité de la machine à sous</a> : des multiplicateurs qui se multiplient entre eux concentrent encore plus le RTP dans de rares très gros gains.</p>
+
+      <div class="bonus-side bonus-cta">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="inline-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+
+      <h2 id="progressif">Le multiplicateur progressif des tours gratuits</h2>
+      <p>Sur Bonanza Megaways, chaque réaction (les symboles gagnants disparaissent et d'autres tombent) ajoute 1 au multiplicateur pendant les tours gratuits, sans plafond. Après n réactions, le multiplicateur vaut donc 1 + n. Razor Shark utilise le même principe : un multiplicateur de bonus qui démarre à ×1 et gagne 1 à chaque révélation, sans limite.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Réactions cumulées pendant le bonus</th><th scope="col">Multiplicateur appliqué</th><th scope="col">Gain d'une combinaison à 0,50 €</th></tr></thead>
+          <tbody>
+            <tr><td>0</td><td>×1</td><td>0,50 €</td></tr>
+            <tr><td>4</td><td>×5</td><td>2,50 €</td></tr>
+            <tr><td>9</td><td>×10</td><td>5,00 €</td></tr>
+            <tr><td>19</td><td>×20</td><td>10,00 €</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Ce mécanisme explique pourquoi ces jeux affichent des plafonds très élevés (26 000 fois la mise sur Bonanza selon OLBG) : les gros gains viennent de longues séries de réactions dans un même bonus, ce qui est rare. Notre article sur le <a href="/blog/gain-maximal-machine-a-sous/">gain maximal d'une machine à sous</a> montre à quel point.</p>
+
+      <h2 id="financement">Qui paie le multiplicateur ? Le calcul</h2>
+      <p>Le RTP annoncé d'une machine (96,50 % pour Gates of Olympus selon Pragmatic Play) inclut déjà tous les multiplicateurs. Pour les rendre possibles, l'éditeur réduit autre chose : les paiements de base, la fréquence de gain ou la fréquence du bonus. La Lightning Roulette permet de le vérifier avec un calcul simple, parce que ses règles sont publiques.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Mise en plein (1 numéro sur 37)</th><th scope="col">Roulette européenne classique</th><th scope="col">Lightning Roulette</th></tr></thead>
+          <tbody>
+            <tr><td>Paiement normal du plein</td><td>35 contre 1</td><td>29 contre 1</td></tr>
+            <tr><td>Retour du plein sans multiplicateur</td><td>36 ÷ 37 = 97,30 %</td><td>30 ÷ 37 = 81,08 %</td></tr>
+            <tr><td>Multiplicateurs</td><td>aucun</td><td>×50 à ×500 sur 1 à 5 numéros</td></tr>
+            <tr><td>RTP du plein annoncé</td><td>97,30 %</td><td>97,10 à 97,30 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Les multiplicateurs ne font que rendre les 16,02 à 16,22 points retirés au paiement normal. Au final, le plein de la Lightning Roulette coûte la même chose qu'à la roulette classique, voire un peu plus. La différence est dans la forme : beaucoup de pleins gagnants rendent moins, quelques-uns rendent énormément. C'est la même logique sur une machine à sous : le multiplicateur déplace le RTP vers les gros gains, il ne l'augmente pas. Le coût réel d'un jeu reste son <a href="/blog/avantage-de-la-maison/">avantage de la maison</a>.</p>
+
+      <h2 id="crash">Le multiplicateur des jeux crash</h2>
+      <p>Dans les <a href="/blog/jeux-crash/">jeux crash</a> comme Aviator, le multiplicateur monte en continu jusqu'à un « crash » aléatoire, et tu dois encaisser avant. Quand le RTP est le même quelle que soit la cote visée, ce qui est le cas annoncé pour Aviator (97 % selon Spribe), la probabilité d'atteindre un multiplicateur m vaut RTP ÷ m.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Multiplicateur visé</th><th scope="col">Probabilité de l'atteindre (RTP 97 %)</th><th scope="col">Avec un RTP de 95 %</th></tr></thead>
+          <tbody>
+            <tr><td>×1,5</td><td>64,67 %</td><td>63,33 %</td></tr>
+            <tr><td>×2</td><td>48,50 %</td><td>47,50 %</td></tr>
+            <tr><td>×5</td><td>19,40 %</td><td>19,00 %</td></tr>
+            <tr><td>×10</td><td>9,70 %</td><td>9,50 %</td></tr>
+            <tr><td>×100</td><td>0,97 %</td><td>0,95 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Viser plus haut ne change pas le coût moyen (3 % de la mise à 97 %) : cela change seulement la fréquence à laquelle tu encaisses. Le RTP de 95 % correspond à celui annoncé par Pragmatic Play pour Spaceman.</p>
+
+      <h2 id="erreurs">Les idées fausses sur les multiplicateurs</h2>
+      <ul>
+        <li><strong>« Le gros multiplicateur va bientôt tomber. »</strong> Faux. Chaque tour est tiré indépendamment par le <a href="/blog/rng-casino/">générateur de nombres aléatoires</a>. Aucun multiplicateur n'est « dû ».</li>
+        <li><strong>« Un jeu à multiplicateurs paie plus. »</strong> Faux. À RTP égal, il paie la même chose en moyenne, avec plus d'irrégularité.</li>
+        <li><strong>« Acheter le bonus garantit les multiplicateurs. »</strong> Non : le <a href="/blog/bonus-buy/">bonus buy</a> garantit l'entrée dans le bonus, pas la valeur des multiplicateurs qui y tomberont.</li>
+        <li><strong>« ×500 veut dire 500 fois ma mise. »</strong> Pas forcément : le multiplicateur s'applique au gain, qui peut être une fraction de la mise.</li>
+      </ul>
+      <p>Pour situer ces fonctions dans le choix d'un jeu, lis notre guide <a href="/blog/comment-choisir-une-machine-a-sous/">comment choisir une machine à sous</a> et notre article sur la <a href="/blog/frequence-de-gain-machine-a-sous/">fréquence de gain</a>. Aucun multiplicateur ne rend une machine rentable : fixe ton budget avec la <a href="/tuto/gestion-de-bankroll/">gestion de bankroll</a> et consulte la page <a href="/jeu-responsable/">jeu responsable</a> si le jeu cesse d'être un loisir.</p>
+
+      <div class="practice">
+        <div>
+          <p class="practice-title">Un jeu où tes choix comptent vraiment</p>
+          <p>Au blackjack, la stratégie de base fait baisser l'avantage du casino vers 0,5 %. Entraîne-toi gratuitement.</p>
+        </div>
+        <div class="row">
+          <a class="btn btn-primary btn-lg" href="/jeux/blackjack/">Jouer au blackjack</a>
+        </div>
+      </div>
+
+      <aside class="sources" aria-label="Sources">
+        <p class="src-title">Sources</p>
+        <ul>
+          <li>Pragmatic Play, <a href="https://www.pragmaticplay.com/en/games/gates-of-olympus/" rel="noopener" target="_blank">fiche Gates of Olympus</a> : RTP de 96,50 %, symboles multiplicateurs jusqu'à ×500, multiplicateurs additionnés à un total pendant les tours gratuits, consultée le 18 décembre 2026.</li>
+          <li>Pragmatic Play, <a href="https://www.pragmaticplay.com/en/games/sweet-bonanza/" rel="noopener" target="_blank">fiche Sweet Bonanza</a> (multiplicateurs de ×2 à ×100 additionnés en fin de cascade), <a href="https://www.pragmaticplay.com/en/games/sugar-rush/" rel="noopener" target="_blank">fiche Sugar Rush</a> (cases de ×2 à ×128) et <a href="https://www.pragmaticplay.com/en/games/big-bass-bonanza/" rel="noopener" target="_blank">fiche Big Bass Bonanza</a> (relance tous les 4 wilds avec multiplicateurs ×2, ×3 et ×10), relevés du 14 décembre 2026 repris de nos avis.</li>
+          <li>NetEnt, <a href="https://netent.com/games/blood-suckers" rel="noopener" target="_blank">fiche Blood Suckers</a> : 10 tours gratuits à gains triplés, relevé du 14 décembre 2026.</li>
+          <li>OLBG, <a href="https://www.olbg.com/slots/games/bonanza" rel="noopener" target="_blank">fiche Bonanza Megaways</a> (multiplicateur +1 par réaction sans plafond, gain maximal de 26 000 fois la mise) et PokerListings, <a href="https://www.pokerlistings.com/online-slots/free/razor-shark" rel="noopener" target="_blank">fiche Razor Shark</a> (multiplicateur de bonus qui démarre à ×1 et augmente de 1 à chaque révélation, sans plafond), relevés du 14 décembre 2026.</li>
+          <li>Evolution, fiche Lightning Roulette reprise par l'<a href="https://thescorebethelp.zendesk.com/hc/en-us/articles/13873609302925-First-Person-Lightning-Roulette" rel="noopener" target="_blank">aide d'un opérateur</a> : 1 à 5 numéros chanceux, multiplicateurs de ×50 à ×500, plein payé 29 contre 1, RTP de 97,10 à 97,30 % ; Evolution, <a href="https://games.evolution.com/live-casino/game-shows/crazy-time/how-to-play/" rel="noopener" target="_blank">règles de Crazy Time</a> : Top Slot jusqu'à ×50. Relevés du 14 décembre 2026.</li>
+          <li>Spribe, <a href="https://spribe.co/games/aviator" rel="noopener" target="_blank">fiche Aviator</a> (RTP de 97 %) et Pragmatic Play, <a href="https://www.pragmaticplay.com/en/games/spaceman/" rel="noopener" target="_blank">fiche Spaceman</a> (RTP de 95 %), relevés du 14 décembre 2026 repris de notre article sur les jeux crash.</li>
+        </ul>
+        <p>Retour du plein sans multiplicateur, écarts de RTP, exemples de gains et probabilités des jeux crash calculés par nos soins (probabilité d'atteindre m = RTP ÷ m, valable quand le RTP est identique pour toutes les cotes). Notre méthode est décrite sur la page <a href="/a-propos/#methode">à propos</a>.</p>
+      </aside>
+
+      <h2 id="faq">Questions fréquentes</h2>
+      <div class="faq">
+        <details open><summary>C'est quoi un multiplicateur dans une machine à sous ?</summary><div class="faq-a">C'est une fonction qui multiplie un gain par un facteur, par exemple ×2 ou ×100. Avec une mise de 0,20 € et un gain de base de 0,60 €, un multiplicateur ×5 porte le gain à 3 €.</div></details>
+        <details><summary>Un multiplicateur multiplie-t-il ma mise ?</summary><div class="faq-a">Non, il multiplie le gain obtenu. Sans combinaison gagnante, même un multiplicateur ×500 ne rapporte rien.</div></details>
+        <details><summary>Les multiplicateurs s'additionnent-ils ou se multiplient-ils ?</summary><div class="faq-a">Cela dépend du jeu. Sur Sweet Bonanza, et sur Gates of Olympus pendant les tours gratuits, ils s'additionnent : ×2, ×5 et ×10 donnent ×17. D'autres jeux les multiplient entre eux, ce qui donnerait ×100. La règle est écrite dans l'aide du jeu.</div></details>
+        <details><summary>Les jeux à multiplicateurs paient-ils plus ?</summary><div class="faq-a">Non. Les multiplicateurs sont inclus dans le RTP. Ils sont financés par des paiements de base plus faibles ou des gains moins fréquents, comme le plein payé 29 contre 1 au lieu de 35 à la Lightning Roulette.</div></details>
+        <details><summary>Qu'est-ce qu'un multiplicateur progressif ?</summary><div class="faq-a">C'est un multiplicateur qui augmente pendant le bonus sans redescendre. Sur Bonanza Megaways, il gagne 1 à chaque réaction pendant les tours gratuits : après 9 réactions, il vaut ×10.</div></details>
+        <details><summary>Peut-on prévoir quand un gros multiplicateur va tomber ?</summary><div class="faq-a">Non. Chaque tour est tiré au hasard, indépendamment des précédents. Une longue période sans gros multiplicateur ne rend pas le prochain plus probable.</div></details>
+      </div>
+    </article>
+
+    <aside aria-label="Pour aller plus loin">
+      ﻿<div class="bonus-side">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="side-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+      <div class="card aside-card">
+        <div class="icon-tile gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div>
+        <h3>Le tableau de stratégie</h3>
+        <p>Le jeu où tes décisions comptent vraiment : le blackjack, case par case.</p>
+        <a class="btn btn-primary btn-sm btn-block" href="/tableau/">Voir le tableau</a>
+      </div>
+      <div class="card aside-list">
+        <h3>À lire ensuite</h3>
+        <ul>
+          <li><a href="/blog/gates-of-olympus/">Gates of Olympus</a></li>
+          <li><a href="/blog/lightning-roulette/">Lightning Roulette</a></li>
+          <li><a href="/blog/jeux-crash/">Jeux crash</a></li>
+          <li><a href="/blog/gain-maximal-machine-a-sous/">Gain maximal</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section bg-alt">
+  <div class="container">
+    <div class="section-head"><h2>Continue ta <span class="accent">lecture</span></h2></div>
+    <div class="grid g3">
+      <a class="card post-card" href="/blog/symboles-wild-scatter/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/machines-a-sous-en-ligne-480.avif 480w, /assets/img/photos/opt/machines-a-sous-en-ligne-800.avif 800w, /assets/img/photos/opt/machines-a-sous-en-ligne-1200.avif 1200w, /assets/img/photos/opt/machines-a-sous-en-ligne-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/machines-a-sous-en-ligne-480.webp 480w, /assets/img/photos/opt/machines-a-sous-en-ligne-800.webp 800w, /assets/img/photos/opt/machines-a-sous-en-ligne-1200.webp 1200w, /assets/img/photos/opt/machines-a-sous-en-ligne-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/machines-a-sous-en-ligne.jpg" alt="Écran de machine à sous en ligne sur une tablette posée sur une table bleu nuit, rouleaux de symboles en mouvement et jetons au premier plan" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge gold">Guide</span></div>
+        <h3>Wild et scatter</h3><p>Les symboles spéciaux des machines à sous expliqués.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/blog/lightning-roulette/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/lightning-roulette-480.avif 480w, /assets/img/photos/opt/lightning-roulette-800.avif 800w, /assets/img/photos/opt/lightning-roulette-1200.avif 1200w, /assets/img/photos/opt/lightning-roulette-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/lightning-roulette-480.webp 480w, /assets/img/photos/opt/lightning-roulette-800.webp 800w, /assets/img/photos/opt/lightning-roulette-1200.webp 1200w, /assets/img/photos/opt/lightning-roulette-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/lightning-roulette.jpg" alt="" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Live</span></div>
+        <h3>Lightning Roulette</h3><p>Les multiplicateurs de ×50 à ×500 chiffrés.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/blog/bonus-buy/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/bonus-buy-480.avif 480w, /assets/img/photos/opt/bonus-buy-800.avif 800w, /assets/img/photos/opt/bonus-buy-1200.avif 1200w, /assets/img/photos/opt/bonus-buy-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/bonus-buy-480.webp 480w, /assets/img/photos/opt/bonus-buy-800.webp 800w, /assets/img/photos/opt/bonus-buy-1200.webp 1200w, /assets/img/photos/opt/bonus-buy-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/bonus-buy.jpg" alt="" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Calcul</span></div>
+        <h3>Bonus buy</h3><p>L'achat de bonus aux machines à sous, calculé.</p><span class="more">Lire</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="f-brand">
+      <a class="logo" href="/"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+      <p>Le site pour apprendre le blackjack et le poker gratuitement : tutos, tableau de stratégie de base et jeux d'entraînement.</p>
+      <p class="f-18"><span class="pill-18">18+</span> Les jeux d'argent comportent des risques : endettement, dépendance. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays ou lis notre page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+    </div>
+    <div><p class="f-title">Apprendre</p><ul><li><a href="/tuto/">Tous les tutos</a></li><li><a href="/tableau/">Tableau de stratégie</a></li><li><a href="/tuto/regles-du-blackjack/">Règles du blackjack</a></li><li><a href="/tuto/compter-les-cartes/">Compter les cartes</a></li><li><a href="/blog/">Blog</a></li></ul></div><div><p class="f-title">Jouer gratuitement</p><ul><li><a href="/jeux/">Jeux de blackjack</a></li><li><a href="/jeux/blackjack/">Blackjack gratuit</a></li><li><a href="/roulette/">Roulette gratuite</a></li><li><a href="/poker/">Poker contre des bots</a></li><li><a href="/poker/texas-holdem/">Texas Hold'em gratuit</a></li></ul></div><div><p class="f-title">Tuto Blackjack</p><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/bonus/">Bonus</a></li><li><a href="/jeu-responsable/">Jeu responsable</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Tuto Blackjack</span><span>Site éducatif indépendant. Contient des liens affiliés.</span></div>
+</footer>
+</div>
+<div class="modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Fermer">×</button>
+    <div class="modal-head"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><h2 id="auth-title">Crée ton compte</h2><p id="auth-sub">Sauvegarde tes scores, ta progression et tes jetons fictifs.</p></div>
+    <div class="auth-providers">
+      <button class="btn btn-provider" type="button" data-provider="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Continuer avec Google</button>
+      <button class="btn btn-provider btn-discord" type="button" data-provider="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.3 20.3 0 0 0 .1 18a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.8 19.8 0 0 0 6-3c.5-5.4-.9-10-3.6-13.6zM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Continuer avec Discord</button>
+    </div>
+    <div class="sep"><span>ou par email</span></div>
+    <form class="auth-form" id="auth-form" novalidate>
+      <label class="field"><span>Adresse email</span><input class="input" type="email" name="email" autocomplete="email" placeholder="toi@exemple.fr" required></label>
+      <button class="btn btn-primary btn-block" type="submit">Recevoir mon lien de connexion</button>
+      <p class="form-note">Pas de mot de passe : on t'envoie un lien magique. En continuant, tu confirmes avoir 18 ans ou plus et acceptes la <a href="/confidentialite/">politique de confidentialité</a>.</p>
+    </form>
+    <p class="auth-switch" id="auth-switch"></p>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="/assets/js/site-5GQDVQX3.js"></script>
+  
+</body>
+</html>

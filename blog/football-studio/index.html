@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Football Studio : règles, RTP et probabilité d'égalité</title>
+  <meta name="description" content="Football Studio d'Evolution : une carte Home, une carte Away, la plus haute gagne. Règle de l'égalité, RTP de 96,27 % recalculé, mise Draw et version Dice.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://tutoblackjack.com/blog/football-studio/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tuto Blackjack">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Football Studio : règles, égalité, RTP calculé et stratégies passées au crible">
+  <meta property="og:description" content="Football Studio d'Evolution : une carte Home, une carte Away, la plus haute gagne. Règle de l'égalité, RTP de 96,27 % recalculé, mise Draw et version Dice.">
+  <meta property="og:url" content="https://tutoblackjack.com/blog/football-studio/">
+  <meta property="og:image" content="https://tutoblackjack.com/assets/img/photos/dragon-tiger.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Table de casino bleu nuit avec deux cartes retournées face à face, le principe du duel de cartes du Football Studio, avec des statuettes dorées de chaque côté">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Football Studio : règles, égalité, RTP calculé et stratégies passées au crible">
+  <meta name="twitter:description" content="Football Studio d'Evolution : une carte Home, une carte Away, la plus haute gagne. Règle de l'égalité, RTP de 96,27 % recalculé, mise Draw et version Dice.">
+  <meta name="twitter:image" content="https://tutoblackjack.com/assets/img/photos/dragon-tiger.jpg">
+  <meta name="theme-color" content="#070d1c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/img/photos/dragon-tiger.jpg" imagesrcset="/assets/img/photos/opt/dragon-tiger-480.avif 480w, /assets/img/photos/opt/dragon-tiger-800.avif 800w, /assets/img/photos/opt/dragon-tiger-1200.avif 1200w, /assets/img/photos/opt/dragon-tiger-1600.avif 1600w" imagesizes="(max-width: 1240px) 100vw, 1200px" type="image/avif" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/site-UDWK4G5Z.css">
+  <link rel="stylesheet" href="/assets/css/blog-QE37CF32.css">
+  <link rel="modulepreload" href="/assets/js/chunks/chunk-FKJCXGJV.js">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tutoblackjack.com/#org","name":"Tuto Blackjack","url":"https://tutoblackjack.com/","description":"Site éducatif gratuit sur le blackjack, la roulette, le poker et les casinos en ligne : règles, tableau de stratégie de base, guides, avis de casinos et jeux d'entraînement avec jetons fictifs.","logo":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/logo-512.png","width":512,"height":512},"publishingPrinciples":"https://tutoblackjack.com/a-propos/","knowsAbout":["Blackjack","Stratégie de base","Comptage de cartes","Roulette","Texas hold'em","Casino en ligne","Bonus de casino","Machines à sous","Baccarat","Licences de jeux d'argent","Jeu responsable"]},{"@type":"WebSite","@id":"https://tutoblackjack.com/#website","url":"https://tutoblackjack.com/","name":"Tuto Blackjack","alternateName":"TutoBlackjack","inLanguage":"fr","publisher":{"@id":"https://tutoblackjack.com/#org"}},{"@type":"WebPage","@id":"https://tutoblackjack.com/blog/football-studio/#webpage","url":"https://tutoblackjack.com/blog/football-studio/","name":"Football Studio : règles, RTP et probabilité d'égalité","description":"Football Studio d'Evolution : une carte Home, une carte Away, la plus haute gagne. Règle de l'égalité, RTP de 96,27 % recalculé, mise Draw et version Dice.","inLanguage":"fr","isPartOf":{"@id":"https://tutoblackjack.com/#website"},"breadcrumb":{"@id":"https://tutoblackjack.com/blog/football-studio/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/photos/dragon-tiger.jpg","width":1600,"height":900},"datePublished":"2026-12-18","dateModified":"2026-12-18"},{"@type":"BreadcrumbList","@id":"https://tutoblackjack.com/blog/football-studio/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://tutoblackjack.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tutoblackjack.com/blog/"},{"@type":"ListItem","position":3,"name":"Football Studio","item":"https://tutoblackjack.com/blog/football-studio/"}]},{"@type":"BlogPosting","@id":"https://tutoblackjack.com/blog/football-studio/#article","headline":"Football Studio : règles, égalité, RTP calculé et stratégies passées au crible","description":"Règles du Football Studio d'Evolution, probabilité d'égalité avec 8 jeux de cartes, RTP de chaque mise recalculé et analyse des stratégies.","image":"https://tutoblackjack.com/assets/img/photos/dragon-tiger.jpg","datePublished":"2026-12-18T09:00:00+01:00","dateModified":"2026-12-18T09:00:00+01:00","inLanguage":"fr","author":{"@id":"https://tutoblackjack.com/#org"},"publisher":{"@id":"https://tutoblackjack.com/#org"},"mainEntityOfPage":{"@id":"https://tutoblackjack.com/blog/football-studio/#webpage"},"isPartOf":{"@type":"Blog","@id":"https://tutoblackjack.com/blog/#blog","name":"Blog Tuto Blackjack","url":"https://tutoblackjack.com/blog/"},"articleSection":"Jeux en direct","keywords":"football studio, football studio casino, football studio rtp, football studio stratégie, football studio dice, home away draw, top card evolution"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Comment fonctionne le Football Studio ?","acceptedAnswer":{"@type":"Answer","text":"Le croupier tire une carte pour Home et une pour Away, d'un sabot de 8 jeux. La plus haute carte gagne, de 2 à As. Tu mises sur Home, Away ou Draw (égalité). Home et Away paient 1 contre 1, Draw paie 11 contre 1."}},{"@type":"Question","name":"Quel est le RTP du Football Studio ?","acceptedAnswer":{"@type":"Answer","text":"96,27 % sur Home et Away, grâce au remboursement de la moitié de la mise en cas d'égalité, et 89,64 % sur Draw. On retrouve ces deux valeurs par le calcul avec 416 cartes."}},{"@type":"Question","name":"Que se passe-t-il en cas d'égalité au Football Studio ?","acceptedAnswer":{"@type":"Answer","text":"La mise Draw est payée 11 contre 1, et les mises Home et Away perdent seulement la moitié : l'autre moitié est rendue. Vérifie cette règle dans l'aide de ta table."}},{"@type":"Question","name":"Quelle est la probabilité d'une égalité ?","acceptedAnswer":{"@type":"Answer","text":"31 sur 415, soit 7,47 %, un coup sur 13,4 en moyenne. La seconde carte doit être l'une des 31 cartes restantes du même rang parmi les 415 restantes du sabot."}},{"@type":"Question","name":"Existe-t-il une stratégie gagnante au Football Studio ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les séries de l'historique ne prédisent rien, couvrir les deux côtés ne fait que payer l'avantage du casino, et la martingale ne change pas le RTP. Le seul levier est d'éviter la mise Draw."}},{"@type":"Question","name":"Quelle différence avec Dragon Tiger ?","acceptedAnswer":{"@type":"Answer","text":"Le principe est le même : une carte de chaque côté, la plus haute gagne. Le Football Studio change l'habillage et les noms des mises. Les règles d'égalité et les paiements peuvent différer selon la table : compare l'aide de chaque jeu."}},{"@type":"Question","name":"Le Football Studio est-il truqué ?","acceptedAnswer":{"@type":"Answer","text":"Le jeu est filmé en direct avec de vraies cartes. Les RTP publiés se retrouvent exactement par le calcul. Ce qui fait perdre sur la durée, c'est l'avantage du casino inscrit dans les paiements, pas une manipulation."}}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="/" aria-label="Tuto Blackjack, accueil"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+    <nav class="nav" aria-label="Navigation principale"><ul><li><a class="nav-link" href="/">Accueil</a></li><li class="has-sub"><a class="nav-link" href="/bonus/" aria-haspopup="true">Bonus<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Bonus</p><ul><li><a href="/bonus/bonus-casino-en-ligne/"><b>Bonus casino en ligne 2027</b><span>Types, wager et comparatif</span></a></li><li><a href="/bonus/bonus-casino-gratuit/"><b>Bonus casino gratuit</b><span>Ce qui est vraiment offert</span></a></li><li><a href="/bonus/casino-en-ligne/"><b>Casino en ligne 2027</b><span>Bien choisir un site sûr</span></a></li><li><a href="/bonus/bonus-sans-depot/"><b>Bonus sans dépôt</b><span>Jouer sans rien déposer</span></a></li><li><a href="/bonus/free-spins/"><b>Free spins</b><span>Les tours gratuits expliqués</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Guides</p><ul><li><a href="/bonus/bonus-de-bienvenue/"><b>Bonus de bienvenue</b><span>Le premier dépôt doublé</span></a></li><li><a href="/bonus/bonus-blackjack/"><b>Bonus blackjack</b><span>Wager et jeux exclus</span></a></li><li><a href="/bonus/cashback-casino/"><b>Cashback casino</b><span>Une part des pertes rendue</span></a></li><li><a href="/casinos/"><b>Comparateur casinos</b><span>Avis sur les grandes marques</span></a></li></ul></div></div><a class="sub-all" href="/bonus/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/jeux/" aria-haspopup="true">Blackjack<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/jeux/blackjack/"><b>Blackjack gratuit</b><span>Une vraie table, jetons fictifs</span></a></li><li><a href="/jeux/entrainement-strategie/"><b>Entraînement éclair</b><span>La bonne décision en 5 secondes</span></a></li><li><a href="/jeux/quiz-blackjack/"><b>Quiz blackjack</b><span>20 questions pour tester tes bases</span></a></li><li><a href="/jeux/compteur-de-cartes/"><b>Compteur de cartes</b><span>Entraîne ton compte Hi-Lo</span></a></li><li><a href="/jeux/total-eclair/"><b>Total éclair</b><span>Calcule la valeur des mains, vite</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-du-blackjack/"><b>Règles du blackjack</b><span>Le guide complet, en 11 min de lecture</span></a></li><li><a href="/tuto/mains-dures-et-souples/"><b>Mains dures et souples</b><span>Compter une main avec un As</span></a></li><li><a href="/tuto/compter-les-cartes/"><b>Compter les cartes</b><span>La méthode Hi-Lo expliquée</span></a></li><li><a href="/tuto/gestion-de-bankroll/"><b>Gestion de bankroll</b><span>Fixer ses mises et ses limites</span></a></li><li><a href="/tuto/variantes-du-blackjack/"><b>Variantes du blackjack</b><span>Européen, américain, live…</span></a></li></ul></div></div><a class="sub-all" href="/jeux/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/roulette/" aria-haspopup="true">Roulette<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/roulette/roulette-europeenne/"><b>Roulette européenne</b><span>Une vraie roue, jetons fictifs</span></a></li><li><a href="/roulette/roulette-americaine/"><b>Roulette américaine</b><span>Avec le double zéro</span></a></li><li><a href="/roulette/quiz-mises/"><b>Quiz des mises</b><span>Combien paie chaque mise ?</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/roulette/regles-de-la-roulette/"><b>Règles de la roulette</b><span>Mises, gains et déroulé d'un tour</span></a></li><li><a href="/roulette/strategies-roulette/"><b>Stratégies de roulette</b><span>Martingale, d'Alembert : la vérité</span></a></li></ul></div></div><a class="sub-all" href="/roulette/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/poker/" aria-haspopup="true">Poker<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/poker/texas-holdem/"><b>Texas Hold'em</b><span>Table de 6 contre 5 bots</span></a></li><li><a href="/poker/heads-up/"><b>Heads-up Hold'em</b><span>Un contre un face à un bot</span></a></li><li><a href="/poker/five-card-draw/"><b>Poker 5 cartes</b><span>Le poker fermé classique</span></a></li><li><a href="/poker/video-poker/"><b>Vidéo poker</b><span>Jacks or Better en solo</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-texas-holdem/"><b>Règles du Texas Hold'em</b><span>La variante de poker la plus répandue</span></a></li><li><a href="/tuto/classement-mains-poker/"><b>Classement des mains</b><span>De la quinte flush royale à la carte haute</span></a></li></ul></div></div><a class="sub-all" href="/poker/">Tout voir</a></div></li><li><a class="nav-link" href="/tableau/">Tableau</a></li><li><a class="nav-link active" href="/blog/" aria-current="page">Blog</a></li></ul></nav>
+    <div class="topbar-right" id="account">
+      <button class="btn btn-ghost btn-sm" type="button" data-auth="login">Connexion</button>
+      <button class="btn btn-primary btn-sm" type="button" data-auth="signup">Inscription</button>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-controls="mnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Navigation mobile"><a class="mnav-link" href="/">Accueil</a><details class="mnav-group"><summary class="mnav-link">Bonus</summary>
+      <a class="mnav-sub" href="/bonus/">Tout voir</a><a class="mnav-sub" href="/bonus/bonus-casino-en-ligne/">Bonus casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-casino-gratuit/">Bonus casino gratuit</a><a class="mnav-sub" href="/bonus/casino-en-ligne/">Casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-sans-depot/">Bonus sans dépôt</a><a class="mnav-sub" href="/bonus/free-spins/">Free spins</a><a class="mnav-sub" href="/bonus/bonus-de-bienvenue/">Bonus de bienvenue</a><a class="mnav-sub" href="/bonus/bonus-blackjack/">Bonus blackjack</a><a class="mnav-sub" href="/bonus/cashback-casino/">Cashback casino</a><a class="mnav-sub" href="/casinos/">Comparateur casinos</a></details><details class="mnav-group"><summary class="mnav-link">Blackjack</summary>
+      <a class="mnav-sub" href="/jeux/">Tout voir</a><a class="mnav-sub" href="/jeux/blackjack/">Blackjack gratuit</a><a class="mnav-sub" href="/jeux/entrainement-strategie/">Entraînement éclair</a><a class="mnav-sub" href="/jeux/quiz-blackjack/">Quiz blackjack</a><a class="mnav-sub" href="/jeux/compteur-de-cartes/">Compteur de cartes</a><a class="mnav-sub" href="/jeux/total-eclair/">Total éclair</a><a class="mnav-sub" href="/tuto/regles-du-blackjack/">Règles du blackjack</a><a class="mnav-sub" href="/tuto/mains-dures-et-souples/">Mains dures et souples</a><a class="mnav-sub" href="/tuto/compter-les-cartes/">Compter les cartes</a><a class="mnav-sub" href="/tuto/gestion-de-bankroll/">Gestion de bankroll</a><a class="mnav-sub" href="/tuto/variantes-du-blackjack/">Variantes du blackjack</a></details><details class="mnav-group"><summary class="mnav-link">Roulette</summary>
+      <a class="mnav-sub" href="/roulette/">Tout voir</a><a class="mnav-sub" href="/roulette/roulette-europeenne/">Roulette européenne</a><a class="mnav-sub" href="/roulette/roulette-americaine/">Roulette américaine</a><a class="mnav-sub" href="/roulette/quiz-mises/">Quiz des mises</a><a class="mnav-sub" href="/roulette/regles-de-la-roulette/">Règles de la roulette</a><a class="mnav-sub" href="/roulette/strategies-roulette/">Stratégies de roulette</a></details><details class="mnav-group"><summary class="mnav-link">Poker</summary>
+      <a class="mnav-sub" href="/poker/">Tout voir</a><a class="mnav-sub" href="/poker/texas-holdem/">Texas Hold'em</a><a class="mnav-sub" href="/poker/heads-up/">Heads-up Hold'em</a><a class="mnav-sub" href="/poker/five-card-draw/">Poker 5 cartes</a><a class="mnav-sub" href="/poker/video-poker/">Vidéo poker</a><a class="mnav-sub" href="/tuto/regles-texas-holdem/">Règles du Texas Hold'em</a><a class="mnav-sub" href="/tuto/classement-mains-poker/">Classement des mains</a></details><a class="mnav-link" href="/tableau/">Tableau</a><a class="mnav-link active" href="/blog/">Blog</a>
+    <div class="mnav-auth"><button class="btn btn-ghost" type="button" data-auth="login">Connexion</button><button class="btn btn-primary" type="button" data-auth="signup">Inscription</button></div>
+  </nav>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<nav class="crumbs container" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Football Studio</li></ol></nav>
+<main id="contenu" tabindex="-1">
+<section class="page-hero post-hero">
+  <div class="container">
+    <div class="row"><span class="badge">Jeux en direct</span><span class="badge">Probabilités</span></div>
+    <h1>Football Studio : règles, égalité et <span class="accent">RTP recalculé</span></h1>
+    <p class="lead">Deux cartes, une pour Home, une pour Away, et la plus haute gagne. Football Studio est l'un des jeux en direct les plus rapides du marché. On a refait le calcul de chaque mise à partir du sabot de 8 jeux : les chiffres annoncés tombent juste.</p>
+    <div class="byline"><img class="avatar" src="/assets/img/avatar-tuto-blackjack.webp" alt="" width="38" height="38" decoding="async"><span>Par <a href="/a-propos/#qui"><b>Tuto Blackjack</b></a></span><span>·</span><span>Publié le <time datetime="2026-12-18">18 décembre 2026</time></span><span>·</span><span>9 min de lecture</span></div>
+    <figure class="hero-figure post-cover">
+      <picture><source type="image/avif" srcset="/assets/img/photos/opt/dragon-tiger-480.avif 480w, /assets/img/photos/opt/dragon-tiger-800.avif 800w, /assets/img/photos/opt/dragon-tiger-1200.avif 1200w, /assets/img/photos/opt/dragon-tiger-1600.avif 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><source type="image/webp" srcset="/assets/img/photos/opt/dragon-tiger-480.webp 480w, /assets/img/photos/opt/dragon-tiger-800.webp 800w, /assets/img/photos/opt/dragon-tiger-1200.webp 1200w, /assets/img/photos/opt/dragon-tiger-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><img src="/assets/img/photos/dragon-tiger.jpg" alt="Table de casino bleu nuit avec deux cartes retournées face à face, le principe du duel de cartes du Football Studio, avec des statuettes dorées de chaque côté" width="1600" height="900" fetchpriority="high" decoding="async"></picture>
+    </figure>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container article-layout">
+    <article class="prose">
+      <p><strong>Football Studio</strong> est un jeu de cartes en direct d'Evolution, habillé aux couleurs du football : un croupier tire une carte pour l'équipe « Home » et une carte pour l'équipe « Away », et tu paries sur la plus haute ou sur l'égalité. C'est une variante du duel de cartes que l'on connaît sous le nom de <a href="/blog/dragon-tiger/">Dragon Tiger</a>.</p>
+      <p>Le jeu tient en une phrase, mais une règle change tout : ce qui arrive à ta mise quand les deux cartes sont de même valeur. On la détaille, puis on recalcule le RTP de chaque mise carte par carte.</p>
+
+      <div class="answer"><b>La réponse</b><span>Au Football Studio, les mises Home et Away paient 1 contre 1 et rendent <strong>96,27 %</strong> : en cas d'égalité, tu récupères la moitié de ta mise. La mise Draw paie 11 contre 1 mais ne rend que <strong>89,64 %</strong>. Une égalité tombe en moyenne un coup sur 13,4. Aucune méthode de mise ne change ces chiffres.</span></div>
+
+      <nav class="toc" aria-label="Sommaire">
+        <h2>Sommaire</h2>
+        <ol>
+          <li><a href="#regles">Comment jouer au Football Studio ?</a></li>
+          <li><a href="#egalite">La règle de l'égalité, celle qui compte</a></li>
+          <li><a href="#rtp">Quel est le RTP du Football Studio ?</a></li>
+          <li><a href="#draw">La mise Draw : 11 contre 1, vraiment rentable ?</a></li>
+          <li><a href="#strategie">Stratégie Football Studio : que valent les méthodes ?</a></li>
+          <li><a href="#dice">Football Studio Dice : la version aux dés</a></li>
+          <li><a href="#comparaison">Football Studio face aux autres jeux</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="regles">Comment jouer au Football Studio ?</h2>
+      <p>Une partie dure quelques secondes et suit toujours le même ordre :</p>
+      <ol>
+        <li><strong>Tu mises</strong> sur Home, sur Away ou sur Draw (égalité) pendant le temps imparti.</li>
+        <li><strong>Le croupier tire deux cartes</strong> d'un sabot de 8 jeux de 52 cartes, sans joker : une pour Home, une pour Away.</li>
+        <li><strong>La plus haute carte gagne.</strong> L'ordre va du 2 (la plus faible) à l'As (la plus forte). Les couleurs ne comptent pas.</li>
+        <li><strong>Paiements</strong> : Home et Away paient 1 contre 1, Draw paie 11 contre 1.</li>
+      </ol>
+      <p>Il n'y a aucune décision à prendre après la mise : pas de carte supplémentaire, pas de choix comme au <a href="/blog/blackjack-en-direct/">blackjack en direct</a>. Le résultat ne dépend que des deux cartes.</p>
+      <h3>Le classement des cartes</h3>
+      <p>Il y a 13 valeurs possibles, de 2 à As. Le Valet, la Dame et le Roi ont chacun leur rang : un Roi bat une Dame, une Dame bat un Valet. Deux cartes de même rang, par exemple deux 7 ou deux Rois, font une égalité, quelle que soit leur couleur.</p>
+
+      <h2 id="egalite">La règle de l'égalité, celle qui compte</h2>
+      <p>Quand Home et Away reçoivent deux cartes de même rang :</p>
+      <ul>
+        <li>une mise <strong>Draw</strong> est payée 11 contre 1 ;</li>
+        <li>une mise <strong>Home ou Away</strong> perd seulement la moitié : la moitié de la mise t'est rendue.</li>
+      </ul>
+      <h3>Probabilité d'une égalité avec 8 jeux</h3>
+      <p>Le sabot contient 416 cartes, soit 32 cartes de chaque rang. La première carte tombe sur un rang quelconque. Pour une égalité, la seconde doit être l'une des 31 cartes restantes de ce rang parmi les 415 restantes :</p>
+      <ul>
+        <li>probabilité d'égalité : 31 ÷ 415 = <strong>7,47 %</strong>, soit un coup sur 13,4 en moyenne ;</li>
+        <li>probabilité que Home gagne : (1 − 0,0747) ÷ 2 = <strong>46,27 %</strong> ;</li>
+        <li>probabilité que Away gagne : <strong>46,27 %</strong>, le jeu est symétrique.</li>
+      </ul>
+      <p>Les égalités ne sont pas régulières pour autant. La probabilité de ne voir aucune égalité en 20 coups est de (1 − 0,0747)<sup>20</sup>, soit environ 21 %.</p>
+
+      <h2 id="rtp">Quel est le RTP du Football Studio ?</h2>
+      <p>Le RTP (retour au joueur) se calcule directement avec les probabilités ci-dessus. Pour 1 € misé sur Home :</p>
+      <ul>
+        <li>Home gagne (46,27 %) : tu récupères 2 €.</li>
+        <li>Égalité (7,47 %) : tu récupères 0,50 €.</li>
+        <li>Away gagne (46,27 %) : tu récupères 0 €.</li>
+      </ul>
+      <p>Retour moyen : 0,4627 × 2 + 0,0747 × 0,5 = <strong>0,9627</strong>, soit 96,27 %. C'est exactement le chiffre publié pour le jeu. Sans la règle du demi-remboursement, le RTP tomberait à 92,53 % : cette règle vaut près de 4 points.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Mise</th><th scope="col">Paiement</th><th scope="col">Probabilité de gain</th><th scope="col">RTP</th><th scope="col">Avantage du casino</th><th scope="col">Perte moyenne pour 100 € misés</th></tr></thead>
+          <tbody>
+            <tr><td>Home</td><td>1 contre 1</td><td>46,27 %</td><td>96,27 %</td><td>3,73 %</td><td>3,73 €</td></tr>
+            <tr><td>Away</td><td>1 contre 1</td><td>46,27 %</td><td>96,27 %</td><td>3,73 %</td><td>3,73 €</td></tr>
+            <tr><td>Draw</td><td>11 contre 1</td><td>7,47 %</td><td>89,64 %</td><td>10,36 %</td><td>10,36 €</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Attention : le demi-remboursement est la règle publiée par Evolution, mais certains guides indiquent qu'il peut dépendre de la table. Vérifie l'aide du jeu avant de miser : sans lui, Home et Away coûtent deux fois plus cher.</p>
+
+      <h2 id="draw">La mise Draw : 11 contre 1, vraiment rentable ?</h2>
+      <p>Payer 11 contre 1 un événement qui arrive 7,47 % du temps donne un retour de 12 × 0,0747 = 89,64 %. Pour être équitable, il faudrait un paiement d'environ 12,4 contre 1. Le casino garde donc 10,36 % de chaque euro misé sur Draw, presque trois fois plus que sur Home ou Away.</p>
+      <p>Sur une soirée de 200 coups à 2 €, soit 400 € engagés, la perte moyenne est de 14,92 € sur Home ou Away, contre 41,44 € sur Draw. La mise Draw donne de beaux gains ponctuels, mais c'est de loin la plus chère de la table.</p>
+
+      <div class="bonus-side bonus-cta">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="inline-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+
+      <h2 id="strategie">Stratégie Football Studio : que valent les méthodes ?</h2>
+      <h3>Suivre les séries de l'historique</h3>
+      <p>L'écran affiche les derniers résultats, et beaucoup de joueurs misent sur la « série » en cours ou sur son inversion. Avec 416 cartes, retirer quelques cartes déjà sorties ne modifie quasiment pas les probabilités : après cinq victoires de Home, le coup suivant reste à 46,27 % pour chaque côté. Croire l'inverse, c'est l'<a href="/blog/erreur-du-joueur/">erreur du joueur</a>.</p>
+      <h3>Couvrir Home et Away en même temps</h3>
+      <p>Avec 1 € sur Home et 1 € sur Away, tu récupères 2 € dans 92,53 % des cas et 1 € en cas d'égalité. Tu ne gagnes jamais, et tu perds 3,73 % de tes mises en moyenne, comme si tu avais joué un seul côté.</p>
+      <h3>Doubler après chaque perte</h3>
+      <p>La <a href="/blog/martingale/">martingale</a> paraît adaptée à un pari à presque 50 %. Mais les égalités cassent le calcul (tu ne perds que la moitié), les séries de pertes arrivent, et le plafond de table finit par bloquer la progression. Le RTP reste 96,27 %.</p>
+      <h3>Compter les cartes</h3>
+      <p>Home et Away sont symétriques : une carte forte déjà sortie retire autant de chances à l'un qu'à l'autre, puisque tu ne sais pas de quel côté tombera la prochaine. Seule la probabilité d'égalité bouge un peu avec la composition du sabot, et de quelques dixièmes de point sur 416 cartes. Le comptage a un vrai sens au blackjack, pas ici.</p>
+      <div class="callout"><b>Ce qui marche vraiment</b><span>Le seul choix qui baisse ton coût est d'éviter la mise Draw. Home et Away ont le même RTP, et aucun ordre de mises ne fait mieux que 96,27 %.</span></div>
+
+      <h2 id="dice">Football Studio Dice : la version aux dés</h2>
+      <p>Evolution décline le concept avec quatre dés : deux pour Home, deux pour Away, lancés en deux « mi-temps ». Le total le plus élevé gagne. Les égalités paient selon le total : 80 pour 1 pour une égalité 12-12, 8 pour 1 pour les autres totaux.</p>
+      <p>Avec deux dés, la probabilité d'égalité est la somme des carrés des chances de chaque total : 146 ÷ 1 296 = 11,27 %. Retour de la mise Draw : (145 × 8 + 1 × 80) ÷ 1 296 = <strong>95,68 %</strong>, ce qui correspond au chiffre publié pour cette mise. Les mises Home et Away sont annoncées à 97,75 % ; les règles détaillées de remboursement sont dans l'aide du jeu.</p>
+
+      <h2 id="comparaison">Football Studio face aux autres jeux</h2>
+      <p>Avec 3,73 % sur Home et Away, le Football Studio coûte un peu moins cher que la meilleure mise de la plupart des grandes roues comme <a href="/blog/crazy-time/">Crazy Time</a>, mais plus qu'une table classique :</p>
+      <ul>
+        <li><strong>Football Studio, Home ou Away</strong> : 3,73 %.</li>
+        <li><strong>Roulette européenne</strong> : 2,70 %.</li>
+        <li><strong><a href="/blog/baccarat-en-ligne/">Baccarat</a>, mise banque</strong> : environ 1,06 %.</li>
+        <li><strong>Blackjack avec la stratégie de base</strong> : autour de 0,5 %.</li>
+      </ul>
+      <p>Les autres jeux en direct sont classés dans notre <a href="/blog/game-show-casino/">comparatif des game shows de casino</a>, et notre article sur l'<a href="/blog/avantage-de-la-maison/">avantage de la maison</a> remet tous ces chiffres sur la même échelle. Le rythme compte aussi : un coup toutes les quelques secondes fait grimper la somme engagée par heure, et donc la perte moyenne.</p>
+
+      <div class="practice">
+        <div>
+          <p class="practice-title">Mets-le en pratique : un duel de cartes où tu décides</p>
+          <p>Au Football Studio, tu mises puis tu regardes. Au blackjack, tes décisions font baisser l'avantage du casino. Entraîne-toi gratuitement avec des jetons fictifs.</p>
+        </div>
+        <div class="row">
+          <a class="btn btn-primary btn-lg" href="/jeux/blackjack/">Jouer au blackjack gratuit</a>
+        </div>
+      </div>
+
+      <h2 id="responsable">Un jeu rapide, donc un budget à fixer avant</h2>
+      <p>La vitesse du Football Studio est son principal piège : beaucoup de coups, peu de temps pour réfléchir. Fixe une mise et un nombre de coups avant de t'asseoir. Notre guide de <a href="/tuto/gestion-de-bankroll/">gestion de bankroll</a> t'aide à poser des limites, et la page <a href="/jeu-responsable/">jeu responsable</a> liste les outils disponibles. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays.</p>
+
+      <aside class="sources" aria-label="Sources">
+        <p class="src-title">Sources</p>
+        <ul>
+          <li>LiveCasino24, « Football Studio (Evolution) » (<a href="https://livecasino24.com/games/baccarat/football-studio/" rel="noopener" target="_blank">livecasino24.com</a>), consulté le 18 décembre 2026 : 8 jeux de 52 cartes, As fort, paiements 1 contre 1 et 11 contre 1, demi-remboursement en cas d'égalité, RTP de 96,27 % (Home, Away) et 89,64 % (Draw).</li>
+          <li>SlotCatalog, « Football Studio First Person » (<a href="https://slotcatalog.com/en/slots/Football-Studio-First-Person" rel="noopener" target="_blank">slotcatalog.com</a>), consulté le 18 décembre 2026 : éditeur Evolution, RTP de 96,27 %.</li>
+          <li>Evolution, page officielle de Football Studio Dice (<a href="https://games.evolution.com/live-casino/football-studio/" rel="noopener" target="_blank">games.evolution.com</a>) et OLBG, « Football Studio Dice » (<a href="https://www.olbg.com/casino-sites/articles/football-studio-dice" rel="noopener" target="_blank">olbg.com</a>), consultés le 18 décembre 2026 : quatre dés, égalité 12-12 à 80, autres égalités à 8.</li>
+          <li>Slots Temple, fiche Football Studio Dice, consultée le 18 décembre 2026 : RTP de 97,75 % (mises principales) et 95,68 % (Draw).</li>
+          <li>Calculs Tuto Blackjack (18 décembre 2026) : probabilité d'égalité avec 416 cartes, RTP de chaque mise, RTP sans demi-remboursement, absence d'égalité sur 20 coups, perte moyenne sur 200 coups, égalités de la version Dice.</li>
+        </ul>
+        <p>Les règles et le RTP peuvent varier selon la table : l'aide du jeu fait foi. Notre façon de vérifier les chiffres est décrite sur la page <a href="/a-propos/#methode">à propos</a>.</p>
+      </aside>
+
+      <h2 id="faq">Questions fréquentes</h2>
+      <div class="faq">
+        <details open><summary>Comment fonctionne le Football Studio ?</summary><div class="faq-a">Le croupier tire une carte pour Home et une pour Away, d'un sabot de 8 jeux. La plus haute carte gagne, de 2 à As. Tu mises sur Home, Away ou Draw (égalité). Home et Away paient 1 contre 1, Draw paie 11 contre 1.</div></details>
+        <details><summary>Quel est le RTP du Football Studio ?</summary><div class="faq-a">96,27 % sur Home et Away, grâce au remboursement de la moitié de la mise en cas d'égalité, et 89,64 % sur Draw. On retrouve ces deux valeurs par le calcul avec 416 cartes.</div></details>
+        <details><summary>Que se passe-t-il en cas d'égalité au Football Studio ?</summary><div class="faq-a">La mise Draw est payée 11 contre 1, et les mises Home et Away perdent seulement la moitié : l'autre moitié est rendue. Vérifie cette règle dans l'aide de ta table.</div></details>
+        <details><summary>Quelle est la probabilité d'une égalité ?</summary><div class="faq-a">31 sur 415, soit 7,47 %, un coup sur 13,4 en moyenne. La seconde carte doit être l'une des 31 cartes restantes du même rang parmi les 415 restantes du sabot.</div></details>
+        <details><summary>Existe-t-il une stratégie gagnante au Football Studio ?</summary><div class="faq-a">Non. Les séries de l'historique ne prédisent rien, couvrir les deux côtés ne fait que payer l'avantage du casino, et la martingale ne change pas le RTP. Le seul levier est d'éviter la mise Draw.</div></details>
+        <details><summary>Quelle différence avec Dragon Tiger ?</summary><div class="faq-a">Le principe est le même : une carte de chaque côté, la plus haute gagne. Le Football Studio change l'habillage et les noms des mises. Les règles d'égalité et les paiements peuvent différer selon la table : compare l'aide de chaque jeu.</div></details>
+        <details><summary>Le Football Studio est-il truqué ?</summary><div class="faq-a">Le jeu est filmé en direct avec de vraies cartes. Les RTP publiés se retrouvent exactement par le calcul. Ce qui fait perdre sur la durée, c'est l'avantage du casino inscrit dans les paiements, pas une manipulation.</div></details>
+      </div>
+    </article>
+
+    <aside aria-label="Pour aller plus loin">
+      ﻿<div class="bonus-side">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="side-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+      <div class="card aside-card">
+        <div class="icon-tile gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div>
+        <h3>Le tableau de stratégie</h3>
+        <p>Au blackjack, tes décisions font descendre l'avantage du casino autour de 0,5 %.</p>
+        <a class="btn btn-primary btn-sm btn-block" href="/tableau/">Voir le tableau</a>
+      </div>
+      <div class="card aside-list">
+        <h3>À lire ensuite</h3>
+        <ul>
+          <li><a href="/blog/dragon-tiger/">Dragon Tiger : règles et égalité</a></li>
+          <li><a href="/blog/deal-or-no-deal-live/">Deal or No Deal Live</a></li>
+          <li><a href="/blog/game-show-casino/">Comparatif des game shows</a></li>
+          <li><a href="/blog/avantage-de-la-maison/">L'avantage de la maison expliqué</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section bg-alt">
+  <div class="container">
+    <div class="section-head"><h2>Continue ta <span class="accent">progression</span></h2></div>
+    <div class="grid g3">
+      <a class="card post-card" href="/blog/dragon-tiger/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/dragon-tiger-480.avif 480w, /assets/img/photos/opt/dragon-tiger-800.avif 800w, /assets/img/photos/opt/dragon-tiger-1200.avif 1200w, /assets/img/photos/opt/dragon-tiger-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/dragon-tiger-480.webp 480w, /assets/img/photos/opt/dragon-tiger-800.webp 800w, /assets/img/photos/opt/dragon-tiger-1200.webp 1200w, /assets/img/photos/opt/dragon-tiger-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/dragon-tiger.jpg" alt="Table de casino bleu nuit avec deux cartes retournées face à face, une statuette de dragon doré d'un côté et une statuette de tigre de l'autre" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge red">Live</span></div>
+        <h3>Dragon Tiger</h3><p>Le duel de cartes d'origine : égalité et coût de chaque mise.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/blog/cash-or-crash/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/jeux-crash-480.avif 480w, /assets/img/photos/opt/jeux-crash-800.avif 800w, /assets/img/photos/opt/jeux-crash-1200.avif 1200w, /assets/img/photos/opt/jeux-crash-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/jeux-crash-480.webp 480w, /assets/img/photos/opt/jeux-crash-800.webp 800w, /assets/img/photos/opt/jeux-crash-1200.webp 1200w, /assets/img/photos/opt/jeux-crash-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/jeux-crash.jpg" alt="Smartphone posé sur une table de casino bleu nuit affichant une courbe de multiplicateur qui monte, à côté de jetons empilés" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge red">Live</span></div>
+        <h3>Cash or Crash</h3><p>Le game show au RTP le plus élevé d'Evolution, expliqué.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/jeux/blackjack/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/jeux-blackjack-480.avif 480w, /assets/img/photos/opt/jeux-blackjack-800.avif 800w, /assets/img/photos/opt/jeux-blackjack-1200.avif 1200w, /assets/img/photos/opt/jeux-blackjack-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/jeux-blackjack-480.webp 480w, /assets/img/photos/opt/jeux-blackjack-800.webp 800w, /assets/img/photos/opt/jeux-blackjack-1200.webp 1200w, /assets/img/photos/opt/jeux-blackjack-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/jeux-blackjack.jpg" alt="Table de blackjack au tapis bleu avec des cartes et des jetons de casino" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge gold">Jeu gratuit</span></div>
+        <h3>Blackjack gratuit</h3><p>Le jeu de table où tes décisions comptent vraiment.</p><span class="more">Jouer</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="f-brand">
+      <a class="logo" href="/"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+      <p>Le site pour apprendre le blackjack et le poker gratuitement : tutos, tableau de stratégie de base et jeux d'entraînement.</p>
+      <p class="f-18"><span class="pill-18">18+</span> Les jeux d'argent comportent des risques : endettement, dépendance. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays ou lis notre page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+    </div>
+    <div><p class="f-title">Apprendre</p><ul><li><a href="/tuto/">Tous les tutos</a></li><li><a href="/tableau/">Tableau de stratégie</a></li><li><a href="/tuto/regles-du-blackjack/">Règles du blackjack</a></li><li><a href="/tuto/compter-les-cartes/">Compter les cartes</a></li><li><a href="/blog/">Blog</a></li></ul></div><div><p class="f-title">Jouer gratuitement</p><ul><li><a href="/jeux/">Jeux de blackjack</a></li><li><a href="/jeux/blackjack/">Blackjack gratuit</a></li><li><a href="/roulette/">Roulette gratuite</a></li><li><a href="/poker/">Poker contre des bots</a></li><li><a href="/poker/texas-holdem/">Texas Hold'em gratuit</a></li></ul></div><div><p class="f-title">Tuto Blackjack</p><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/bonus/">Bonus</a></li><li><a href="/jeu-responsable/">Jeu responsable</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Tuto Blackjack</span><span>Site éducatif indépendant. Contient des liens affiliés.</span></div>
+</footer>
+</div>
+<div class="modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Fermer">×</button>
+    <div class="modal-head"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><h2 id="auth-title">Crée ton compte</h2><p id="auth-sub">Sauvegarde tes scores, ta progression et tes jetons fictifs.</p></div>
+    <div class="auth-providers">
+      <button class="btn btn-provider" type="button" data-provider="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Continuer avec Google</button>
+      <button class="btn btn-provider btn-discord" type="button" data-provider="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.3 20.3 0 0 0 .1 18a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.8 19.8 0 0 0 6-3c.5-5.4-.9-10-3.6-13.6zM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Continuer avec Discord</button>
+    </div>
+    <div class="sep"><span>ou par email</span></div>
+    <form class="auth-form" id="auth-form" novalidate>
+      <label class="field"><span>Adresse email</span><input class="input" type="email" name="email" autocomplete="email" placeholder="toi@exemple.fr" required></label>
+      <button class="btn btn-primary btn-block" type="submit">Recevoir mon lien de connexion</button>
+      <p class="form-note">Pas de mot de passe : on t'envoie un lien magique. En continuant, tu confirmes avoir 18 ans ou plus et acceptes la <a href="/confidentialite/">politique de confidentialité</a>.</p>
+    </form>
+    <p class="auth-switch" id="auth-switch"></p>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="/assets/js/site-5GQDVQX3.js"></script>
+  
+</body>
+</html>

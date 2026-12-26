@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pronostiqueur payant : le seuil de rentabilité calculé</title>
+  <meta name="description" content="Pronostiqueur payant : taux de réussite minimal selon la cote, coût de l'abonnement, part du hasard et nombre de paris nécessaires pour prouver un avantage.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://tutoblackjack.com/blog/pronostiqueur-payant/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tuto Blackjack">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Pronostiqueur payant : pourquoi la plupart perdent sur la durée, chiffres à l'appui">
+  <meta property="og:description" content="Pronostiqueur payant : taux de réussite minimal selon la cote, coût de l'abonnement, part du hasard et nombre de paris nécessaires pour prouver un avantage.">
+  <meta property="og:url" content="https://tutoblackjack.com/blog/pronostiqueur-payant/">
+  <meta property="og:image" content="https://tutoblackjack.com/assets/img/photos/avantage-de-la-maison.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Croupier qui ramasse des jetons sur une table de casino éclairée en bleu nuit">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pronostiqueur payant : pourquoi la plupart perdent sur la durée, chiffres à l'appui">
+  <meta name="twitter:description" content="Pronostiqueur payant : taux de réussite minimal selon la cote, coût de l'abonnement, part du hasard et nombre de paris nécessaires pour prouver un avantage.">
+  <meta name="twitter:image" content="https://tutoblackjack.com/assets/img/photos/avantage-de-la-maison.jpg">
+  <meta name="theme-color" content="#070d1c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/img/photos/avantage-de-la-maison.jpg" imagesrcset="/assets/img/photos/opt/avantage-de-la-maison-480.avif 480w, /assets/img/photos/opt/avantage-de-la-maison-800.avif 800w, /assets/img/photos/opt/avantage-de-la-maison-1200.avif 1200w, /assets/img/photos/opt/avantage-de-la-maison-1600.avif 1600w" imagesizes="(max-width: 1240px) 100vw, 1200px" type="image/avif" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/site-UDWK4G5Z.css">
+  <link rel="stylesheet" href="/assets/css/blog-QE37CF32.css">
+  <link rel="modulepreload" href="/assets/js/chunks/chunk-FKJCXGJV.js">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tutoblackjack.com/#org","name":"Tuto Blackjack","url":"https://tutoblackjack.com/","description":"Site éducatif gratuit sur le blackjack, la roulette, le poker et les casinos en ligne : règles, tableau de stratégie de base, guides, avis de casinos et jeux d'entraînement avec jetons fictifs.","logo":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/logo-512.png","width":512,"height":512},"publishingPrinciples":"https://tutoblackjack.com/a-propos/","knowsAbout":["Blackjack","Stratégie de base","Comptage de cartes","Roulette","Texas hold'em","Casino en ligne","Bonus de casino","Machines à sous","Baccarat","Licences de jeux d'argent","Jeu responsable"]},{"@type":"WebSite","@id":"https://tutoblackjack.com/#website","url":"https://tutoblackjack.com/","name":"Tuto Blackjack","alternateName":"TutoBlackjack","inLanguage":"fr","publisher":{"@id":"https://tutoblackjack.com/#org"}},{"@type":"WebPage","@id":"https://tutoblackjack.com/blog/pronostiqueur-payant/#webpage","url":"https://tutoblackjack.com/blog/pronostiqueur-payant/","name":"Pronostiqueur payant : le seuil de rentabilité calculé","description":"Pronostiqueur payant : taux de réussite minimal selon la cote, coût de l'abonnement, part du hasard et nombre de paris nécessaires pour prouver un avantage.","inLanguage":"fr","isPartOf":{"@id":"https://tutoblackjack.com/#website"},"breadcrumb":{"@id":"https://tutoblackjack.com/blog/pronostiqueur-payant/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/photos/avantage-de-la-maison.jpg","width":1600,"height":900},"datePublished":"2026-12-18","dateModified":"2026-12-18"},{"@type":"BreadcrumbList","@id":"https://tutoblackjack.com/blog/pronostiqueur-payant/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://tutoblackjack.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tutoblackjack.com/blog/"},{"@type":"ListItem","position":3,"name":"Pronostiqueur payant","item":"https://tutoblackjack.com/blog/pronostiqueur-payant/"}]},{"@type":"BlogPosting","@id":"https://tutoblackjack.com/blog/pronostiqueur-payant/#article","headline":"Pronostiqueur payant : pourquoi la plupart perdent sur la durée, chiffres à l'appui","description":"Seuil de rentabilité selon la cote, coût réel d'un abonnement de pronostics, probabilité d'être bénéficiaire par hasard et nombre de paris nécessaires pour démontrer un avantage.","image":"https://tutoblackjack.com/assets/img/photos/avantage-de-la-maison.jpg","datePublished":"2026-12-18T09:00:00+01:00","dateModified":"2026-12-18T09:00:00+01:00","inLanguage":"fr","author":{"@id":"https://tutoblackjack.com/#org"},"publisher":{"@id":"https://tutoblackjack.com/#org"},"mainEntityOfPage":{"@id":"https://tutoblackjack.com/blog/pronostiqueur-payant/#webpage"},"isPartOf":{"@type":"Blog","@id":"https://tutoblackjack.com/blog/#blog","name":"Blog Tuto Blackjack","url":"https://tutoblackjack.com/blog/"},"articleSection":"Paris sportifs","keywords":"pronostiqueur payant, pronostic payant, tipster, seuil de rentabilité paris sportifs, taux de réussite pronostic, ROI pronostiqueur, pronostiqueur fiable"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quel taux de réussite faut-il pour gagner aux paris sportifs ?","acceptedAnswer":{"@type":"Answer","text":"Au moins 1 ÷ cote moyenne : 52,63 % à 1,90, 50 % à 2,00, 66,67 % à 1,50. En dessous, tu perds de l'argent quel que soit ton nombre de paris gagnants."}},{"@type":"Question","name":"Un pronostiqueur à 80 % de réussite est-il rentable ?","acceptedAnswer":{"@type":"Answer","text":"Pas forcément : à une cote moyenne de 1,20, le seuil est de 83,33 %, et 80 % fait perdre de l'argent. Il faut toujours regarder le rendement et la cote moyenne."}},{"@type":"Question","name":"Les pronostiqueurs payants sont-ils fiables ?","acceptedAnswer":{"@type":"Answer","text":"Certains peuvent avoir un avantage, mais il est difficile à prouver : il faut des centaines, voire des milliers de paris documentés. Dans l'étude de Tips.GG sur 2026, 38 services sur 165 étaient bénéficiaires sur huit mois."}},{"@type":"Question","name":"Comment calculer le rendement d'un pronostiqueur ?","acceptedAnswer":{"@type":"Answer","text":"Additionne les gains nets de tous ses paris (en comptant les pertes) et divise par le total misé. Avec des mises fixes : rendement = taux de réussite × cote moyenne des gagnants − 1."}},{"@type":"Question","name":"Un abonnement de pronostics peut-il être rentable ?","acceptedAnswer":{"@type":"Answer","text":"Seulement si le rendement des pronostics couvre aussi son prix. Avec un abonnement fictif de 30 € et 600 € misés par mois, il faut déjà +5 % de rendement pour être à zéro."}},{"@type":"Question","name":"Combien de paris pour juger un pronostiqueur ?","acceptedAnswer":{"@type":"Answer","text":"Pour distinguer un rendement de +5 % du hasard, il faut de l'ordre de 1 600 paris à une cote moyenne de 2,00, et près de 5 000 à une cote de 4,00."}}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="/" aria-label="Tuto Blackjack, accueil"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+    <nav class="nav" aria-label="Navigation principale"><ul><li><a class="nav-link" href="/">Accueil</a></li><li class="has-sub"><a class="nav-link" href="/bonus/" aria-haspopup="true">Bonus<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Bonus</p><ul><li><a href="/bonus/bonus-casino-en-ligne/"><b>Bonus casino en ligne 2027</b><span>Types, wager et comparatif</span></a></li><li><a href="/bonus/bonus-casino-gratuit/"><b>Bonus casino gratuit</b><span>Ce qui est vraiment offert</span></a></li><li><a href="/bonus/casino-en-ligne/"><b>Casino en ligne 2027</b><span>Bien choisir un site sûr</span></a></li><li><a href="/bonus/bonus-sans-depot/"><b>Bonus sans dépôt</b><span>Jouer sans rien déposer</span></a></li><li><a href="/bonus/free-spins/"><b>Free spins</b><span>Les tours gratuits expliqués</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Guides</p><ul><li><a href="/bonus/bonus-de-bienvenue/"><b>Bonus de bienvenue</b><span>Le premier dépôt doublé</span></a></li><li><a href="/bonus/bonus-blackjack/"><b>Bonus blackjack</b><span>Wager et jeux exclus</span></a></li><li><a href="/bonus/cashback-casino/"><b>Cashback casino</b><span>Une part des pertes rendue</span></a></li><li><a href="/casinos/"><b>Comparateur casinos</b><span>Avis sur les grandes marques</span></a></li></ul></div></div><a class="sub-all" href="/bonus/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/jeux/" aria-haspopup="true">Blackjack<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/jeux/blackjack/"><b>Blackjack gratuit</b><span>Une vraie table, jetons fictifs</span></a></li><li><a href="/jeux/entrainement-strategie/"><b>Entraînement éclair</b><span>La bonne décision en 5 secondes</span></a></li><li><a href="/jeux/quiz-blackjack/"><b>Quiz blackjack</b><span>20 questions pour tester tes bases</span></a></li><li><a href="/jeux/compteur-de-cartes/"><b>Compteur de cartes</b><span>Entraîne ton compte Hi-Lo</span></a></li><li><a href="/jeux/total-eclair/"><b>Total éclair</b><span>Calcule la valeur des mains, vite</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-du-blackjack/"><b>Règles du blackjack</b><span>Le guide complet, en 11 min de lecture</span></a></li><li><a href="/tuto/mains-dures-et-souples/"><b>Mains dures et souples</b><span>Compter une main avec un As</span></a></li><li><a href="/tuto/compter-les-cartes/"><b>Compter les cartes</b><span>La méthode Hi-Lo expliquée</span></a></li><li><a href="/tuto/gestion-de-bankroll/"><b>Gestion de bankroll</b><span>Fixer ses mises et ses limites</span></a></li><li><a href="/tuto/variantes-du-blackjack/"><b>Variantes du blackjack</b><span>Européen, américain, live…</span></a></li></ul></div></div><a class="sub-all" href="/jeux/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/roulette/" aria-haspopup="true">Roulette<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/roulette/roulette-europeenne/"><b>Roulette européenne</b><span>Une vraie roue, jetons fictifs</span></a></li><li><a href="/roulette/roulette-americaine/"><b>Roulette américaine</b><span>Avec le double zéro</span></a></li><li><a href="/roulette/quiz-mises/"><b>Quiz des mises</b><span>Combien paie chaque mise ?</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/roulette/regles-de-la-roulette/"><b>Règles de la roulette</b><span>Mises, gains et déroulé d'un tour</span></a></li><li><a href="/roulette/strategies-roulette/"><b>Stratégies de roulette</b><span>Martingale, d'Alembert : la vérité</span></a></li></ul></div></div><a class="sub-all" href="/roulette/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/poker/" aria-haspopup="true">Poker<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/poker/texas-holdem/"><b>Texas Hold'em</b><span>Table de 6 contre 5 bots</span></a></li><li><a href="/poker/heads-up/"><b>Heads-up Hold'em</b><span>Un contre un face à un bot</span></a></li><li><a href="/poker/five-card-draw/"><b>Poker 5 cartes</b><span>Le poker fermé classique</span></a></li><li><a href="/poker/video-poker/"><b>Vidéo poker</b><span>Jacks or Better en solo</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-texas-holdem/"><b>Règles du Texas Hold'em</b><span>La variante de poker la plus répandue</span></a></li><li><a href="/tuto/classement-mains-poker/"><b>Classement des mains</b><span>De la quinte flush royale à la carte haute</span></a></li></ul></div></div><a class="sub-all" href="/poker/">Tout voir</a></div></li><li><a class="nav-link" href="/tableau/">Tableau</a></li><li><a class="nav-link active" href="/blog/" aria-current="page">Blog</a></li></ul></nav>
+    <div class="topbar-right" id="account">
+      <button class="btn btn-ghost btn-sm" type="button" data-auth="login">Connexion</button>
+      <button class="btn btn-primary btn-sm" type="button" data-auth="signup">Inscription</button>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-controls="mnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Navigation mobile"><a class="mnav-link" href="/">Accueil</a><details class="mnav-group"><summary class="mnav-link">Bonus</summary>
+      <a class="mnav-sub" href="/bonus/">Tout voir</a><a class="mnav-sub" href="/bonus/bonus-casino-en-ligne/">Bonus casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-casino-gratuit/">Bonus casino gratuit</a><a class="mnav-sub" href="/bonus/casino-en-ligne/">Casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-sans-depot/">Bonus sans dépôt</a><a class="mnav-sub" href="/bonus/free-spins/">Free spins</a><a class="mnav-sub" href="/bonus/bonus-de-bienvenue/">Bonus de bienvenue</a><a class="mnav-sub" href="/bonus/bonus-blackjack/">Bonus blackjack</a><a class="mnav-sub" href="/bonus/cashback-casino/">Cashback casino</a><a class="mnav-sub" href="/casinos/">Comparateur casinos</a></details><details class="mnav-group"><summary class="mnav-link">Blackjack</summary>
+      <a class="mnav-sub" href="/jeux/">Tout voir</a><a class="mnav-sub" href="/jeux/blackjack/">Blackjack gratuit</a><a class="mnav-sub" href="/jeux/entrainement-strategie/">Entraînement éclair</a><a class="mnav-sub" href="/jeux/quiz-blackjack/">Quiz blackjack</a><a class="mnav-sub" href="/jeux/compteur-de-cartes/">Compteur de cartes</a><a class="mnav-sub" href="/jeux/total-eclair/">Total éclair</a><a class="mnav-sub" href="/tuto/regles-du-blackjack/">Règles du blackjack</a><a class="mnav-sub" href="/tuto/mains-dures-et-souples/">Mains dures et souples</a><a class="mnav-sub" href="/tuto/compter-les-cartes/">Compter les cartes</a><a class="mnav-sub" href="/tuto/gestion-de-bankroll/">Gestion de bankroll</a><a class="mnav-sub" href="/tuto/variantes-du-blackjack/">Variantes du blackjack</a></details><details class="mnav-group"><summary class="mnav-link">Roulette</summary>
+      <a class="mnav-sub" href="/roulette/">Tout voir</a><a class="mnav-sub" href="/roulette/roulette-europeenne/">Roulette européenne</a><a class="mnav-sub" href="/roulette/roulette-americaine/">Roulette américaine</a><a class="mnav-sub" href="/roulette/quiz-mises/">Quiz des mises</a><a class="mnav-sub" href="/roulette/regles-de-la-roulette/">Règles de la roulette</a><a class="mnav-sub" href="/roulette/strategies-roulette/">Stratégies de roulette</a></details><details class="mnav-group"><summary class="mnav-link">Poker</summary>
+      <a class="mnav-sub" href="/poker/">Tout voir</a><a class="mnav-sub" href="/poker/texas-holdem/">Texas Hold'em</a><a class="mnav-sub" href="/poker/heads-up/">Heads-up Hold'em</a><a class="mnav-sub" href="/poker/five-card-draw/">Poker 5 cartes</a><a class="mnav-sub" href="/poker/video-poker/">Vidéo poker</a><a class="mnav-sub" href="/tuto/regles-texas-holdem/">Règles du Texas Hold'em</a><a class="mnav-sub" href="/tuto/classement-mains-poker/">Classement des mains</a></details><a class="mnav-link" href="/tableau/">Tableau</a><a class="mnav-link active" href="/blog/">Blog</a>
+    <div class="mnav-auth"><button class="btn btn-ghost" type="button" data-auth="login">Connexion</button><button class="btn btn-primary" type="button" data-auth="signup">Inscription</button></div>
+  </nav>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<nav class="crumbs container" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Pronostiqueur payant</li></ol></nav>
+<main id="contenu" tabindex="-1">
+<section class="page-hero post-hero">
+  <div class="container">
+    <div class="row"><span class="badge">Paris sportifs</span><span class="badge">Probabilités</span></div>
+    <h1>Pronostiqueur payant : le <span class="accent">seuil de rentabilité</span> calculé</h1>
+    <p class="lead">« 80 % de réussite », « 10 victoires d'affilée » : ces chiffres ne disent rien tant qu'on ne connaît pas la cote. On calcule ici le taux de réussite minimal pour gagner, ce que coûte un abonnement, et ce que le hasard peut produire tout seul.</p>
+    <div class="byline"><img class="avatar" src="/assets/img/avatar-tuto-blackjack.webp" alt="" width="38" height="38" decoding="async"><span>Par <a href="/a-propos/#qui"><b>Tuto Blackjack</b></a></span><span>·</span><span>Mis à jour le <time datetime="2026-12-18">18 décembre 2026</time></span><span>·</span><span>10 min de lecture</span></div>
+    <figure class="hero-figure post-cover">
+      <picture><source type="image/avif" srcset="/assets/img/photos/opt/avantage-de-la-maison-480.avif 480w, /assets/img/photos/opt/avantage-de-la-maison-800.avif 800w, /assets/img/photos/opt/avantage-de-la-maison-1200.avif 1200w, /assets/img/photos/opt/avantage-de-la-maison-1600.avif 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><source type="image/webp" srcset="/assets/img/photos/opt/avantage-de-la-maison-480.webp 480w, /assets/img/photos/opt/avantage-de-la-maison-800.webp 800w, /assets/img/photos/opt/avantage-de-la-maison-1200.webp 1200w, /assets/img/photos/opt/avantage-de-la-maison-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><img src="/assets/img/photos/avantage-de-la-maison.jpg" alt="Croupier qui ramasse des jetons sur une table de casino éclairée en bleu nuit" width="1600" height="900" fetchpriority="high" decoding="async"></picture>
+    </figure>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container article-layout">
+    <article class="prose">
+      <p>Un <strong>pronostiqueur payant</strong> (ou tipster) vend ses pronostics de paris sportifs, le plus souvent par abonnement sur un site, un groupe de messagerie ou un réseau social. La question à se poser n'est pas « gagne-t-il souvent ? », mais « gagne-t-il assez souvent <strong>à ces cotes-là</strong>, et assez longtemps pour que ce ne soit pas de la chance ? ». Les deux réponses se calculent.</p>
+      <p>Ce guide donne le seuil de rentabilité selon la cote, ajoute le coût de l'abonnement, mesure la part du hasard sur quelques centaines de paris, puis s'appuie sur une étude publiée en 2026 qui a suivi 165 services de pronostics football. Les abonnements et les cotes cités en exemple sont fictifs.</p>
+
+      <div class="answer"><b>La réponse</b><span>À une cote moyenne de 1,90, il faut gagner <strong>52,63 %</strong> des paris pour être à l'équilibre ; à 1,30, il en faut <strong>76,92 %</strong>. Un abonnement fictif de 30 € par mois pour 60 pronostics misés à 10 € impose en plus un rendement de 5 %, soit 55,26 % de réussite à 1,90. Et un parieur sans aucun avantage termine encore bénéficiaire après 100 paris dans <strong>27 à 31 %</strong> des cas : une bonne série ne prouve rien.</span></div>
+
+      <nav class="toc" aria-label="Sommaire">
+        <h2>Sommaire</h2>
+        <ol>
+          <li><a href="#seuil">Le seuil de rentabilité selon la cote</a></li>
+          <li><a href="#reussite">Le taux de réussite ne veut rien dire seul</a></li>
+          <li><a href="#abonnement">Ajouter le prix de l'abonnement</a></li>
+          <li><a href="#hasard">Ce que le hasard produit tout seul</a></li>
+          <li><a href="#preuve">Combien de paris pour prouver un avantage</a></li>
+          <li><a href="#etude">Ce que montre le suivi de 165 services</a></li>
+          <li><a href="#verifier">Comment vérifier un pronostiqueur</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="seuil">Le seuil de rentabilité selon la cote</h2>
+      <p>Avec des mises fixes, un pari gagnant à la cote <em>c</em> rapporte <em>c</em> − 1 fois la mise et un pari perdant coûte la mise. On est à l'équilibre quand le taux de réussite vaut exactement l'inverse de la cote moyenne :</p>
+      <div class="callout"><b>La formule</b><span><strong>Taux de réussite minimal = 1 ÷ cote moyenne</strong>. Rendement (ROI) = taux de réussite × cote moyenne − 1.</span></div>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Cote moyenne</th><th scope="col">Réussite minimale pour ne pas perdre</th><th scope="col">Pour finir bénéficiaire sur 100 paris, il faut en gagner au moins…</th></tr></thead>
+          <tbody>
+            <tr><td>1,30</td><td>76,92 %</td><td>77 paris</td></tr>
+            <tr><td>1,50</td><td>66,67 %</td><td>67 paris</td></tr>
+            <tr><td>1,70</td><td>58,82 %</td><td>59 paris</td></tr>
+            <tr><td>1,90</td><td>52,63 %</td><td>53 paris</td></tr>
+            <tr><td>2,00</td><td>50,00 %</td><td>51 paris</td></tr>
+            <tr><td>2,50</td><td>40,00 %</td><td>41 paris</td></tr>
+            <tr><td>3,00</td><td>33,33 %</td><td>34 paris</td></tr>
+            <tr><td>4,00</td><td>25,00 %</td><td>26 paris</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Or chaque cote contient une marge (voir notre guide de la <a href="/blog/cote-paris-sportifs/">cote paris sportifs</a>). Sur un marché à deux issues proposé à 1,90 de chaque côté, un pronostic tiré à pile ou face gagne 50 % du temps, soit 2,63 points sous le seuil. Le pronostiqueur doit d'abord rattraper cet écart avant de rapporter quoi que ce soit.</p>
+
+      <h2 id="reussite">Le taux de réussite ne veut rien dire seul</h2>
+      <p>Un service qui affiche « 76 % de réussite » peut parfaitement perdre de l'argent. C'est exactement le cas relevé par l'étude citée plus bas : le service au meilleur taux de réussite (76,0 % sur 870 pronostics) termine avec un rendement de −1,94 %. Le calcul inverse permet de comprendre pourquoi :</p>
+      <ol>
+        <li>Rendement = réussite × cote moyenne des paris gagnants − 1.</li>
+        <li>−1,94 % = 0,76 × cote − 1, donc cote moyenne ≈ 0,9806 ÷ 0,76 = <strong>1,29</strong> (estimation, en supposant des mises fixes).</li>
+        <li>À cette cote, le seuil est de 1 ÷ 1,29 ≈ 77,5 % : 76 % ne suffit pas.</li>
+      </ol>
+      <p>Un taux de réussite élevé s'obtient facilement en choisissant des favoris à petite cote. Ce qui compte est le <strong>rendement</strong> (gain net ÷ total misé), calculé sur tous les paris, à la cote réellement disponible au moment de la publication.</p>
+
+      <h2 id="abonnement">Ajouter le prix de l'abonnement</h2>
+      <p>L'abonnement est une dépense certaine, alors que le gain des paris est incertain. Il faut donc qu'il soit couvert par le rendement des pronostics. Exemple fictif : 30 € par mois pour 60 pronostics.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Mise par pronostic</th><th scope="col">Total misé par mois</th><th scope="col">Rendement nécessaire pour payer l'abonnement</th><th scope="col">Réussite nécessaire à 1,90</th></tr></thead>
+          <tbody>
+            <tr><td>10 €</td><td>600 €</td><td>+5,00 %</td><td>55,26 %</td></tr>
+            <tr><td>2 €</td><td>120 €</td><td>+25,00 %</td><td>65,79 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Avec de petites mises, l'abonnement pèse plus lourd que la marge du site : à 2 € par pari, il faudrait un rendement de 25 % rien que pour rentrer dans ses frais, un niveau que très peu de parieurs atteignent sur la durée. Formule générale : rendement nécessaire = prix de l'abonnement ÷ total misé sur la période.</p>
+
+      <div class="bonus-side bonus-cta">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="inline-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+
+      <h2 id="hasard">Ce que le hasard produit tout seul</h2>
+      <p>Prenons un parieur qui n'a <strong>aucun avantage</strong> : à la cote 2,00, il gagne 47,5 % de ses paris, soit une espérance de −5 %. Sur une série de paris à mise fixe, la probabilité qu'il soit malgré tout bénéficiaire (loi binomiale) :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Nombre de paris</th><th scope="col">Bénéficiaire par hasard (cote 2,00)</th><th scope="col">Bénéficiaire par hasard (cote 1,90, 50 % de réussite)</th></tr></thead>
+          <tbody>
+            <tr><td>50</td><td>30,97 %</td><td>33,59 %</td></tr>
+            <tr><td>100</td><td>27,38 %</td><td>30,86 %</td></tr>
+            <tr><td>200</td><td>21,80 %</td><td>21,84 %</td></tr>
+            <tr><td>500</td><td>12,22 %</td><td>11,36 %</td></tr>
+            <tr><td>1 000</td><td>5,32 %</td><td>4,68 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Autrement dit, sur 100 pronostiqueurs sans aucun talent qui publient 100 paris chacun, environ 27 à 31 affichent un bilan positif. Ce sont eux que l'on voit, et ils peuvent vendre leurs « résultats » en toute bonne foi. C'est un biais de survie : les autres arrêtent ou changent de nom.</p>
+
+      <h2 id="preuve">Combien de paris pour prouver un avantage</h2>
+      <p>Le rendement observé fluctue autour du vrai rendement. À la cote 2,00, son écart-type vaut environ 2 × √(p × (1 − p)) ÷ √n, soit <strong>±9,99 points</strong> sur 100 paris, ±4,47 sur 500 et ±3,16 sur 1 000. Pour qu'un vrai rendement de +5 % se distingue du zéro avec deux écarts-types de marge, il faut environ :</p>
+      <ul>
+        <li><strong>756 paris</strong> à une cote moyenne de 1,50 ;</li>
+        <li><strong>1 596 paris</strong> à une cote moyenne de 2,00 ;</li>
+        <li><strong>4 956 paris</strong> à une cote moyenne de 4,00.</li>
+      </ul>
+      <p>Plus les cotes sont élevées, plus les résultats varient, et plus l'historique doit être long. Un pronostiqueur qui joue des <a href="/blog/pari-combine/">combinés</a> à grosse cote peut connaître un mois exceptionnel sans que cela prouve quoi que ce soit. C'est la même logique que dans notre article <a href="/blog/paris-sportifs-gagner-a-coup-sur/">paris sportifs : gagner à coup sûr ?</a>.</p>
+
+      <h2 id="etude">Ce que montre le suivi de 165 services de pronostics</h2>
+      <p>Une étude publiée par Tips.GG a suivi 165 services de pronostics football (sites, comptes de réseaux sociaux, chaînes vidéo) du 1<sup>er</sup> janvier au 31 août 2026. Plus de 500 000 pronostics ont été réglés à mise fixe aux cotes relevées, sans retirer la marge moyenne des bookmakers, estimée à 8,19 %. Résultats :</p>
+      <ul>
+        <li><strong>38 services sur 165</strong> étaient bénéficiaires sur la période, soit 23,03 % ; les 127 autres faisaient perdre de l'argent à qui suivait tous leurs pronostics.</li>
+        <li>Le meilleur taux de réussite, 76,0 %, s'accompagnait d'un rendement de −1,94 %.</li>
+        <li>Les propres pronostics de l'auteur de l'étude, suivis avec les mêmes règles : 53,7 % de réussite et −3,96 % de rendement.</li>
+      </ul>
+      <p>Lecture prudente : l'étude couvre huit mois et l'éditeur publie lui-même des pronostics. Mais l'ordre de grandeur rejoint le calcul de la section précédente : une proportion de services bénéficiaires de l'ordre d'un quart est compatible avec ce que le hasard produit sur quelques centaines de paris, et ne permet pas, à elle seule, d'identifier ceux qui ont un vrai avantage.</p>
+
+      <h2 id="verifier">Comment vérifier un pronostiqueur avant de payer</h2>
+      <ol>
+        <li><strong>Exige l'historique complet</strong>, horodaté avant les matchs, avec la cote de chaque pari, et pas une sélection de captures d'écran gagnantes.</li>
+        <li><strong>Calcule le rendement</strong>, pas le taux de réussite : gain net ÷ total misé, sur tous les paris.</li>
+        <li><strong>Compare la cote moyenne au seuil</strong> du tableau ci-dessus.</li>
+        <li><strong>Vérifie le nombre de paris</strong> : en dessous de plusieurs centaines, le résultat dit peu de chose.</li>
+        <li><strong>Vérifie que les cotes étaient disponibles</strong> : une cote publiée qui a baissé avant que tu puisses miser fait fondre le rendement.</li>
+        <li><strong>Intègre l'abonnement</strong> au calcul avec tes mises réelles.</li>
+        <li><strong>Méfie-toi des promesses</strong> de gain garanti, de « paris sûrs » ou de résultats connus à l'avance : personne ne peut garantir l'issue d'un match.</li>
+      </ol>
+      <p>Si tu veux comprendre d'où pourrait venir un vrai avantage, lis nos guides sur le <a href="/blog/value-bet/">value bet</a> et le <a href="/blog/critere-de-kelly/">critère de Kelly</a>. Les mêmes calculs de seuil s'appliquent aux marchés à 1,91 des <a href="/blog/paris-basket/">paris basket</a>. Et quoi que tu décides, fixe un budget avec la <a href="/tuto/gestion-de-bankroll/">gestion de bankroll</a> et consulte la page <a href="/jeu-responsable/">jeu responsable</a> si les pertes s'accumulent.</p>
+
+      <aside class="sources" aria-label="Sources">
+        <p class="src-title">Sources</p>
+        <ul>
+          <li>Tips.GG, étude « 38 of 165 Football Prediction Services Made a Profit Between January and August 2026 », relayée par Coincub (<a href="https://coincub.com/press-releases/tips-gg-study-38-of-165-football-prediction-services-made-a-profit-between-january-and-august-2026/" rel="noopener" target="_blank">coincub.com</a>) : méthode, nombre de services bénéficiaires, taux de réussite et rendements, consulté le 18 décembre 2026.</li>
+          <li>Sporting Life, « Betting Overround Explained » (<a href="https://www.sportinglife.com/free-bets/guides/advanced/overround-explained" rel="noopener" target="_blank">sportinglife.com</a>) : marge et probabilités implicites, consulté le 18 décembre 2026.</li>
+        </ul>
+        <p>L'abonnement, les mises et les cotes sont des exemples fictifs ; les seuils, probabilités binomiales et tailles d'échantillon sont calculés par nos soins. Notre méthode est décrite sur la page <a href="/a-propos/#methode">à propos</a>.</p>
+      </aside>
+
+      <h2 id="faq">Questions fréquentes</h2>
+      <div class="faq">
+        <details open><summary>Quel taux de réussite faut-il pour gagner aux paris sportifs ?</summary><div class="faq-a">Au moins 1 ÷ cote moyenne : 52,63 % à 1,90, 50 % à 2,00, 66,67 % à 1,50. En dessous, tu perds de l'argent quel que soit ton nombre de paris gagnants.</div></details>
+        <details><summary>Un pronostiqueur à 80 % de réussite est-il rentable ?</summary><div class="faq-a">Pas forcément : à une cote moyenne de 1,20, le seuil est de 83,33 %, et 80 % fait perdre de l'argent. Il faut toujours regarder le rendement et la cote moyenne.</div></details>
+        <details><summary>Les pronostiqueurs payants sont-ils fiables ?</summary><div class="faq-a">Certains peuvent avoir un avantage, mais il est difficile à prouver : il faut des centaines, voire des milliers de paris documentés. Dans l'étude de Tips.GG sur 2026, 38 services sur 165 étaient bénéficiaires sur huit mois.</div></details>
+        <details><summary>Comment calculer le rendement d'un pronostiqueur ?</summary><div class="faq-a">Additionne les gains nets de tous ses paris (en comptant les pertes) et divise par le total misé. Avec des mises fixes : rendement = taux de réussite × cote moyenne des gagnants − 1.</div></details>
+        <details><summary>Un abonnement de pronostics peut-il être rentable ?</summary><div class="faq-a">Seulement si le rendement des pronostics couvre aussi son prix. Avec un abonnement fictif de 30 € et 600 € misés par mois, il faut déjà +5 % de rendement pour être à zéro.</div></details>
+        <details><summary>Combien de paris pour juger un pronostiqueur ?</summary><div class="faq-a">Pour distinguer un rendement de +5 % du hasard, il faut de l'ordre de 1 600 paris à une cote moyenne de 2,00, et près de 5 000 à une cote de 4,00.</div></details>
+      </div>
+    </article>
+
+    <aside aria-label="Pour aller plus loin">
+      ﻿<div class="bonus-side">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="side-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+      <div class="card aside-list">
+        <h3>À lire ensuite</h3>
+        <ul>
+          <li><a href="/blog/paris-sportifs-gagner-a-coup-sur/">Gagner à coup sûr ?</a></li>
+          <li><a href="/blog/value-bet/">Value bet</a></li>
+          <li><a href="/blog/critere-de-kelly/">Critère de Kelly</a></li>
+          <li><a href="/blog/paris-long-terme/">Paris à long terme</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section bg-alt">
+  <div class="container">
+    <div class="section-head"><h2>Continue ta <span class="accent">progression</span></h2></div>
+    <div class="grid g3">
+      <a class="card post-card" href="/blog/paris-sportifs-gagner-a-coup-sur/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/quiz-mises-480.avif 480w, /assets/img/photos/opt/quiz-mises-800.avif 800w, /assets/img/photos/opt/quiz-mises-1200.avif 1200w, /assets/img/photos/opt/quiz-mises-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/quiz-mises-480.webp 480w, /assets/img/photos/opt/quiz-mises-800.webp 800w, /assets/img/photos/opt/quiz-mises-1200.webp 1200w, /assets/img/photos/opt/quiz-mises-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/quiz-mises.jpg" alt="Jetons de couleur posés sur un tapis de jeu bleu nuit" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Paris sportifs</span></div>
+        <h3>Gagner à coup sûr ?</h3><p>Ce que les méthodes miracles cachent, calcul à l'appui.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/blog/value-bet/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/quiz-mises-480.avif 480w, /assets/img/photos/opt/quiz-mises-800.avif 800w, /assets/img/photos/opt/quiz-mises-1200.avif 1200w, /assets/img/photos/opt/quiz-mises-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/quiz-mises-480.webp 480w, /assets/img/photos/opt/quiz-mises-800.webp 800w, /assets/img/photos/opt/quiz-mises-1200.webp 1200w, /assets/img/photos/opt/quiz-mises-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/quiz-mises.jpg" alt="Jetons empilés sur un tapis de jeu bleu nuit" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Paris sportifs</span></div>
+        <h3>Value bet</h3><p>Repérer une cote supérieure à la probabilité réelle.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/blog/critere-de-kelly/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/gestion-de-bankroll-480.avif 480w, /assets/img/photos/opt/gestion-de-bankroll-800.avif 800w, /assets/img/photos/opt/gestion-de-bankroll-1200.avif 1200w, /assets/img/photos/opt/gestion-de-bankroll-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/gestion-de-bankroll-480.webp 480w, /assets/img/photos/opt/gestion-de-bankroll-800.webp 800w, /assets/img/photos/opt/gestion-de-bankroll-1200.webp 1200w, /assets/img/photos/opt/gestion-de-bankroll-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/gestion-de-bankroll.jpg" alt="Jetons de casino rangés en piles égales à côté d'un carnet et d'un stylo" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Paris sportifs</span></div>
+        <h3>Critère de Kelly</h3><p>La mise optimale calculée, et pourquoi on n'en mise qu'une fraction.</p><span class="more">Lire</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="f-brand">
+      <a class="logo" href="/"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+      <p>Le site pour apprendre le blackjack et le poker gratuitement : tutos, tableau de stratégie de base et jeux d'entraînement.</p>
+      <p class="f-18"><span class="pill-18">18+</span> Les jeux d'argent comportent des risques : endettement, dépendance. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays ou lis notre page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+    </div>
+    <div><p class="f-title">Apprendre</p><ul><li><a href="/tuto/">Tous les tutos</a></li><li><a href="/tableau/">Tableau de stratégie</a></li><li><a href="/tuto/regles-du-blackjack/">Règles du blackjack</a></li><li><a href="/tuto/compter-les-cartes/">Compter les cartes</a></li><li><a href="/blog/">Blog</a></li></ul></div><div><p class="f-title">Jouer gratuitement</p><ul><li><a href="/jeux/">Jeux de blackjack</a></li><li><a href="/jeux/blackjack/">Blackjack gratuit</a></li><li><a href="/roulette/">Roulette gratuite</a></li><li><a href="/poker/">Poker contre des bots</a></li><li><a href="/poker/texas-holdem/">Texas Hold'em gratuit</a></li></ul></div><div><p class="f-title">Tuto Blackjack</p><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/bonus/">Bonus</a></li><li><a href="/jeu-responsable/">Jeu responsable</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Tuto Blackjack</span><span>Site éducatif indépendant. Contient des liens affiliés.</span></div>
+</footer>
+</div>
+<div class="modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Fermer">×</button>
+    <div class="modal-head"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><h2 id="auth-title">Crée ton compte</h2><p id="auth-sub">Sauvegarde tes scores, ta progression et tes jetons fictifs.</p></div>
+    <div class="auth-providers">
+      <button class="btn btn-provider" type="button" data-provider="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Continuer avec Google</button>
+      <button class="btn btn-provider btn-discord" type="button" data-provider="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.3 20.3 0 0 0 .1 18a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.8 19.8 0 0 0 6-3c.5-5.4-.9-10-3.6-13.6zM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Continuer avec Discord</button>
+    </div>
+    <div class="sep"><span>ou par email</span></div>
+    <form class="auth-form" id="auth-form" novalidate>
+      <label class="field"><span>Adresse email</span><input class="input" type="email" name="email" autocomplete="email" placeholder="toi@exemple.fr" required></label>
+      <button class="btn btn-primary btn-block" type="submit">Recevoir mon lien de connexion</button>
+      <p class="form-note">Pas de mot de passe : on t'envoie un lien magique. En continuant, tu confirmes avoir 18 ans ou plus et acceptes la <a href="/confidentialite/">politique de confidentialité</a>.</p>
+    </form>
+    <p class="auth-switch" id="auth-switch"></p>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="/assets/js/site-5GQDVQX3.js"></script>
+  
+</body>
+</html>

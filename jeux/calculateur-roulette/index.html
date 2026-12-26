@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calculateur roulette : gains, probabilités et espérance</title>
+  <meta name="description" content="Calculateur roulette gratuit : combine tes mises sur la roue européenne ou américaine et vois le gain par numéro, ta probabilité de gagner et l'espérance.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://tutoblackjack.com/jeux/calculateur-roulette/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tuto Blackjack">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Calculateur roulette : gains, probabilités et espérance">
+  <meta property="og:description" content="Calculateur roulette gratuit : combine tes mises sur la roue européenne ou américaine et vois le gain par numéro, ta probabilité de gagner et l'espérance.">
+  <meta property="og:url" content="https://tutoblackjack.com/jeux/calculateur-roulette/">
+  <meta property="og:image" content="https://tutoblackjack.com/assets/img/photos/roulette-europeenne.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Gros plan sur une roue de roulette en bois sombre, la bille blanche arrêtée dans une case rouge près du zéro vert">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calculateur roulette : gains, probabilités et espérance">
+  <meta name="twitter:description" content="Calculateur roulette gratuit : combine tes mises sur la roue européenne ou américaine et vois le gain par numéro, ta probabilité de gagner et l'espérance.">
+  <meta name="twitter:image" content="https://tutoblackjack.com/assets/img/photos/roulette-europeenne.jpg">
+  <meta name="theme-color" content="#070d1c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/css/site-UDWK4G5Z.css">
+  
+  <link rel="modulepreload" href="/assets/js/chunks/chunk-FKJCXGJV.js">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tutoblackjack.com/#org","name":"Tuto Blackjack","url":"https://tutoblackjack.com/","description":"Site éducatif gratuit sur le blackjack, la roulette, le poker et les casinos en ligne : règles, tableau de stratégie de base, guides, avis de casinos et jeux d'entraînement avec jetons fictifs.","logo":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/logo-512.png","width":512,"height":512},"publishingPrinciples":"https://tutoblackjack.com/a-propos/","knowsAbout":["Blackjack","Stratégie de base","Comptage de cartes","Roulette","Texas hold'em","Casino en ligne","Bonus de casino","Machines à sous","Baccarat","Licences de jeux d'argent","Jeu responsable"]},{"@type":"WebSite","@id":"https://tutoblackjack.com/#website","url":"https://tutoblackjack.com/","name":"Tuto Blackjack","alternateName":"TutoBlackjack","inLanguage":"fr","publisher":{"@id":"https://tutoblackjack.com/#org"}},{"@type":"WebPage","@id":"https://tutoblackjack.com/jeux/calculateur-roulette/#webpage","url":"https://tutoblackjack.com/jeux/calculateur-roulette/","name":"Calculateur roulette : gains, probabilités et espérance","description":"Calculateur roulette gratuit : combine tes mises sur la roue européenne ou américaine et vois le gain par numéro, ta probabilité de gagner et l'espérance.","inLanguage":"fr","isPartOf":{"@id":"https://tutoblackjack.com/#website"},"breadcrumb":{"@id":"https://tutoblackjack.com/jeux/calculateur-roulette/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/photos/roulette-europeenne.jpg","width":1600,"height":900},"datePublished":"2026-12-14","dateModified":"2026-12-14"},{"@type":"BreadcrumbList","@id":"https://tutoblackjack.com/jeux/calculateur-roulette/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://tutoblackjack.com/"},{"@type":"ListItem","position":2,"name":"Jeux de blackjack","item":"https://tutoblackjack.com/jeux/"},{"@type":"ListItem","position":3,"name":"Calculateur roulette","item":"https://tutoblackjack.com/jeux/calculateur-roulette/"}]},{"@type":"WebApplication","name":"Calculateur de gains à la roulette Tuto Blackjack","url":"https://tutoblackjack.com/jeux/calculateur-roulette/","image":"https://tutoblackjack.com/assets/img/photos/roulette-europeenne.jpg","description":"Calculateur gratuit de mises à la roulette européenne ou américaine : combinaison de plusieurs mises, gain net pour chaque numéro, probabilité de finir gagnant, à l'équilibre ou perdant, gain et perte maximum, espérance en euros et en pourcentage.","applicationCategory":"EducationalApplication","operatingSystem":"Any","browserRequirements":"JavaScript activé","inLanguage":"fr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"@id":"https://tutoblackjack.com/jeux/calculateur-roulette/#app","publisher":{"@id":"https://tutoblackjack.com/#org"},"mainEntityOfPage":{"@id":"https://tutoblackjack.com/jeux/calculateur-roulette/#webpage"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Comment calculer ses gains à la roulette ?","acceptedAnswer":{"@type":"Answer","text":"Multiplie ta mise par le paiement de la case, puis ajoute ta mise rendue : 10 € en plein payés 35 contre 1 rapportent 350 € de gain net, et tu récupères tes 10 €. Si tu as plusieurs mises, retire celles qui perdent sur le même numéro : c'est ce que fait le calculateur, numéro par numéro."}},{"@type":"Question","name":"Quelle mise a la meilleure probabilité à la roulette ?","acceptedAnswer":{"@type":"Answer","text":"Les chances simples (rouge, noir, pair, impair, manque, passe) : 18 numéros sur 37, soit 48,65 % sur une roue européenne. Mais leur espérance est la même que celle d'un plein : −2,70 % de la mise."}},{"@type":"Question","name":"Miser sur plusieurs cases améliore-t-il mes chances ?","acceptedAnswer":{"@type":"Answer","text":"Cela augmente la probabilité de toucher une case, pas l'espérance. Une partie de tes gains rembourse tes autres mises perdues sur le même tour, et le coût moyen reste 2,70 % du total misé en européenne."}},{"@type":"Question","name":"Pourquoi la roulette américaine coûte-t-elle plus cher ?","acceptedAnswer":{"@type":"Answer","text":"Elle a deux cases vertes, le 0 et le 00, pour les mêmes paiements. Toute mise y perd en moyenne 2/38 de son montant, soit 5,26 %, contre 1/37, soit 2,70 %, sur une roue européenne."}},{"@type":"Question","name":"Le calculateur roulette peut-il prédire le prochain numéro ?","acceptedAnswer":{"@type":"Answer","text":"Non. Chaque tour est indépendant et chaque numéro a la même probabilité. Le calculateur décrit ce que rapporte ta combinaison pour chaque numéro possible, sans rien prédire."}}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="/" aria-label="Tuto Blackjack, accueil"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+    <nav class="nav" aria-label="Navigation principale"><ul><li><a class="nav-link" href="/">Accueil</a></li><li class="has-sub"><a class="nav-link" href="/bonus/" aria-haspopup="true">Bonus<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Bonus</p><ul><li><a href="/bonus/bonus-casino-en-ligne/"><b>Bonus casino en ligne 2027</b><span>Types, wager et comparatif</span></a></li><li><a href="/bonus/bonus-casino-gratuit/"><b>Bonus casino gratuit</b><span>Ce qui est vraiment offert</span></a></li><li><a href="/bonus/casino-en-ligne/"><b>Casino en ligne 2027</b><span>Bien choisir un site sûr</span></a></li><li><a href="/bonus/bonus-sans-depot/"><b>Bonus sans dépôt</b><span>Jouer sans rien déposer</span></a></li><li><a href="/bonus/free-spins/"><b>Free spins</b><span>Les tours gratuits expliqués</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Guides</p><ul><li><a href="/bonus/bonus-de-bienvenue/"><b>Bonus de bienvenue</b><span>Le premier dépôt doublé</span></a></li><li><a href="/bonus/bonus-blackjack/"><b>Bonus blackjack</b><span>Wager et jeux exclus</span></a></li><li><a href="/bonus/cashback-casino/"><b>Cashback casino</b><span>Une part des pertes rendue</span></a></li><li><a href="/casinos/"><b>Comparateur casinos</b><span>Avis sur les grandes marques</span></a></li></ul></div></div><a class="sub-all" href="/bonus/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link active" href="/jeux/" aria-current="page" aria-haspopup="true">Blackjack<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/jeux/blackjack/"><b>Blackjack gratuit</b><span>Une vraie table, jetons fictifs</span></a></li><li><a href="/jeux/entrainement-strategie/"><b>Entraînement éclair</b><span>La bonne décision en 5 secondes</span></a></li><li><a href="/jeux/quiz-blackjack/"><b>Quiz blackjack</b><span>20 questions pour tester tes bases</span></a></li><li><a href="/jeux/compteur-de-cartes/"><b>Compteur de cartes</b><span>Entraîne ton compte Hi-Lo</span></a></li><li><a href="/jeux/total-eclair/"><b>Total éclair</b><span>Calcule la valeur des mains, vite</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-du-blackjack/"><b>Règles du blackjack</b><span>Le guide complet, en 11 min de lecture</span></a></li><li><a href="/tuto/mains-dures-et-souples/"><b>Mains dures et souples</b><span>Compter une main avec un As</span></a></li><li><a href="/tuto/compter-les-cartes/"><b>Compter les cartes</b><span>La méthode Hi-Lo expliquée</span></a></li><li><a href="/tuto/gestion-de-bankroll/"><b>Gestion de bankroll</b><span>Fixer ses mises et ses limites</span></a></li><li><a href="/tuto/variantes-du-blackjack/"><b>Variantes du blackjack</b><span>Européen, américain, live…</span></a></li></ul></div></div><a class="sub-all" href="/jeux/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/roulette/" aria-haspopup="true">Roulette<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/roulette/roulette-europeenne/"><b>Roulette européenne</b><span>Une vraie roue, jetons fictifs</span></a></li><li><a href="/roulette/roulette-americaine/"><b>Roulette américaine</b><span>Avec le double zéro</span></a></li><li><a href="/roulette/quiz-mises/"><b>Quiz des mises</b><span>Combien paie chaque mise ?</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/roulette/regles-de-la-roulette/"><b>Règles de la roulette</b><span>Mises, gains et déroulé d'un tour</span></a></li><li><a href="/roulette/strategies-roulette/"><b>Stratégies de roulette</b><span>Martingale, d'Alembert : la vérité</span></a></li></ul></div></div><a class="sub-all" href="/roulette/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/poker/" aria-haspopup="true">Poker<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/poker/texas-holdem/"><b>Texas Hold'em</b><span>Table de 6 contre 5 bots</span></a></li><li><a href="/poker/heads-up/"><b>Heads-up Hold'em</b><span>Un contre un face à un bot</span></a></li><li><a href="/poker/five-card-draw/"><b>Poker 5 cartes</b><span>Le poker fermé classique</span></a></li><li><a href="/poker/video-poker/"><b>Vidéo poker</b><span>Jacks or Better en solo</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-texas-holdem/"><b>Règles du Texas Hold'em</b><span>La variante de poker la plus répandue</span></a></li><li><a href="/tuto/classement-mains-poker/"><b>Classement des mains</b><span>De la quinte flush royale à la carte haute</span></a></li></ul></div></div><a class="sub-all" href="/poker/">Tout voir</a></div></li><li><a class="nav-link" href="/tableau/">Tableau</a></li><li><a class="nav-link" href="/blog/">Blog</a></li></ul></nav>
+    <div class="topbar-right" id="account">
+      <button class="btn btn-ghost btn-sm" type="button" data-auth="login">Connexion</button>
+      <button class="btn btn-primary btn-sm" type="button" data-auth="signup">Inscription</button>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-controls="mnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Navigation mobile"><a class="mnav-link" href="/">Accueil</a><details class="mnav-group"><summary class="mnav-link">Bonus</summary>
+      <a class="mnav-sub" href="/bonus/">Tout voir</a><a class="mnav-sub" href="/bonus/bonus-casino-en-ligne/">Bonus casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-casino-gratuit/">Bonus casino gratuit</a><a class="mnav-sub" href="/bonus/casino-en-ligne/">Casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-sans-depot/">Bonus sans dépôt</a><a class="mnav-sub" href="/bonus/free-spins/">Free spins</a><a class="mnav-sub" href="/bonus/bonus-de-bienvenue/">Bonus de bienvenue</a><a class="mnav-sub" href="/bonus/bonus-blackjack/">Bonus blackjack</a><a class="mnav-sub" href="/bonus/cashback-casino/">Cashback casino</a><a class="mnav-sub" href="/casinos/">Comparateur casinos</a></details><details class="mnav-group" open><summary class="mnav-link active">Blackjack</summary>
+      <a class="mnav-sub" href="/jeux/">Tout voir</a><a class="mnav-sub" href="/jeux/blackjack/">Blackjack gratuit</a><a class="mnav-sub" href="/jeux/entrainement-strategie/">Entraînement éclair</a><a class="mnav-sub" href="/jeux/quiz-blackjack/">Quiz blackjack</a><a class="mnav-sub" href="/jeux/compteur-de-cartes/">Compteur de cartes</a><a class="mnav-sub" href="/jeux/total-eclair/">Total éclair</a><a class="mnav-sub" href="/tuto/regles-du-blackjack/">Règles du blackjack</a><a class="mnav-sub" href="/tuto/mains-dures-et-souples/">Mains dures et souples</a><a class="mnav-sub" href="/tuto/compter-les-cartes/">Compter les cartes</a><a class="mnav-sub" href="/tuto/gestion-de-bankroll/">Gestion de bankroll</a><a class="mnav-sub" href="/tuto/variantes-du-blackjack/">Variantes du blackjack</a></details><details class="mnav-group"><summary class="mnav-link">Roulette</summary>
+      <a class="mnav-sub" href="/roulette/">Tout voir</a><a class="mnav-sub" href="/roulette/roulette-europeenne/">Roulette européenne</a><a class="mnav-sub" href="/roulette/roulette-americaine/">Roulette américaine</a><a class="mnav-sub" href="/roulette/quiz-mises/">Quiz des mises</a><a class="mnav-sub" href="/roulette/regles-de-la-roulette/">Règles de la roulette</a><a class="mnav-sub" href="/roulette/strategies-roulette/">Stratégies de roulette</a></details><details class="mnav-group"><summary class="mnav-link">Poker</summary>
+      <a class="mnav-sub" href="/poker/">Tout voir</a><a class="mnav-sub" href="/poker/texas-holdem/">Texas Hold'em</a><a class="mnav-sub" href="/poker/heads-up/">Heads-up Hold'em</a><a class="mnav-sub" href="/poker/five-card-draw/">Poker 5 cartes</a><a class="mnav-sub" href="/poker/video-poker/">Vidéo poker</a><a class="mnav-sub" href="/tuto/regles-texas-holdem/">Règles du Texas Hold'em</a><a class="mnav-sub" href="/tuto/classement-mains-poker/">Classement des mains</a></details><a class="mnav-link" href="/tableau/">Tableau</a><a class="mnav-link" href="/blog/">Blog</a>
+    <div class="mnav-auth"><button class="btn btn-ghost" type="button" data-auth="login">Connexion</button><button class="btn btn-primary" type="button" data-auth="signup">Inscription</button></div>
+  </nav>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<nav class="crumbs container" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/jeux/">Jeux de blackjack</a></li><li aria-current="page">Calculateur roulette</li></ol></nav>
+<main id="contenu" tabindex="-1">
+<style>
+  .ct-tool { background: var(--panel); border: 1px solid var(--line2); border-radius: var(--radius); padding: clamp(18px, 3vw, 32px); }
+  .ct-form { display: grid; gap: 16px; }
+  .ct-field label, .ct-bet label { display: block; font-weight: 600; font-size: 14px; color: var(--txt2); margin-bottom: 6px; }
+  .ct-field small { display: block; color: var(--muted); font-size: 12.5px; margin-top: 5px; }
+  .ct-field { max-width: 360px; }
+  .ct-bets { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+  .ct-bet { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px 14px; align-items: end; background: var(--panel2); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 14px 16px; }
+  .ct-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 4px; }
+  .ct-actions p { color: var(--muted); font-size: 13.5px; margin: 0; }
+  .ct-err { color: var(--red); font-weight: 600; margin: 0; }
+  .ct-results { margin-top: clamp(24px, 3vw, 36px); }
+  .ct-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+  .ct-kpi { background: var(--panel2); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 14px 16px; }
+  .ct-kpi span { display: block; color: var(--muted); font-size: 13px; }
+  .ct-kpi b { display: block; font-family: var(--font-title); font-weight: 400; font-size: clamp(24px, 2.6vw, 30px); color: var(--txt); margin-top: 4px; }
+  .ct-kpi small { display: block; color: var(--muted); font-size: 12.5px; margin-top: 2px; }
+  .ct-kpi.is-key { border-color: var(--gold); }
+  .ct-kpi.is-key b { color: var(--gold); }
+  .ct-results .table-wrap { margin-top: 18px; }
+  .sources { margin-top: 2em; padding: 18px 20px; border-radius: var(--radius-sm); background: var(--panel); border: 1px solid var(--line); font-size: 14.5px; line-height: 1.6; color: var(--txt2); }
+  .sources .src-title { margin: 0 0 8px; font-weight: 800; color: var(--txt); font-size: 15px; }
+  .sources ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+</style>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Calculateur <span class="accent">roulette</span></h1>
+    <p class="lead">Place une ou plusieurs mises, comme sur le tapis. Le calculateur roulette te montre ce que tu gagnes ou perds pour chaque numéro, ta probabilité de finir gagnant et ce que coûte ta combinaison en moyenne.</p>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container">
+    <noscript><p class="callout">Active JavaScript pour utiliser le calculateur. Le tableau des gains et des probabilités de chaque mise est dans notre guide des <a href="/roulette/probabilites-roulette/">probabilités à la roulette</a>.</p></noscript>
+    <div class="ct-tool" id="calc-roulette">
+      <form class="ct-form" novalidate>
+        <div class="ct-field">
+          <label for="cro-roue">Roulette</label>
+          <select class="input" id="cro-roue" name="roue">
+            <option value="eu" selected>Européenne (un zéro, 37 cases)</option>
+            <option value="us">Américaine (0 et 00, 38 cases)</option>
+          </select>
+        </div>
+        <ul class="ct-bets" data-bets aria-label="Tes mises"></ul>
+        <p class="ct-err" data-err role="alert" hidden></p>
+        <div class="ct-actions">
+          <button class="btn btn-ghost" type="button" data-add>Ajouter une mise</button>
+          <button class="btn btn-primary btn-lg" type="submit">Calculer mes gains</button>
+          <p>Jusqu'à 10 mises. Calcul exact, sans tirage au hasard.</p>
+        </div>
+      </form>
+
+      <div class="ct-results" data-results hidden aria-live="polite">
+        <h2 class="sr-only">Résultat du calcul</h2>
+        <div class="ct-kpis">
+          <div class="ct-kpi"><span>Total misé</span><b data-r="total">–</b></div>
+          <div class="ct-kpi is-key"><span>Probabilité de finir gagnant</span><b data-r="pgain">–</b><small data-r="ngain"></small></div>
+          <div class="ct-kpi"><span>À l'équilibre</span><b data-r="pnul">–</b><small data-r="nnul"></small></div>
+          <div class="ct-kpi"><span>Probabilité de perdre</span><b data-r="pperte">–</b><small data-r="nperte"></small></div>
+          <div class="ct-kpi"><span>Gain net maximum</span><b data-r="max">–</b></div>
+          <div class="ct-kpi is-key"><span>Espérance</span><b data-r="ev">–</b><small data-r="evpct"></small></div>
+        </div>
+        <div class="table-wrap">
+          <table class="table">
+            <caption>Résultat net selon le numéro sorti</caption>
+            <thead><tr><th scope="col">Résultat net</th><th scope="col">Probabilité</th><th scope="col">Numéros</th></tr></thead>
+            <tbody data-r="detail"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm bg-alt">
+  <div class="container narrow">
+    <article class="prose">
+      <p class="byline"><img class="avatar" src="/assets/img/avatar-tuto-blackjack.webp" alt="" width="38" height="38" decoding="async">Par <a href="/a-propos/#qui">l'équipe Tuto Blackjack</a> · mis à jour le 14 décembre 2026</p>
+      <div class="callout"><b>En bref</b><span>Ce calculateur roulette passe en revue chaque numéro de la roue, additionne ce que rapportent et coûtent toutes tes mises, puis en tire tes chances de finir gagnant et l'espérance de ta combinaison. Quelle que soit la combinaison, l'espérance reste négative : −2,70 % du total misé en européenne, −5,26 % en américaine (−7,89 % pour la mise sur cinq numéros).</span></div>
+
+      <h2>Mode d'emploi du calculateur roulette</h2>
+      <ol>
+        <li><strong>Choisis la roue</strong> : européenne avec un seul zéro, ou américaine avec le 0 et le 00.</li>
+        <li><strong>Règle ta première mise</strong> : son type (plein, cheval, transversale, carré, sixain, douzaine, colonne ou chance simple), sa position sur le tapis et son montant. En américaine, la mise sur les cinq numéros 0-00-1-2-3 se trouve en tête de la liste des carrés.</li>
+        <li><strong>Ajoute d'autres mises</strong> avec le bouton « Ajouter une mise », jusqu'à dix. Chaque mise a un bouton pour la retirer.</li>
+        <li><strong>Calcule.</strong> Tout se fait au clavier : Tab pour passer d'un champ à l'autre, flèches pour les listes, Entrée pour lancer le calcul.</li>
+        <li><strong>Lis le tableau</strong> : il regroupe les numéros qui donnent le même résultat net, du meilleur au pire, avec leur probabilité.</li>
+      </ol>
+
+      <h2>Méthode de calcul : gains et espérance à la roulette</h2>
+      <p>Le calculateur ne tire rien au hasard : il examine les 37 numéros de la roue européenne (38 en américaine), qui ont tous la même probabilité de sortir. Pour chaque numéro, il calcule ton résultat net : chaque mise gagnante rapporte sa mise multipliée par son paiement, chaque mise perdante est retirée. Il regroupe ensuite les numéros par résultat.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Mise</th><th scope="col">Numéros couverts</th><th scope="col">Paiement</th><th scope="col">Probabilité (européenne)</th></tr></thead>
+          <tbody>
+            <tr><td>Plein</td><td>1</td><td>35 contre 1</td><td>1/37 ≈ 2,70 %</td></tr>
+            <tr><td>Cheval</td><td>2</td><td>17 contre 1</td><td>2/37 ≈ 5,41 %</td></tr>
+            <tr><td>Transversale</td><td>3</td><td>11 contre 1</td><td>3/37 ≈ 8,11 %</td></tr>
+            <tr><td>Carré</td><td>4</td><td>8 contre 1</td><td>4/37 ≈ 10,81 %</td></tr>
+            <tr><td>Sixain</td><td>6</td><td>5 contre 1</td><td>6/37 ≈ 16,22 %</td></tr>
+            <tr><td>Douzaine ou colonne</td><td>12</td><td>2 contre 1</td><td>12/37 ≈ 32,43 %</td></tr>
+            <tr><td>Chance simple</td><td>18</td><td>1 contre 1</td><td>18/37 ≈ 48,65 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>L'<strong>espérance</strong> est la moyenne des résultats nets pondérés par leur probabilité. Sur la roue européenne, chaque mise paie comme si la roue avait 36 cases alors qu'elle en a 37 : toute mise perd en moyenne 1/37 de son montant, soit 2,70 %. En américaine, la perte moyenne est de 2/38, soit 5,26 %, et la mise sur les cinq numéros 0, 00, 1, 2 et 3, payée 6 contre 1, monte à 3/38, soit 7,89 %. La règle de la partage, qui rend la moitié des chances simples quand le zéro sort, n'est pas prise en compte : vérifie si ta table l'applique.</p>
+
+      <h2>Trois combinaisons vérifiées à la main</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Mises</th><th scope="col">Calcul</th><th scope="col">Résultat</th></tr></thead>
+          <tbody>
+            <tr><td>Européenne, 1 € en plein sur le 17</td><td>Gain : 1/37 de chance de +35 € ; espérance (35 − 36) ÷ 37</td><td>2,70 % de gagner ; −0,027 € par tour</td></tr>
+            <tr><td>Européenne, 10 € sur rouge + 10 € sur la 1re douzaine</td><td>6 rouges de 1 à 12 : +30 € ; 6 noirs de 1 à 12 : +10 € ; 12 rouges de 13 à 36 : 0 € ; 12 noirs de 13 à 36 et le zéro : −20 €. Espérance (6 × 30 + 6 × 10 − 13 × 20) ÷ 37</td><td>32,4 % de finir gagnant, 35,1 % de perdre ; −0,54 € (−2,70 %)</td></tr>
+            <tr><td>Américaine, 5 € sur les cinq numéros 0-00-1-2-3</td><td>5/38 de chance de +30 € ; espérance (5 × 30 − 33 × 5) ÷ 38</td><td>13,2 % de gagner ; −0,39 € (−7,89 %)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>La deuxième ligne montre l'intérêt de l'outil : en couvrant 24 numéros, la combinaison semble prudente, mais tu ne finis gagnant qu'une fois sur trois environ, et le coût moyen reste exactement 2,70 % des 20 € misés.</p>
+
+      <h2>Ce que le calculateur t'apprend sur les combinaisons</h2>
+      <p>Couvrir plus de numéros augmente ta probabilité de toucher quelque chose, pas ton espérance. Si tu mises sur beaucoup de cases, une partie de tes gains sert à rembourser tes autres mises perdues sur le même tour : le tableau le montre avec les lignes à 0 € ou légèrement positives. Les combinaisons célèbres, comme la <a href="/roulette/james-bond/">stratégie James Bond</a>, changent la forme des résultats mais pas leur moyenne.</p>
+      <p>La roue compte aussi : sur une américaine, chaque combinaison coûte presque deux fois plus cher en moyenne. Compare les deux roues avec la même combinaison pour le voir, puis lis notre comparaison de la <a href="/roulette/roulette-europeenne/">roulette européenne</a> et de la <a href="/roulette/roulette-americaine/">roulette américaine</a>. Les paiements et les cotes sont repris en détail dans notre guide des <a href="/roulette/probabilites-roulette/">probabilités à la roulette</a>.</p>
+      <p>Pour savoir combien de tours ton budget peut encaisser avec une combinaison donnée, utilise le <a href="/jeux/calculateur-risque-de-ruine/">calculateur de risque de ruine</a>. Et si tu joues avec un bonus dont la roulette ne compte qu'en partie, le <a href="/jeux/calculateur-wager/">calculateur de wager</a> te dit combien tu dois miser au total.</p>
+      <p>Le calculateur ne prédit aucun numéro : chaque tour est indépendant du précédent. Fixe ton budget avec notre tuto de <a href="/tuto/gestion-de-bankroll/">gestion de bankroll</a> et retrouve nos conseils sur la page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+
+      <aside class="sources" aria-label="Sources">
+        <p class="src-title">Sources</p>
+        <ul>
+          <li>Michael Shackleford, « Roulette », <em>Wizard of Odds</em> (<a href="https://wizardofodds.com/games/roulette/" rel="noopener" target="_blank">wizardofodds.com</a>, consulté le 14 décembre 2026) : paiements des mises et avantage de la maison de 2,70 % (un zéro), 5,26 % (deux zéros) et 7,89 % pour la mise sur cinq numéros.</li>
+          <li>Calcul direct : probabilité d'une mise = numéros couverts ÷ 37 (ou 38) ; espérance = somme des résultats nets ÷ 37 (ou 38).</li>
+        </ul>
+        <p>Notre façon de vérifier les chiffres est décrite sur la page <a href="/a-propos/#methode">à propos</a>.</p>
+      </aside>
+    </article>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container narrow">
+    <div class="section-head center"><h2>Questions fréquentes</h2></div>
+    <div class="faq">
+      <details open><summary>Comment calculer ses gains à la roulette ?</summary><div class="faq-a">Multiplie ta mise par le paiement de la case, puis ajoute ta mise rendue : 10 € en plein payés 35 contre 1 rapportent 350 € de gain net, et tu récupères tes 10 €. Si tu as plusieurs mises, retire celles qui perdent sur le même numéro : c'est ce que fait le calculateur, numéro par numéro.</div></details>
+      <details><summary>Quelle mise a la meilleure probabilité à la roulette ?</summary><div class="faq-a">Les chances simples (rouge, noir, pair, impair, manque, passe) : 18 numéros sur 37, soit 48,65 % sur une roue européenne. Mais leur espérance est la même que celle d'un plein : −2,70 % de la mise.</div></details>
+      <details><summary>Miser sur plusieurs cases améliore-t-il mes chances ?</summary><div class="faq-a">Cela augmente la probabilité de toucher une case, pas l'espérance. Une partie de tes gains rembourse tes autres mises perdues sur le même tour, et le coût moyen reste 2,70 % du total misé en européenne.</div></details>
+      <details><summary>Pourquoi la roulette américaine coûte-t-elle plus cher ?</summary><div class="faq-a">Elle a deux cases vertes, le 0 et le 00, pour les mêmes paiements. Toute mise y perd en moyenne 2/38 de son montant, soit 5,26 %, contre 1/37, soit 2,70 %, sur une roue européenne.</div></details>
+      <details><summary>Le calculateur roulette peut-il prédire le prochain numéro ?</summary><div class="faq-a">Non. Chaque tour est indépendant et chaque numéro a la même probabilité. Le calculateur décrit ce que rapporte ta combinaison pour chaque numéro possible, sans rien prédire.</div></details>
+    </div>
+  </div>
+</section>
+
+<script>
+(function () {
+  var RED = [1, 3, 5, 7, 9, 12, 14, 16, 18, 19, 21, 23, 25, 27, 30, 32, 34, 36];
+  var DZ = 37;
+  var lbl = function (n) { return n === DZ ? '00' : String(n); };
+  var range = function (a, b) { var r = []; for (var i = a; i <= b; i++) r.push(i); return r; };
+  function catalog(us) {
+    var c = { plein: [], cheval: [], transversale: [], carre: [], sixain: [], douzaine: [], colonne: [], simple: [] };
+    var add = function (t, nums, pay, name) { c[t].push({ nums: nums, pay: pay, name: name || nums.map(lbl).join('-') }); };
+    add('plein', [0], 35); if (us) add('plein', [DZ], 35);
+    range(1, 36).forEach(function (n) { add('plein', [n], 35); });
+    if (us) { add('cheval', [0, DZ], 17); add('cheval', [0, 1], 17); add('cheval', [0, 2], 17); add('cheval', [DZ, 2], 17); add('cheval', [DZ, 3], 17); }
+    else { add('cheval', [0, 1], 17); add('cheval', [0, 2], 17); add('cheval', [0, 3], 17); }
+    range(1, 36).forEach(function (n) { if (n % 3 !== 0) add('cheval', [n, n + 1], 17); if (n <= 33) add('cheval', [n, n + 3], 17); });
+    if (us) { add('transversale', [0, 1, 2], 11); add('transversale', [0, DZ, 2], 11); add('transversale', [DZ, 2, 3], 11); }
+    else { add('transversale', [0, 1, 2], 11); add('transversale', [0, 2, 3], 11); }
+    range(0, 11).forEach(function (k) { add('transversale', [3 * k + 1, 3 * k + 2, 3 * k + 3], 11); });
+    if (us) add('carre', [0, DZ, 1, 2, 3], 6, 'Cinq numéros 0-00-1-2-3 (6 contre 1)');
+    else add('carre', [0, 1, 2, 3], 8);
+    range(1, 32).forEach(function (n) { if (n % 3 !== 0) add('carre', [n, n + 1, n + 3, n + 4], 8); });
+    range(0, 10).forEach(function (k) { add('sixain', range(3 * k + 1, 3 * k + 6), 5, (3 * k + 1) + ' à ' + (3 * k + 6)); });
+    [1, 2, 3].forEach(function (d) { add('douzaine', range(12 * d - 11, 12 * d), 2, (d === 1 ? '1re' : d + 'e') + ' douzaine (' + (12 * d - 11) + ' à ' + 12 * d + ')'); });
+    [1, 2, 3].forEach(function (k) { add('colonne', range(1, 36).filter(function (n) { return n % 3 === k % 3; }), 2, (k === 1 ? '1re' : k + 'e') + ' colonne (' + k + ', ' + (k + 3) + ', ' + (k + 6) + '…)'); });
+    add('simple', RED.slice(), 1, 'Rouge');
+    add('simple', range(1, 36).filter(function (n) { return RED.indexOf(n) < 0; }), 1, 'Noir');
+    add('simple', range(1, 36).filter(function (n) { return n % 2 === 0; }), 1, 'Pair');
+    add('simple', range(1, 36).filter(function (n) { return n % 2 === 1; }), 1, 'Impair');
+    add('simple', range(1, 18), 1, 'Manque (1 à 18)');
+    add('simple', range(19, 36), 1, 'Passe (19 à 36)');
+    return c;
+  }
+  function compute(us, bets) {
+    var cases = us ? range(0, 36).concat([DZ]) : range(0, 36);
+    var total = bets.reduce(function (s, b) { return s + b.amount; }, 0);
+    var groups = {};
+    cases.forEach(function (n) {
+      var net = 0;
+      bets.forEach(function (b) { net += b.bet.nums.indexOf(n) >= 0 ? b.amount * b.bet.pay : -b.amount; });
+      net = Math.round(net * 100) / 100;
+      (groups[net] = groups[net] || []).push(n);
+    });
+    var N = cases.length, ev = 0, pg = 0, pn = 0, pl = 0;
+    var rows = Object.keys(groups).map(Number).sort(function (a, b) { return b - a; }).map(function (net) {
+      var k = groups[net].length; ev += net * k / N;
+      if (net > 0) pg += k; else if (net < 0) pl += k; else pn += k;
+      return { net: net, count: k, nums: groups[net] };
+    });
+    return { N: N, total: total, rows: rows, gain: pg, nul: pn, perte: pl, ev: ev, max: rows[0].net, min: rows[rows.length - 1].net };
+  }
+  if (typeof window !== 'undefined') window.__calcRoulette = { catalog: catalog, compute: compute };
+  if (typeof document === 'undefined') return;
+  var root = document.getElementById('calc-roulette');
+  if (!root) return;
+  var form = root.querySelector('form');
+  var list = root.querySelector('[data-bets]');
+  var err = root.querySelector('[data-err]');
+  var out = root.querySelector('[data-results]');
+  var TYPES = [['plein', 'Plein (1 numéro)'], ['cheval', 'Cheval (2 numéros)'], ['transversale', 'Transversale (3 numéros)'], ['carre', 'Carré (4 numéros)'], ['sixain', 'Sixain (6 numéros)'], ['douzaine', 'Douzaine'], ['colonne', 'Colonne'], ['simple', 'Chance simple']];
+  var cat = catalog(false);
+  var uid = 0;
+  var euro = function (x) { return x.toLocaleString('fr', { minimumFractionDigits: 0, maximumFractionDigits: 2 }) + ' €'; };
+  var signed = function (x) { return (x > 0 ? '+' : x < 0 ? '−' : '') + euro(Math.abs(x)); };
+  var pct = function (k, n) { return (100 * k / n).toLocaleString('fr', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' %'; };
+  var set = function (k, v) { root.querySelector('[data-r="' + k + '"]').textContent = v; };
+  function fillPos(li, keep) {
+    var t = li.querySelector('[data-type]').value, pos = li.querySelector('[data-pos]');
+    var old = keep ? pos.value : null;
+    pos.innerHTML = '';
+    cat[t].forEach(function (b, i) { var o = document.createElement('option'); o.value = i; o.textContent = b.name; pos.appendChild(o); });
+    if (old !== null && old < cat[t].length) pos.value = old;
+  }
+  function addBet(type, posIndex, amount) {
+    if (list.children.length >= 10) return;
+    uid++;
+    var li = document.createElement('li');
+    li.className = 'ct-bet';
+    li.innerHTML = '<div><label for="cro-t' + uid + '">Type de mise</label><select class="input" id="cro-t' + uid + '" data-type></select></div>'
+      + '<div><label for="cro-p' + uid + '">Position</label><select class="input" id="cro-p' + uid + '" data-pos></select></div>'
+      + '<div><label for="cro-m' + uid + '">Montant (€)</label><input class="input" id="cro-m' + uid + '" type="number" inputmode="decimal" min="0.01" step="any" data-amount></div>'
+      + '<div><button class="btn btn-ghost btn-sm" type="button" data-remove>Retirer cette mise</button></div>';
+    var ts = li.querySelector('[data-type]');
+    TYPES.forEach(function (t) { var o = document.createElement('option'); o.value = t[0]; o.textContent = t[1]; ts.appendChild(o); });
+    ts.value = type; fillPos(li, false);
+    li.querySelector('[data-pos]').value = posIndex;
+    li.querySelector('[data-amount]').value = amount;
+    ts.addEventListener('change', function () { fillPos(li, false); });
+    li.querySelector('[data-remove]').addEventListener('click', function () {
+      if (list.children.length > 1) { li.remove(); list.querySelector('select').focus(); }
+    });
+    list.appendChild(li);
+    return li;
+  }
+  form.elements.roue.addEventListener('change', function () {
+    cat = catalog(form.elements.roue.value === 'us');
+    Array.prototype.forEach.call(list.children, function (li) { fillPos(li, true); });
+  });
+  root.querySelector('[data-add]').addEventListener('click', function () {
+    var li = addBet('simple', 0, 10);
+    if (li) li.querySelector('select').focus();
+  });
+  addBet('simple', 0, 10);
+  addBet('douzaine', 0, 10);
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var bets = [], bad = false;
+    Array.prototype.forEach.call(list.children, function (li) {
+      var a = Number(String(li.querySelector('[data-amount]').value).replace(',', '.'));
+      if (!(a > 0)) bad = true;
+      bets.push({ bet: cat[li.querySelector('[data-type]').value][Number(li.querySelector('[data-pos]').value)], amount: a });
+    });
+    if (bad) { err.textContent = 'Vérifie : chaque mise doit avoir un montant supérieur à 0.'; err.hidden = false; out.hidden = true; return; }
+    err.hidden = true;
+    var r = compute(form.elements.roue.value === 'us', bets);
+    set('total', euro(r.total));
+    set('pgain', pct(r.gain, r.N)); set('ngain', r.gain + ' numéros sur ' + r.N);
+    set('pnul', pct(r.nul, r.N)); set('nnul', r.nul + ' numéros sur ' + r.N);
+    set('pperte', pct(r.perte, r.N)); set('nperte', r.perte + ' numéros sur ' + r.N + ', perte maximum ' + euro(-r.min));
+    set('max', r.max > 0 ? signed(r.max) : 'aucun gain possible');
+    set('ev', signed(Math.round(r.ev * 100) / 100));
+    set('evpct', (r.ev < 0 ? '−' : '') + (100 * Math.abs(r.ev) / r.total).toLocaleString('fr', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' % du total misé, par tour');
+    var tb = root.querySelector('[data-r="detail"]');
+    tb.innerHTML = '';
+    r.rows.forEach(function (row) {
+      var tr = document.createElement('tr');
+      [signed(row.net), pct(row.count, r.N) + ' (' + row.count + '/' + r.N + ')', row.nums.map(lbl).join(', ')].forEach(function (v) { var td = document.createElement('td'); td.textContent = v; tr.appendChild(td); });
+      tb.appendChild(tr);
+    });
+    out.hidden = false;
+  });
+})();
+</script>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="f-brand">
+      <a class="logo" href="/"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+      <p>Le site pour apprendre le blackjack et le poker gratuitement : tutos, tableau de stratégie de base et jeux d'entraînement.</p>
+      <p class="f-18"><span class="pill-18">18+</span> Les jeux d'argent comportent des risques : endettement, dépendance. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays ou lis notre page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+    </div>
+    <div><p class="f-title">Apprendre</p><ul><li><a href="/tuto/">Tous les tutos</a></li><li><a href="/tableau/">Tableau de stratégie</a></li><li><a href="/tuto/regles-du-blackjack/">Règles du blackjack</a></li><li><a href="/tuto/compter-les-cartes/">Compter les cartes</a></li><li><a href="/blog/">Blog</a></li></ul></div><div><p class="f-title">Jouer gratuitement</p><ul><li><a href="/jeux/">Jeux de blackjack</a></li><li><a href="/jeux/blackjack/">Blackjack gratuit</a></li><li><a href="/roulette/">Roulette gratuite</a></li><li><a href="/poker/">Poker contre des bots</a></li><li><a href="/poker/texas-holdem/">Texas Hold'em gratuit</a></li></ul></div><div><p class="f-title">Tuto Blackjack</p><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/bonus/">Bonus</a></li><li><a href="/jeu-responsable/">Jeu responsable</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Tuto Blackjack</span><span>Site éducatif indépendant. Contient des liens affiliés.</span></div>
+</footer>
+</div>
+<div class="modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Fermer">×</button>
+    <div class="modal-head"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><h2 id="auth-title">Crée ton compte</h2><p id="auth-sub">Sauvegarde tes scores, ta progression et tes jetons fictifs.</p></div>
+    <div class="auth-providers">
+      <button class="btn btn-provider" type="button" data-provider="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Continuer avec Google</button>
+      <button class="btn btn-provider btn-discord" type="button" data-provider="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.3 20.3 0 0 0 .1 18a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.8 19.8 0 0 0 6-3c.5-5.4-.9-10-3.6-13.6zM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Continuer avec Discord</button>
+    </div>
+    <div class="sep"><span>ou par email</span></div>
+    <form class="auth-form" id="auth-form" novalidate>
+      <label class="field"><span>Adresse email</span><input class="input" type="email" name="email" autocomplete="email" placeholder="toi@exemple.fr" required></label>
+      <button class="btn btn-primary btn-block" type="submit">Recevoir mon lien de connexion</button>
+      <p class="form-note">Pas de mot de passe : on t'envoie un lien magique. En continuant, tu confirmes avoir 18 ans ou plus et acceptes la <a href="/confidentialite/">politique de confidentialité</a>.</p>
+    </form>
+    <p class="auth-switch" id="auth-switch"></p>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="/assets/js/site-5GQDVQX3.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Double chance : calcul de la cote, 1N, N2 et 12</title>
+  <meta name="description" content="Pari double chance expliqué : 1N, N2 et 12, formule de la cote à partir du 1N2, mises pour la reproduire, marge, combinés et comparaison avec le remboursé si nul.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://tutoblackjack.com/blog/pari-double-chance/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tuto Blackjack">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Pari double chance : comment se calcule la cote 1N, N2 ou 12, et ce qu'elle coûte vraiment">
+  <meta property="og:description" content="Pari double chance expliqué : 1N, N2 et 12, formule de la cote à partir du 1N2, mises pour la reproduire, marge, combinés et comparaison avec le remboursé si nul.">
+  <meta property="og:url" content="https://tutoblackjack.com/blog/pari-double-chance/">
+  <meta property="og:image" content="https://tutoblackjack.com/assets/img/photos/quiz-mises.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Jetons de couleur posés sur les cases et les lignes d'un tapis de jeu bleu nuit, comme plusieurs issues couvertes à la fois">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pari double chance : comment se calcule la cote 1N, N2 ou 12, et ce qu'elle coûte vraiment">
+  <meta name="twitter:description" content="Pari double chance expliqué : 1N, N2 et 12, formule de la cote à partir du 1N2, mises pour la reproduire, marge, combinés et comparaison avec le remboursé si nul.">
+  <meta name="twitter:image" content="https://tutoblackjack.com/assets/img/photos/quiz-mises.jpg">
+  <meta name="theme-color" content="#070d1c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/img/photos/quiz-mises.jpg" imagesrcset="/assets/img/photos/opt/quiz-mises-480.avif 480w, /assets/img/photos/opt/quiz-mises-800.avif 800w, /assets/img/photos/opt/quiz-mises-1200.avif 1200w, /assets/img/photos/opt/quiz-mises-1600.avif 1600w" imagesizes="(max-width: 1240px) 100vw, 1200px" type="image/avif" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/site-UDWK4G5Z.css">
+  <link rel="stylesheet" href="/assets/css/blog-QE37CF32.css">
+  <link rel="modulepreload" href="/assets/js/chunks/chunk-FKJCXGJV.js">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tutoblackjack.com/#org","name":"Tuto Blackjack","url":"https://tutoblackjack.com/","description":"Site éducatif gratuit sur le blackjack, la roulette, le poker et les casinos en ligne : règles, tableau de stratégie de base, guides, avis de casinos et jeux d'entraînement avec jetons fictifs.","logo":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/logo-512.png","width":512,"height":512},"publishingPrinciples":"https://tutoblackjack.com/a-propos/","knowsAbout":["Blackjack","Stratégie de base","Comptage de cartes","Roulette","Texas hold'em","Casino en ligne","Bonus de casino","Machines à sous","Baccarat","Licences de jeux d'argent","Jeu responsable"]},{"@type":"WebSite","@id":"https://tutoblackjack.com/#website","url":"https://tutoblackjack.com/","name":"Tuto Blackjack","alternateName":"TutoBlackjack","inLanguage":"fr","publisher":{"@id":"https://tutoblackjack.com/#org"}},{"@type":"WebPage","@id":"https://tutoblackjack.com/blog/pari-double-chance/#webpage","url":"https://tutoblackjack.com/blog/pari-double-chance/","name":"Double chance : calcul de la cote, 1N, N2 et 12","description":"Pari double chance expliqué : 1N, N2 et 12, formule de la cote à partir du 1N2, mises pour la reproduire, marge, combinés et comparaison avec le remboursé si nul.","inLanguage":"fr","isPartOf":{"@id":"https://tutoblackjack.com/#website"},"breadcrumb":{"@id":"https://tutoblackjack.com/blog/pari-double-chance/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/photos/quiz-mises.jpg","width":1600,"height":900},"datePublished":"2026-12-18","dateModified":"2026-12-18"},{"@type":"BreadcrumbList","@id":"https://tutoblackjack.com/blog/pari-double-chance/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://tutoblackjack.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tutoblackjack.com/blog/"},{"@type":"ListItem","position":3,"name":"Double chance","item":"https://tutoblackjack.com/blog/pari-double-chance/"}]},{"@type":"BlogPosting","@id":"https://tutoblackjack.com/blog/pari-double-chance/#article","headline":"Pari double chance : comment se calcule la cote 1N, N2 ou 12, et ce qu'elle coûte vraiment","description":"Le pari double chance couvre deux issues sur trois. Formule de la cote, reproduction avec deux paris simples, marge, combinés de doubles chances et comparaison avec le 1N2 et le remboursé si nul.","image":"https://tutoblackjack.com/assets/img/photos/quiz-mises.jpg","datePublished":"2026-12-18T09:00:00+01:00","dateModified":"2026-12-18T09:00:00+01:00","inLanguage":"fr","author":{"@id":"https://tutoblackjack.com/#org"},"publisher":{"@id":"https://tutoblackjack.com/#org"},"mainEntityOfPage":{"@id":"https://tutoblackjack.com/blog/pari-double-chance/#webpage"},"isPartOf":{"@type":"Blog","@id":"https://tutoblackjack.com/blog/#blog","name":"Blog Tuto Blackjack","url":"https://tutoblackjack.com/blog/"},"articleSection":"Paris sportifs","keywords":"double chance, pari double chance, double chance 1N, double chance 12, double chance N2, cote double chance, calcul double chance, 1X X2 12"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qu'est-ce qu'un pari double chance ?","acceptedAnswer":{"@type":"Answer","text":"C'est un pari qui couvre deux des trois issues d'un match : 1N (domicile ou nul), N2 (nul ou extérieur) ou 12 (une victoire, peu importe laquelle). Il ne perd que sur la troisième issue."}},{"@type":"Question","name":"Comment calculer la cote d'une double chance ?","acceptedAnswer":{"@type":"Answer","text":"Multiplie les deux cotes couvertes et divise par leur somme. Avec 2,10 pour la victoire et 3,40 pour le nul : 2,10 × 3,40 ÷ 5,50 = 1,30."}},{"@type":"Question","name":"Que veut dire double chance 12 ?","acceptedAnswer":{"@type":"Answer","text":"Le pari 12 gagne si l'une des deux équipes gagne, quelle qu'elle soit. Il ne perd qu'en cas de match nul à la fin du temps réglementaire."}},{"@type":"Question","name":"La double chance est-elle rentable ?","acceptedAnswer":{"@type":"Answer","text":"Pas plus qu'un autre pari. Sa cote déduite du 1N2 contient la même marge : sur notre exemple, l'espérance est de −4,59 € pour 100 €, exactement comme le pari simple. Elle gagne plus souvent, mais moins à chaque fois."}},{"@type":"Question","name":"Double chance ou remboursé si nul, quelle différence ?","acceptedAnswer":{"@type":"Answer","text":"En cas de nul, la double chance 1N est gagnante (à petite cote) alors que le remboursé si nul rend seulement la mise. En échange, le remboursé si nul paie davantage quand l'équipe choisie gagne : 1,48 contre 1,30 dans notre exemple."}},{"@type":"Question","name":"Les prolongations comptent-elles en double chance ?","acceptedAnswer":{"@type":"Answer","text":"En général non : la double chance est réglée sur le score à la fin du temps réglementaire. Vérifie le règlement des paris du site pour chaque compétition."}}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="/" aria-label="Tuto Blackjack, accueil"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+    <nav class="nav" aria-label="Navigation principale"><ul><li><a class="nav-link" href="/">Accueil</a></li><li class="has-sub"><a class="nav-link" href="/bonus/" aria-haspopup="true">Bonus<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Bonus</p><ul><li><a href="/bonus/bonus-casino-en-ligne/"><b>Bonus casino en ligne 2027</b><span>Types, wager et comparatif</span></a></li><li><a href="/bonus/bonus-casino-gratuit/"><b>Bonus casino gratuit</b><span>Ce qui est vraiment offert</span></a></li><li><a href="/bonus/casino-en-ligne/"><b>Casino en ligne 2027</b><span>Bien choisir un site sûr</span></a></li><li><a href="/bonus/bonus-sans-depot/"><b>Bonus sans dépôt</b><span>Jouer sans rien déposer</span></a></li><li><a href="/bonus/free-spins/"><b>Free spins</b><span>Les tours gratuits expliqués</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Guides</p><ul><li><a href="/bonus/bonus-de-bienvenue/"><b>Bonus de bienvenue</b><span>Le premier dépôt doublé</span></a></li><li><a href="/bonus/bonus-blackjack/"><b>Bonus blackjack</b><span>Wager et jeux exclus</span></a></li><li><a href="/bonus/cashback-casino/"><b>Cashback casino</b><span>Une part des pertes rendue</span></a></li><li><a href="/casinos/"><b>Comparateur casinos</b><span>Avis sur les grandes marques</span></a></li></ul></div></div><a class="sub-all" href="/bonus/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/jeux/" aria-haspopup="true">Blackjack<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/jeux/blackjack/"><b>Blackjack gratuit</b><span>Une vraie table, jetons fictifs</span></a></li><li><a href="/jeux/entrainement-strategie/"><b>Entraînement éclair</b><span>La bonne décision en 5 secondes</span></a></li><li><a href="/jeux/quiz-blackjack/"><b>Quiz blackjack</b><span>20 questions pour tester tes bases</span></a></li><li><a href="/jeux/compteur-de-cartes/"><b>Compteur de cartes</b><span>Entraîne ton compte Hi-Lo</span></a></li><li><a href="/jeux/total-eclair/"><b>Total éclair</b><span>Calcule la valeur des mains, vite</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-du-blackjack/"><b>Règles du blackjack</b><span>Le guide complet, en 11 min de lecture</span></a></li><li><a href="/tuto/mains-dures-et-souples/"><b>Mains dures et souples</b><span>Compter une main avec un As</span></a></li><li><a href="/tuto/compter-les-cartes/"><b>Compter les cartes</b><span>La méthode Hi-Lo expliquée</span></a></li><li><a href="/tuto/gestion-de-bankroll/"><b>Gestion de bankroll</b><span>Fixer ses mises et ses limites</span></a></li><li><a href="/tuto/variantes-du-blackjack/"><b>Variantes du blackjack</b><span>Européen, américain, live…</span></a></li></ul></div></div><a class="sub-all" href="/jeux/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/roulette/" aria-haspopup="true">Roulette<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/roulette/roulette-europeenne/"><b>Roulette européenne</b><span>Une vraie roue, jetons fictifs</span></a></li><li><a href="/roulette/roulette-americaine/"><b>Roulette américaine</b><span>Avec le double zéro</span></a></li><li><a href="/roulette/quiz-mises/"><b>Quiz des mises</b><span>Combien paie chaque mise ?</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/roulette/regles-de-la-roulette/"><b>Règles de la roulette</b><span>Mises, gains et déroulé d'un tour</span></a></li><li><a href="/roulette/strategies-roulette/"><b>Stratégies de roulette</b><span>Martingale, d'Alembert : la vérité</span></a></li></ul></div></div><a class="sub-all" href="/roulette/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/poker/" aria-haspopup="true">Poker<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/poker/texas-holdem/"><b>Texas Hold'em</b><span>Table de 6 contre 5 bots</span></a></li><li><a href="/poker/heads-up/"><b>Heads-up Hold'em</b><span>Un contre un face à un bot</span></a></li><li><a href="/poker/five-card-draw/"><b>Poker 5 cartes</b><span>Le poker fermé classique</span></a></li><li><a href="/poker/video-poker/"><b>Vidéo poker</b><span>Jacks or Better en solo</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-texas-holdem/"><b>Règles du Texas Hold'em</b><span>La variante de poker la plus répandue</span></a></li><li><a href="/tuto/classement-mains-poker/"><b>Classement des mains</b><span>De la quinte flush royale à la carte haute</span></a></li></ul></div></div><a class="sub-all" href="/poker/">Tout voir</a></div></li><li><a class="nav-link" href="/tableau/">Tableau</a></li><li><a class="nav-link active" href="/blog/" aria-current="page">Blog</a></li></ul></nav>
+    <div class="topbar-right" id="account">
+      <button class="btn btn-ghost btn-sm" type="button" data-auth="login">Connexion</button>
+      <button class="btn btn-primary btn-sm" type="button" data-auth="signup">Inscription</button>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-controls="mnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Navigation mobile"><a class="mnav-link" href="/">Accueil</a><details class="mnav-group"><summary class="mnav-link">Bonus</summary>
+      <a class="mnav-sub" href="/bonus/">Tout voir</a><a class="mnav-sub" href="/bonus/bonus-casino-en-ligne/">Bonus casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-casino-gratuit/">Bonus casino gratuit</a><a class="mnav-sub" href="/bonus/casino-en-ligne/">Casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-sans-depot/">Bonus sans dépôt</a><a class="mnav-sub" href="/bonus/free-spins/">Free spins</a><a class="mnav-sub" href="/bonus/bonus-de-bienvenue/">Bonus de bienvenue</a><a class="mnav-sub" href="/bonus/bonus-blackjack/">Bonus blackjack</a><a class="mnav-sub" href="/bonus/cashback-casino/">Cashback casino</a><a class="mnav-sub" href="/casinos/">Comparateur casinos</a></details><details class="mnav-group"><summary class="mnav-link">Blackjack</summary>
+      <a class="mnav-sub" href="/jeux/">Tout voir</a><a class="mnav-sub" href="/jeux/blackjack/">Blackjack gratuit</a><a class="mnav-sub" href="/jeux/entrainement-strategie/">Entraînement éclair</a><a class="mnav-sub" href="/jeux/quiz-blackjack/">Quiz blackjack</a><a class="mnav-sub" href="/jeux/compteur-de-cartes/">Compteur de cartes</a><a class="mnav-sub" href="/jeux/total-eclair/">Total éclair</a><a class="mnav-sub" href="/tuto/regles-du-blackjack/">Règles du blackjack</a><a class="mnav-sub" href="/tuto/mains-dures-et-souples/">Mains dures et souples</a><a class="mnav-sub" href="/tuto/compter-les-cartes/">Compter les cartes</a><a class="mnav-sub" href="/tuto/gestion-de-bankroll/">Gestion de bankroll</a><a class="mnav-sub" href="/tuto/variantes-du-blackjack/">Variantes du blackjack</a></details><details class="mnav-group"><summary class="mnav-link">Roulette</summary>
+      <a class="mnav-sub" href="/roulette/">Tout voir</a><a class="mnav-sub" href="/roulette/roulette-europeenne/">Roulette européenne</a><a class="mnav-sub" href="/roulette/roulette-americaine/">Roulette américaine</a><a class="mnav-sub" href="/roulette/quiz-mises/">Quiz des mises</a><a class="mnav-sub" href="/roulette/regles-de-la-roulette/">Règles de la roulette</a><a class="mnav-sub" href="/roulette/strategies-roulette/">Stratégies de roulette</a></details><details class="mnav-group"><summary class="mnav-link">Poker</summary>
+      <a class="mnav-sub" href="/poker/">Tout voir</a><a class="mnav-sub" href="/poker/texas-holdem/">Texas Hold'em</a><a class="mnav-sub" href="/poker/heads-up/">Heads-up Hold'em</a><a class="mnav-sub" href="/poker/five-card-draw/">Poker 5 cartes</a><a class="mnav-sub" href="/poker/video-poker/">Vidéo poker</a><a class="mnav-sub" href="/tuto/regles-texas-holdem/">Règles du Texas Hold'em</a><a class="mnav-sub" href="/tuto/classement-mains-poker/">Classement des mains</a></details><a class="mnav-link" href="/tableau/">Tableau</a><a class="mnav-link active" href="/blog/">Blog</a>
+    <div class="mnav-auth"><button class="btn btn-ghost" type="button" data-auth="login">Connexion</button><button class="btn btn-primary" type="button" data-auth="signup">Inscription</button></div>
+  </nav>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<nav class="crumbs container" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Double chance</li></ol></nav>
+<main id="contenu" tabindex="-1">
+<section class="page-hero post-hero">
+  <div class="container">
+    <div class="row"><span class="badge">Paris sportifs</span><span class="badge">Calcul</span></div>
+    <h1>Double chance : <span class="accent">calcul de la cote</span>, 1N, N2 et 12</h1>
+    <p class="lead">La double chance rassure : deux issues sur trois couvertes, un pari qui gagne souvent. Mais sa cote se déduit exactement du 1N2, marge comprise. Voici comment la calculer, la vérifier, et ce qu'elle devient dans un combiné.</p>
+    <div class="byline"><img class="avatar" src="/assets/img/avatar-tuto-blackjack.webp" alt="" width="38" height="38" decoding="async"><span>Par <a href="/a-propos/#qui"><b>Tuto Blackjack</b></a></span><span>·</span><span>Mis à jour le <time datetime="2026-12-18">18 décembre 2026</time></span><span>·</span><span>9 min de lecture</span></div>
+    <figure class="hero-figure post-cover">
+      <picture><source type="image/avif" srcset="/assets/img/photos/opt/quiz-mises-480.avif 480w, /assets/img/photos/opt/quiz-mises-800.avif 800w, /assets/img/photos/opt/quiz-mises-1200.avif 1200w, /assets/img/photos/opt/quiz-mises-1600.avif 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><source type="image/webp" srcset="/assets/img/photos/opt/quiz-mises-480.webp 480w, /assets/img/photos/opt/quiz-mises-800.webp 800w, /assets/img/photos/opt/quiz-mises-1200.webp 1200w, /assets/img/photos/opt/quiz-mises-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><img src="/assets/img/photos/quiz-mises.jpg" alt="Jetons de couleur posés sur les cases et les lignes d'un tapis de jeu bleu nuit, comme plusieurs issues couvertes à la fois" width="1600" height="900" fetchpriority="high" decoding="async"></picture>
+    </figure>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container article-layout">
+    <article class="prose">
+      <p>Le <strong>pari double chance</strong> couvre deux des trois issues d'un match : victoire de l'équipe à domicile ou nul (<strong>1N</strong>), nul ou victoire de l'équipe à l'extérieur (<strong>N2</strong>), ou victoire de l'une des deux équipes (<strong>12</strong>). Tu gagnes plus souvent qu'avec un pari 1N2 classique, et tu es payé moins.</p>
+      <p>Ce guide donne la formule qui relie la cote double chance aux cotes 1N2, montre comment reproduire le même pari avec deux mises séparées, et chiffre ce que la marge du site devient quand on empile plusieurs doubles chances. Toutes les cotes et le match utilisés sont des exemples fictifs.</p>
+
+      <div class="answer"><b>La réponse</b><span>La cote double chance se calcule à partir des deux cotes couvertes : <strong>cote DC = (cote 1 × cote N) ÷ (cote 1 + cote N)</strong>. Avec un 1N2 fictif à 2,10 / 3,40 / 3,60, la double chance 1N vaut 2,10 × 3,40 ÷ 5,50 = <strong>1,30</strong>, la N2 <strong>1,75</strong> et la 12 <strong>1,33</strong>. La double chance ne réduit pas la marge du site : sur ce match, elle coûte en moyenne la même part de la mise (environ 4,6 %) que le pari simple.</span></div>
+
+      <nav class="toc" aria-label="Sommaire">
+        <h2>Sommaire</h2>
+        <ol>
+          <li><a href="#definition">Les trois doubles chances : 1N, N2, 12</a></li>
+          <li><a href="#calcul">Calculer la cote double chance</a></li>
+          <li><a href="#reproduire">Reproduire une double chance avec deux paris</a></li>
+          <li><a href="#marge">Double chance et marge du site</a></li>
+          <li><a href="#comparer">Double chance, 1N2 ou remboursé si nul ?</a></li>
+          <li><a href="#douze">Le cas de la double chance 12</a></li>
+          <li><a href="#combine">Les doubles chances dans un combiné</a></li>
+          <li><a href="#erreurs">Les erreurs fréquentes</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="definition">Les trois paris double chance : 1N, N2 et 12</h2>
+      <p>La double chance s'appuie sur le marché 1N2 (on lit aussi 1X, X2 et 12, c'est la même chose). Chaque variante ne perd que sur une seule issue :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Pari</th><th scope="col">A gagne</th><th scope="col">Match nul</th><th scope="col">B gagne</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1N</strong> (A ou nul)</td><td>Gagné</td><td>Gagné</td><td>Perdu</td></tr>
+            <tr><td><strong>N2</strong> (nul ou B)</td><td>Perdu</td><td>Gagné</td><td>Gagné</td></tr>
+            <tr><td><strong>12</strong> (A ou B)</td><td>Gagné</td><td>Perdu</td><td>Gagné</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Le résultat retenu est en général celui du temps réglementaire : prolongations et tirs au but ne comptent pas, sauf mention contraire dans le règlement du site. Ne confonds pas non plus double chance et « double pari », qui est un combiné de deux sélections sur deux matchs différents (voir notre guide du <a href="/blog/pari-combine/">pari combiné</a>).</p>
+
+      <h2 id="calcul">Comment calculer la cote double chance</h2>
+      <p>Une cote décimale est l'inverse d'une probabilité implicite (le détail est dans notre guide de la <a href="/blog/cote-paris-sportifs/">cote paris sportifs</a>). Couvrir deux issues revient à additionner leurs probabilités implicites, puis à reprendre l'inverse :</p>
+      <div class="callout"><b>La formule</b><span><strong>Cote DC = 1 ÷ (1 ÷ cote<sub>x</sub> + 1 ÷ cote<sub>y</sub>) = (cote<sub>x</sub> × cote<sub>y</sub>) ÷ (cote<sub>x</sub> + cote<sub>y</sub>)</strong>, où x et y sont les deux issues couvertes.</span></div>
+      <p>Prenons un match fictif entre l'équipe A (à domicile) et l'équipe B, coté <strong>2,10 / 3,40 / 3,60</strong>. La somme des probabilités implicites vaut 47,62 % + 29,41 % + 27,78 % = 104,81 % : la marge du site est de 4,81 %. On peut alors comparer la cote déduite des cotes affichées et la cote « juste », calculée après avoir retiré la marge :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Double chance</th><th scope="col">Calcul</th><th scope="col">Cote déduite</th><th scope="col">Probabilité sans marge</th><th scope="col">Cote juste</th></tr></thead>
+          <tbody>
+            <tr><td>1N</td><td>2,10 × 3,40 ÷ 5,50</td><td><strong>1,30</strong></td><td>73,50 %</td><td>1,36</td></tr>
+            <tr><td>N2</td><td>3,40 × 3,60 ÷ 7,00</td><td><strong>1,75</strong></td><td>54,57 %</td><td>1,83</td></tr>
+            <tr><td>12</td><td>2,10 × 3,60 ÷ 5,70</td><td><strong>1,33</strong></td><td>71,94 %</td><td>1,39</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Les sites cotent souvent la double chance comme un marché à part, avec sa propre marge. Le calcul te sert donc de point de comparaison : si la cote double chance affichée est <strong>inférieure</strong> à la cote déduite (par exemple 1,25 au lieu de 1,30 pour le 1N), tu paies plus cher que si tu reproduisais le pari toi-même avec deux paris simples.</p>
+
+      <h2 id="reproduire">Reproduire une double chance avec deux paris simples</h2>
+      <p>On peut obtenir exactement la cote déduite en répartissant la mise entre les deux issues, en proportion inverse de leurs cotes :</p>
+      <div class="callout"><b>Répartition</b><span><strong>Mise sur x = M × cote<sub>y</sub> ÷ (cote<sub>x</sub> + cote<sub>y</sub>)</strong> et <strong>mise sur y = M × cote<sub>x</sub> ÷ (cote<sub>x</sub> + cote<sub>y</sub>)</strong>.</span></div>
+      <p>Pour un 1N de 100 € sur notre match fictif :</p>
+      <ol>
+        <li>Mise sur A (cote 2,10) : 100 × 3,40 ÷ 5,50 = <strong>61,82 €</strong>.</li>
+        <li>Mise sur le nul (cote 3,40) : 100 × 2,10 ÷ 5,50 = <strong>38,18 €</strong>.</li>
+        <li>Si A gagne : 61,82 × 2,10 = 129,82 €. Si nul : 38,18 × 3,40 = 129,82 €. Si B gagne : 0 €.</li>
+        <li>Cote équivalente : 129,82 ÷ 100 = <strong>1,298</strong>, la cote déduite du tableau.</li>
+      </ol>
+      <p>Pour le N2, la même méthode donne 51,43 € sur le nul et 48,57 € sur B, pour un retour de 174,86 € dans les deux cas. En pratique, les arrondis au centime ou à l'euro déplacent légèrement ces montants, comme pour un <a href="/blog/surebet/">surebet</a>.</p>
+
+      <h2 id="marge">Double chance et marge du site : le coût ne disparaît pas</h2>
+      <p>Une idée répandue veut que la double chance soit un pari « prudent ». Elle est moins risquée au sens où elle perd moins souvent, mais elle n'est pas moins chère. Si l'on prend comme référence les probabilités sans marge de notre exemple (45,43 % pour A, 28,06 % pour le nul, 26,50 % pour B), l'espérance pour 100 € misés vaut :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Pari (100 €)</th><th scope="col">Cote</th><th scope="col">Probabilité de gagner</th><th scope="col">Retour moyen</th><th scope="col">Espérance</th></tr></thead>
+          <tbody>
+            <tr><td>Victoire de A (1)</td><td>2,10</td><td>45,43 %</td><td>95,41 €</td><td>−4,59 €</td></tr>
+            <tr><td>Double chance 1N</td><td>1,298</td><td>73,50 %</td><td>95,41 €</td><td>−4,59 €</td></tr>
+            <tr><td>Double chance 12</td><td>1,326</td><td>71,94 %</td><td>95,41 €</td><td>−4,59 €</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>L'espérance est identique parce que la cote déduite contient exactement la même marge que les cotes 1N2 dont elle vient. Ce qui change, c'est la <strong>dispersion</strong> : la double chance gagne souvent de petites sommes, le pari simple gagne rarement de plus grosses sommes. Si le site applique une marge plus forte sur son marché double chance, l'espérance devient même plus mauvaise que celle du pari simple.</p>
+
+      <div class="bonus-side bonus-cta">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="inline-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+
+      <h2 id="comparer">Double chance, 1N2 ou remboursé si nul ?</h2>
+      <p>Trois façons de soutenir l'équipe A sur le même match fictif, pour 10 € misés :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Pari sur A (10 €)</th><th scope="col">Cote</th><th scope="col">A gagne</th><th scope="col">Match nul</th><th scope="col">B gagne</th></tr></thead>
+          <tbody>
+            <tr><td>1N2 : victoire de A</td><td>2,10</td><td>+11,00 €</td><td>−10 €</td><td>−10 €</td></tr>
+            <tr><td><a href="/blog/pari-rembourse-si-nul/">Remboursé si nul</a></td><td>1,48</td><td>+4,82 €</td><td>0 €</td><td>−10 €</td></tr>
+            <tr><td>Double chance 1N</td><td>1,30</td><td>+2,98 €</td><td>+2,98 €</td><td>−10 €</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Les trois perdent 10 € si B gagne. La différence porte sur ce que tu reçois en cas de victoire de A ou de nul : plus tu te protèges contre le nul, moins tu gagnes quand A s'impose. Le remboursé si nul (2,10 × (1 − 1 ÷ 3,40) = 1,48) se situe entre les deux. Aucun des trois n'est « meilleur » en soi : à cotes déduites du même 1N2, leur espérance est la même. Tout dépend de ta propre estimation de la probabilité du nul, qui est la seule chose qui distingue réellement ces paris (voir notre guide du <a href="/blog/value-bet/">value bet</a>).</p>
+
+      <h2 id="douze">Le cas de la double chance 12</h2>
+      <p>Le 12 parie contre le match nul. Sa cote dépend donc surtout de la probabilité de nul que le site estime. Sur notre exemple, le nul est coté 3,40, soit 28,06 % sans marge, et le 12 vaut 1,33.</p>
+      <p>Un modèle de Poisson simple (1,5 but attendu pour A, 1,1 pour B, le même que dans notre guide des <a href="/blog/types-de-paris-sportifs/">types de paris sportifs</a>) donne une probabilité de nul plus basse, 25,77 %, soit une cote juste de 1,35 pour le 12. Mais ce modèle est connu pour sous-estimer les nuls et les 0-0 : l'écart ne prouve donc pas que le 12 est sous-évalué. Il montre seulement que la double chance 12 est entièrement un pari sur la fréquence des nuls, sujet sur lequel les modèles simples sont les plus fragiles (notre page sur le <a href="/blog/pari-score-exact/">pari score exact</a> détaille cette correction).</p>
+
+      <h2 id="combine">Les doubles chances dans un combiné</h2>
+      <p>Une cote de 1,30 paraît peu intéressante seule, d'où la tentation d'en combiner plusieurs. Prenons, pour l'exemple, des matchs indépendants tous cotés comme notre match fictif, avec à chaque fois une double chance 1N à 1,298 :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Nombre de doubles chances</th><th scope="col">Cote du combiné</th><th scope="col">Probabilité (sans marge)</th><th scope="col">Cote juste</th><th scope="col">Retour moyen pour 100 €</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>1,30</td><td>73,50 %</td><td>1,36</td><td>95,41 €</td></tr>
+            <tr><td>2</td><td>1,69</td><td>54,02 %</td><td>1,85</td><td>91,03 €</td></tr>
+            <tr><td>3</td><td>2,19</td><td>39,70 %</td><td>2,52</td><td>86,86 €</td></tr>
+            <tr><td>4</td><td>2,84</td><td>29,18 %</td><td>3,43</td><td>82,87 €</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Deux effets se cumulent. La probabilité de tout gagner chute vite : avec quatre doubles chances « sûres », le combiné perd plus de sept fois sur dix. Et la marge se multiplie : le retour moyen passe de 95,41 € à 82,87 €. Le mécanisme est le même pour tout <a href="/blog/pari-combine/">pari combiné</a>.</p>
+
+      <h2 id="erreurs">Les erreurs fréquentes avec la double chance</h2>
+      <ul>
+        <li><strong>Confondre fréquence et rentabilité</strong> : gagner 7 fois sur 10 à 1,30 ne rapporte rien si la cote ne compense pas les 3 défaites. 7 × 0,30 = 2,10 unités gagnées contre 3 unités perdues.</li>
+        <li><strong>Ne pas vérifier la cote affichée</strong> : compare-la toujours à la cote déduite du 1N2 avec la formule ci-dessus.</li>
+        <li><strong>Empiler les doubles chances</strong> : chaque sélection ajoute un risque de perte et une couche de marge.</li>
+        <li><strong>Oublier le temps réglementaire</strong> : une victoire aux prolongations ne compte en général pas pour un 1N2 ni pour une double chance.</li>
+        <li><strong>Croire que la double chance est une méthode</strong> : notre article <a href="/blog/paris-sportifs-gagner-a-coup-sur/">paris sportifs : gagner à coup sûr ?</a> explique pourquoi aucun type de pari ne supprime la marge.</li>
+      </ul>
+      <p>Comme pour tout pari, fixe ton budget à l'avance (<a href="/tuto/gestion-de-bankroll/">gestion de bankroll</a>) et consulte la page <a href="/jeu-responsable/">jeu responsable</a> si le jeu cesse d'être un loisir.</p>
+
+      <aside class="sources" aria-label="Sources">
+        <p class="src-title">Sources</p>
+        <ul>
+          <li>Goal, « Qu'est qu'un pari double chance au football ? Notre guide », publié le 26 novembre 2026 (<a href="https://www.goal.com/fr/parier-en-ligne/pari-double-chance/blt2c5ad201c42f2ae5" rel="noopener" target="_blank">goal.com</a>) : définition des paris 1X, X2 et 12, consulté le 18 décembre 2026.</li>
+          <li>Flashscore, « Qu'est-ce qu'un pari double chance ? 1X, X2 et exemples », mis à jour le 9 octobre 2026 (<a href="https://www.flashscore.fr/paris-sportifs/guide/paris-double-chance/" rel="noopener" target="_blank">flashscore.fr</a>) : principe et cotes plus faibles que le pari simple, consulté le 18 décembre 2026.</li>
+          <li>M. J. Maher, « Modelling association football scores », <em>Statistica Neerlandica</em>, vol. 36, 1982 ; M. J. Dixon et S. G. Coles, « Modelling association football scores and inefficiencies in the football betting market », <em>Applied Statistics</em>, vol. 46, 1997 : modèle de Poisson et sous-estimation des nuls.</li>
+        </ul>
+        <p>Le match, les cotes et les espérances moyennes en buts sont des exemples fictifs ; tous les montants et probabilités sont calculés par nos soins. Notre méthode est décrite sur la page <a href="/a-propos/#methode">à propos</a>.</p>
+      </aside>
+
+      <h2 id="faq">Questions fréquentes</h2>
+      <div class="faq">
+        <details open><summary>Qu'est-ce qu'un pari double chance ?</summary><div class="faq-a">C'est un pari qui couvre deux des trois issues d'un match : 1N (domicile ou nul), N2 (nul ou extérieur) ou 12 (une victoire, peu importe laquelle). Il ne perd que sur la troisième issue.</div></details>
+        <details><summary>Comment calculer la cote d'une double chance ?</summary><div class="faq-a">Multiplie les deux cotes couvertes et divise par leur somme. Avec 2,10 pour la victoire et 3,40 pour le nul : 2,10 × 3,40 ÷ 5,50 = 1,30.</div></details>
+        <details><summary>Que veut dire double chance 12 ?</summary><div class="faq-a">Le pari 12 gagne si l'une des deux équipes gagne, quelle qu'elle soit. Il ne perd qu'en cas de match nul à la fin du temps réglementaire.</div></details>
+        <details><summary>La double chance est-elle rentable ?</summary><div class="faq-a">Pas plus qu'un autre pari. Sa cote déduite du 1N2 contient la même marge : sur notre exemple, l'espérance est de −4,59 € pour 100 €, exactement comme le pari simple. Elle gagne plus souvent, mais moins à chaque fois.</div></details>
+        <details><summary>Double chance ou remboursé si nul, quelle différence ?</summary><div class="faq-a">En cas de nul, la double chance 1N est gagnante (à petite cote) alors que le remboursé si nul rend seulement la mise. En échange, le remboursé si nul paie davantage quand l'équipe choisie gagne : 1,48 contre 1,30 dans notre exemple.</div></details>
+        <details><summary>Les prolongations comptent-elles en double chance ?</summary><div class="faq-a">En général non : la double chance est réglée sur le score à la fin du temps réglementaire. Vérifie le règlement des paris du site pour chaque compétition.</div></details>
+      </div>
+    </article>
+
+    <aside aria-label="Pour aller plus loin">
+      ﻿<div class="bonus-side">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="side-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+      <div class="card aside-list">
+        <h3>À lire ensuite</h3>
+        <ul>
+          <li><a href="/blog/pari-rembourse-si-nul/">Remboursé si nul</a></li>
+          <li><a href="/blog/types-de-paris-sportifs/">Types de paris sportifs</a></li>
+          <li><a href="/blog/cote-paris-sportifs/">Cote paris sportifs</a></li>
+          <li><a href="/blog/pari-combine/">Pari combiné</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section bg-alt">
+  <div class="container">
+    <div class="section-head"><h2>Continue ta <span class="accent">progression</span></h2></div>
+    <div class="grid g3">
+      <a class="card post-card" href="/blog/pari-rembourse-si-nul/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/jeux-de-hasard-480.avif 480w, /assets/img/photos/opt/jeux-de-hasard-800.avif 800w, /assets/img/photos/opt/jeux-de-hasard-1200.avif 1200w, /assets/img/photos/opt/jeux-de-hasard-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/jeux-de-hasard-480.webp 480w, /assets/img/photos/opt/jeux-de-hasard-800.webp 800w, /assets/img/photos/opt/jeux-de-hasard-1200.webp 1200w, /assets/img/photos/opt/jeux-de-hasard-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/jeux-de-hasard.jpg" alt="Deux dés en plein roulement sur un tapis de jeu bleu nuit, à côté de jetons de casino" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Paris sportifs</span></div>
+        <h3>Remboursé si nul</h3><p>La cote du draw no bet calculée et reproduite avec deux paris.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/blog/types-de-paris-sportifs/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/roobet-paris-sportifs-player-props-480.avif 480w, /assets/img/photos/opt/roobet-paris-sportifs-player-props-800.avif 800w, /assets/img/photos/opt/roobet-paris-sportifs-player-props-1200.avif 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/roobet-paris-sportifs-player-props-480.webp 480w, /assets/img/photos/opt/roobet-paris-sportifs-player-props-800.webp 800w, /assets/img/photos/opt/roobet-paris-sportifs-player-props-1200.webp 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/roobet-paris-sportifs-player-props.jpg" alt="Écran de paris sportifs sur un match de basket, avec les cotes proposées pour chaque joueur" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Paris sportifs</span></div>
+        <h3>Types de paris sportifs</h3><p>Tous les marchés comparés sur un même match.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/blog/pari-combine/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/roobet-paris-sportifs-player-props-480.avif 480w, /assets/img/photos/opt/roobet-paris-sportifs-player-props-800.avif 800w, /assets/img/photos/opt/roobet-paris-sportifs-player-props-1200.avif 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/roobet-paris-sportifs-player-props-480.webp 480w, /assets/img/photos/opt/roobet-paris-sportifs-player-props-800.webp 800w, /assets/img/photos/opt/roobet-paris-sportifs-player-props-1200.webp 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/roobet-paris-sportifs-player-props.jpg" alt="Écran de paris sportifs avec les cotes proposées pour chaque joueur" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Paris sportifs</span></div>
+        <h3>Pari combiné</h3><p>Pourquoi la marge se multiplie à chaque sélection.</p><span class="more">Lire</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="f-brand">
+      <a class="logo" href="/"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+      <p>Le site pour apprendre le blackjack et le poker gratuitement : tutos, tableau de stratégie de base et jeux d'entraînement.</p>
+      <p class="f-18"><span class="pill-18">18+</span> Les jeux d'argent comportent des risques : endettement, dépendance. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays ou lis notre page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+    </div>
+    <div><p class="f-title">Apprendre</p><ul><li><a href="/tuto/">Tous les tutos</a></li><li><a href="/tableau/">Tableau de stratégie</a></li><li><a href="/tuto/regles-du-blackjack/">Règles du blackjack</a></li><li><a href="/tuto/compter-les-cartes/">Compter les cartes</a></li><li><a href="/blog/">Blog</a></li></ul></div><div><p class="f-title">Jouer gratuitement</p><ul><li><a href="/jeux/">Jeux de blackjack</a></li><li><a href="/jeux/blackjack/">Blackjack gratuit</a></li><li><a href="/roulette/">Roulette gratuite</a></li><li><a href="/poker/">Poker contre des bots</a></li><li><a href="/poker/texas-holdem/">Texas Hold'em gratuit</a></li></ul></div><div><p class="f-title">Tuto Blackjack</p><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/bonus/">Bonus</a></li><li><a href="/jeu-responsable/">Jeu responsable</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Tuto Blackjack</span><span>Site éducatif indépendant. Contient des liens affiliés.</span></div>
+</footer>
+</div>
+<div class="modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Fermer">×</button>
+    <div class="modal-head"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><h2 id="auth-title">Crée ton compte</h2><p id="auth-sub">Sauvegarde tes scores, ta progression et tes jetons fictifs.</p></div>
+    <div class="auth-providers">
+      <button class="btn btn-provider" type="button" data-provider="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Continuer avec Google</button>
+      <button class="btn btn-provider btn-discord" type="button" data-provider="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.3 20.3 0 0 0 .1 18a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.8 19.8 0 0 0 6-3c.5-5.4-.9-10-3.6-13.6zM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Continuer avec Discord</button>
+    </div>
+    <div class="sep"><span>ou par email</span></div>
+    <form class="auth-form" id="auth-form" novalidate>
+      <label class="field"><span>Adresse email</span><input class="input" type="email" name="email" autocomplete="email" placeholder="toi@exemple.fr" required></label>
+      <button class="btn btn-primary btn-block" type="submit">Recevoir mon lien de connexion</button>
+      <p class="form-note">Pas de mot de passe : on t'envoie un lien magique. En continuant, tu confirmes avoir 18 ans ou plus et acceptes la <a href="/confidentialite/">politique de confidentialité</a>.</p>
+    </form>
+    <p class="auth-switch" id="auth-switch"></p>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="/assets/js/site-5GQDVQX3.js"></script>
+  
+</body>
+</html>

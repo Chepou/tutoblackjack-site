@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Volatilité machine à sous : ce qu'elle change, simulé</title>
+  <meta name="description" content="Volatilité machine à sous : définition, différence avec le RTP et 200 000 sessions simulées pour mesurer son effet réel sur ton budget de jeu.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://tutoblackjack.com/blog/volatilite-machine-a-sous/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tuto Blackjack">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Volatilité machine à sous : basse, moyenne ou haute, ce qu'elle change vraiment">
+  <meta property="og:description" content="Volatilité machine à sous : définition, différence avec le RTP et 200 000 sessions simulées pour mesurer son effet réel sur ton budget de jeu.">
+  <meta property="og:url" content="https://tutoblackjack.com/blog/volatilite-machine-a-sous/">
+  <meta property="og:image" content="https://tutoblackjack.com/assets/img/photos/machines-a-sous-rtp-eleve.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Rangée de machines à sous vidéo éclairées en bleu nuit dans une salle de casino calme">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Volatilité machine à sous : basse, moyenne ou haute, ce qu'elle change vraiment">
+  <meta name="twitter:description" content="Volatilité machine à sous : définition, différence avec le RTP et 200 000 sessions simulées pour mesurer son effet réel sur ton budget de jeu.">
+  <meta name="twitter:image" content="https://tutoblackjack.com/assets/img/photos/machines-a-sous-rtp-eleve.jpg">
+  <meta name="theme-color" content="#070d1c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/img/photos/machines-a-sous-rtp-eleve.jpg" imagesrcset="/assets/img/photos/opt/machines-a-sous-rtp-eleve-480.avif 480w, /assets/img/photos/opt/machines-a-sous-rtp-eleve-800.avif 800w, /assets/img/photos/opt/machines-a-sous-rtp-eleve-1200.avif 1200w, /assets/img/photos/opt/machines-a-sous-rtp-eleve-1600.avif 1600w" imagesizes="(max-width: 1240px) 100vw, 1200px" type="image/avif" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/site-UDWK4G5Z.css">
+  <link rel="stylesheet" href="/assets/css/blog-QE37CF32.css">
+  <link rel="modulepreload" href="/assets/js/chunks/chunk-FKJCXGJV.js">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tutoblackjack.com/#org","name":"Tuto Blackjack","url":"https://tutoblackjack.com/","description":"Site éducatif gratuit sur le blackjack, la roulette, le poker et les casinos en ligne : règles, tableau de stratégie de base, guides, avis de casinos et jeux d'entraînement avec jetons fictifs.","logo":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/logo-512.png","width":512,"height":512},"publishingPrinciples":"https://tutoblackjack.com/a-propos/","knowsAbout":["Blackjack","Stratégie de base","Comptage de cartes","Roulette","Texas hold'em","Casino en ligne","Bonus de casino","Machines à sous","Baccarat","Licences de jeux d'argent","Jeu responsable"]},{"@type":"WebSite","@id":"https://tutoblackjack.com/#website","url":"https://tutoblackjack.com/","name":"Tuto Blackjack","alternateName":"TutoBlackjack","inLanguage":"fr","publisher":{"@id":"https://tutoblackjack.com/#org"}},{"@type":"WebPage","@id":"https://tutoblackjack.com/blog/volatilite-machine-a-sous/#webpage","url":"https://tutoblackjack.com/blog/volatilite-machine-a-sous/","name":"Volatilité machine à sous : ce qu'elle change, simulé","description":"Volatilité machine à sous : définition, différence avec le RTP et 200 000 sessions simulées pour mesurer son effet réel sur ton budget de jeu.","inLanguage":"fr","isPartOf":{"@id":"https://tutoblackjack.com/#website"},"breadcrumb":{"@id":"https://tutoblackjack.com/blog/volatilite-machine-a-sous/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/photos/machines-a-sous-rtp-eleve.jpg","width":1600,"height":900},"datePublished":"2026-12-14","dateModified":"2026-12-18"},{"@type":"BreadcrumbList","@id":"https://tutoblackjack.com/blog/volatilite-machine-a-sous/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://tutoblackjack.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tutoblackjack.com/blog/"},{"@type":"ListItem","position":3,"name":"Volatilité machine à sous","item":"https://tutoblackjack.com/blog/volatilite-machine-a-sous/"}]},{"@type":"BlogPosting","@id":"https://tutoblackjack.com/blog/volatilite-machine-a-sous/#article","headline":"Volatilité machine à sous : basse, moyenne ou haute, ce qu'elle change vraiment","description":"Ce qu'est la volatilité d'une machine à sous, en quoi elle diffère du RTP, et ce qu'elle change à une session, d'après des simulations de 200 000 sessions par modèle.","image":"https://tutoblackjack.com/assets/img/photos/machines-a-sous-rtp-eleve.jpg","datePublished":"2026-12-14T09:00:00+01:00","dateModified":"2026-12-18T09:00:00+01:00","inLanguage":"fr","author":{"@id":"https://tutoblackjack.com/#org"},"publisher":{"@id":"https://tutoblackjack.com/#org"},"mainEntityOfPage":{"@id":"https://tutoblackjack.com/blog/volatilite-machine-a-sous/#webpage"},"isPartOf":{"@type":"Blog","@id":"https://tutoblackjack.com/blog/#blog","name":"Blog Tuto Blackjack","url":"https://tutoblackjack.com/blog/"},"articleSection":"Probabilités","keywords":"volatilité machine à sous, variance machine à sous, machine à sous haute volatilité, machine à sous faible volatilité, volatilité et RTP, fréquence de gain"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qu'est-ce que la volatilité d'une machine à sous ?","acceptedAnswer":{"@type":"Answer","text":"C'est la façon dont la machine distribue ses gains : souvent et petit (volatilité basse) ou rarement et gros (volatilité haute). Elle se mesure par l'écart-type du résultat d'un tour."}},{"@type":"Question","name":"Une machine à haute volatilité paie-t-elle plus ?","acceptedAnswer":{"@type":"Answer","text":"Non. À RTP égal, elle rend la même somme en moyenne. Elle la concentre sur moins de tours. Dans nos simulations à 96 %, le solde moyen après 200 tours est d'environ 92 € sur les trois machines."}},{"@type":"Question","name":"Quelle est la différence entre RTP et volatilité ?","acceptedAnswer":{"@type":"Answer","text":"Le RTP dit combien la machine rend en moyenne, donc ce que tu paies. La volatilité dit comment ce retour est réparti, donc à quoi ressemblera ta session."}},{"@type":"Question","name":"Quelle volatilité choisir avec un petit budget ?","acceptedAnswer":{"@type":"Answer","text":"Une volatilité basse, ou une mise plus petite. Avec 100 mises et 200 tours, nos simulations donnent 0,2 % de ruine en volatilité basse contre 77 % en volatilité haute."}},{"@type":"Question","name":"Où trouver la volatilité d'une machine à sous ?","acceptedAnswer":{"@type":"Answer","text":"Dans les règles du jeu, accessibles depuis l'écran de la machine. Beaucoup d'éditeurs l'indiquent sous forme d'échelle. À défaut, un gain maximal très élevé et un achat de bonus cher sont des indices de forte volatilité."}},{"@type":"Question","name":"La volatilité peut-elle changer pendant que je joue ?","acceptedAnswer":{"@type":"Answer","text":"Non. Elle découle de la table des paiements et de la composition des rouleaux, fixées dans la version du jeu. Une série sans gain ne signifie pas que la machine a changé, seulement que la variance s'exprime."}},{"@type":"Question","name":"Combien de tours faut-il pour que le RTP se vérifie ?","acceptedAnswer":{"@type":"Answer","text":"Cela dépend de la volatilité. Sur nos modèles, la perte moyenne dépasse l'écart-type après environ 5 200 tours en volatilité basse, mais après 1,4 million de tours en volatilité haute."}}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="/" aria-label="Tuto Blackjack, accueil"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+    <nav class="nav" aria-label="Navigation principale"><ul><li><a class="nav-link" href="/">Accueil</a></li><li class="has-sub"><a class="nav-link" href="/bonus/" aria-haspopup="true">Bonus<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Bonus</p><ul><li><a href="/bonus/bonus-casino-en-ligne/"><b>Bonus casino en ligne 2027</b><span>Types, wager et comparatif</span></a></li><li><a href="/bonus/bonus-casino-gratuit/"><b>Bonus casino gratuit</b><span>Ce qui est vraiment offert</span></a></li><li><a href="/bonus/casino-en-ligne/"><b>Casino en ligne 2027</b><span>Bien choisir un site sûr</span></a></li><li><a href="/bonus/bonus-sans-depot/"><b>Bonus sans dépôt</b><span>Jouer sans rien déposer</span></a></li><li><a href="/bonus/free-spins/"><b>Free spins</b><span>Les tours gratuits expliqués</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Guides</p><ul><li><a href="/bonus/bonus-de-bienvenue/"><b>Bonus de bienvenue</b><span>Le premier dépôt doublé</span></a></li><li><a href="/bonus/bonus-blackjack/"><b>Bonus blackjack</b><span>Wager et jeux exclus</span></a></li><li><a href="/bonus/cashback-casino/"><b>Cashback casino</b><span>Une part des pertes rendue</span></a></li><li><a href="/casinos/"><b>Comparateur casinos</b><span>Avis sur les grandes marques</span></a></li></ul></div></div><a class="sub-all" href="/bonus/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/jeux/" aria-haspopup="true">Blackjack<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/jeux/blackjack/"><b>Blackjack gratuit</b><span>Une vraie table, jetons fictifs</span></a></li><li><a href="/jeux/entrainement-strategie/"><b>Entraînement éclair</b><span>La bonne décision en 5 secondes</span></a></li><li><a href="/jeux/quiz-blackjack/"><b>Quiz blackjack</b><span>20 questions pour tester tes bases</span></a></li><li><a href="/jeux/compteur-de-cartes/"><b>Compteur de cartes</b><span>Entraîne ton compte Hi-Lo</span></a></li><li><a href="/jeux/total-eclair/"><b>Total éclair</b><span>Calcule la valeur des mains, vite</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-du-blackjack/"><b>Règles du blackjack</b><span>Le guide complet, en 11 min de lecture</span></a></li><li><a href="/tuto/mains-dures-et-souples/"><b>Mains dures et souples</b><span>Compter une main avec un As</span></a></li><li><a href="/tuto/compter-les-cartes/"><b>Compter les cartes</b><span>La méthode Hi-Lo expliquée</span></a></li><li><a href="/tuto/gestion-de-bankroll/"><b>Gestion de bankroll</b><span>Fixer ses mises et ses limites</span></a></li><li><a href="/tuto/variantes-du-blackjack/"><b>Variantes du blackjack</b><span>Européen, américain, live…</span></a></li></ul></div></div><a class="sub-all" href="/jeux/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/roulette/" aria-haspopup="true">Roulette<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/roulette/roulette-europeenne/"><b>Roulette européenne</b><span>Une vraie roue, jetons fictifs</span></a></li><li><a href="/roulette/roulette-americaine/"><b>Roulette américaine</b><span>Avec le double zéro</span></a></li><li><a href="/roulette/quiz-mises/"><b>Quiz des mises</b><span>Combien paie chaque mise ?</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/roulette/regles-de-la-roulette/"><b>Règles de la roulette</b><span>Mises, gains et déroulé d'un tour</span></a></li><li><a href="/roulette/strategies-roulette/"><b>Stratégies de roulette</b><span>Martingale, d'Alembert : la vérité</span></a></li></ul></div></div><a class="sub-all" href="/roulette/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/poker/" aria-haspopup="true">Poker<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/poker/texas-holdem/"><b>Texas Hold'em</b><span>Table de 6 contre 5 bots</span></a></li><li><a href="/poker/heads-up/"><b>Heads-up Hold'em</b><span>Un contre un face à un bot</span></a></li><li><a href="/poker/five-card-draw/"><b>Poker 5 cartes</b><span>Le poker fermé classique</span></a></li><li><a href="/poker/video-poker/"><b>Vidéo poker</b><span>Jacks or Better en solo</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-texas-holdem/"><b>Règles du Texas Hold'em</b><span>La variante de poker la plus répandue</span></a></li><li><a href="/tuto/classement-mains-poker/"><b>Classement des mains</b><span>De la quinte flush royale à la carte haute</span></a></li></ul></div></div><a class="sub-all" href="/poker/">Tout voir</a></div></li><li><a class="nav-link" href="/tableau/">Tableau</a></li><li><a class="nav-link active" href="/blog/" aria-current="page">Blog</a></li></ul></nav>
+    <div class="topbar-right" id="account">
+      <button class="btn btn-ghost btn-sm" type="button" data-auth="login">Connexion</button>
+      <button class="btn btn-primary btn-sm" type="button" data-auth="signup">Inscription</button>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-controls="mnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Navigation mobile"><a class="mnav-link" href="/">Accueil</a><details class="mnav-group"><summary class="mnav-link">Bonus</summary>
+      <a class="mnav-sub" href="/bonus/">Tout voir</a><a class="mnav-sub" href="/bonus/bonus-casino-en-ligne/">Bonus casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-casino-gratuit/">Bonus casino gratuit</a><a class="mnav-sub" href="/bonus/casino-en-ligne/">Casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-sans-depot/">Bonus sans dépôt</a><a class="mnav-sub" href="/bonus/free-spins/">Free spins</a><a class="mnav-sub" href="/bonus/bonus-de-bienvenue/">Bonus de bienvenue</a><a class="mnav-sub" href="/bonus/bonus-blackjack/">Bonus blackjack</a><a class="mnav-sub" href="/bonus/cashback-casino/">Cashback casino</a><a class="mnav-sub" href="/casinos/">Comparateur casinos</a></details><details class="mnav-group"><summary class="mnav-link">Blackjack</summary>
+      <a class="mnav-sub" href="/jeux/">Tout voir</a><a class="mnav-sub" href="/jeux/blackjack/">Blackjack gratuit</a><a class="mnav-sub" href="/jeux/entrainement-strategie/">Entraînement éclair</a><a class="mnav-sub" href="/jeux/quiz-blackjack/">Quiz blackjack</a><a class="mnav-sub" href="/jeux/compteur-de-cartes/">Compteur de cartes</a><a class="mnav-sub" href="/jeux/total-eclair/">Total éclair</a><a class="mnav-sub" href="/tuto/regles-du-blackjack/">Règles du blackjack</a><a class="mnav-sub" href="/tuto/mains-dures-et-souples/">Mains dures et souples</a><a class="mnav-sub" href="/tuto/compter-les-cartes/">Compter les cartes</a><a class="mnav-sub" href="/tuto/gestion-de-bankroll/">Gestion de bankroll</a><a class="mnav-sub" href="/tuto/variantes-du-blackjack/">Variantes du blackjack</a></details><details class="mnav-group"><summary class="mnav-link">Roulette</summary>
+      <a class="mnav-sub" href="/roulette/">Tout voir</a><a class="mnav-sub" href="/roulette/roulette-europeenne/">Roulette européenne</a><a class="mnav-sub" href="/roulette/roulette-americaine/">Roulette américaine</a><a class="mnav-sub" href="/roulette/quiz-mises/">Quiz des mises</a><a class="mnav-sub" href="/roulette/regles-de-la-roulette/">Règles de la roulette</a><a class="mnav-sub" href="/roulette/strategies-roulette/">Stratégies de roulette</a></details><details class="mnav-group"><summary class="mnav-link">Poker</summary>
+      <a class="mnav-sub" href="/poker/">Tout voir</a><a class="mnav-sub" href="/poker/texas-holdem/">Texas Hold'em</a><a class="mnav-sub" href="/poker/heads-up/">Heads-up Hold'em</a><a class="mnav-sub" href="/poker/five-card-draw/">Poker 5 cartes</a><a class="mnav-sub" href="/poker/video-poker/">Vidéo poker</a><a class="mnav-sub" href="/tuto/regles-texas-holdem/">Règles du Texas Hold'em</a><a class="mnav-sub" href="/tuto/classement-mains-poker/">Classement des mains</a></details><a class="mnav-link" href="/tableau/">Tableau</a><a class="mnav-link active" href="/blog/">Blog</a>
+    <div class="mnav-auth"><button class="btn btn-ghost" type="button" data-auth="login">Connexion</button><button class="btn btn-primary" type="button" data-auth="signup">Inscription</button></div>
+  </nav>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<nav class="crumbs container" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Volatilité machine à sous</li></ol></nav>
+<main id="contenu" tabindex="-1">
+<section class="page-hero post-hero">
+  <div class="container">
+    <div class="row"><span class="badge">Probabilités</span><span class="badge">Machines à sous</span></div>
+    <h1>Volatilité machine à sous : basse, moyenne ou haute, <span class="accent">ce qu'elle change</span> vraiment</h1>
+    <p class="lead">Deux machines peuvent afficher le même RTP de 96 % et te faire vivre deux sessions qui n'ont rien à voir. La différence s'appelle la volatilité. Nous avons simulé 200 000 sessions par machine pour la mesurer en euros, pas en adjectifs.</p>
+    <div class="byline"><img class="avatar" src="/assets/img/avatar-tuto-blackjack.webp" alt="" width="38" height="38" decoding="async"><span>Par <a href="/a-propos/#qui"><b>Tuto Blackjack</b></a></span><span>·</span><span>Publié le <time datetime="2026-12-14">14 décembre 2026</time></span><span>·</span><span>10 min de lecture</span></div>
+    <figure class="hero-figure post-cover">
+      <picture><source type="image/avif" srcset="/assets/img/photos/opt/machines-a-sous-rtp-eleve-480.avif 480w, /assets/img/photos/opt/machines-a-sous-rtp-eleve-800.avif 800w, /assets/img/photos/opt/machines-a-sous-rtp-eleve-1200.avif 1200w, /assets/img/photos/opt/machines-a-sous-rtp-eleve-1600.avif 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><source type="image/webp" srcset="/assets/img/photos/opt/machines-a-sous-rtp-eleve-480.webp 480w, /assets/img/photos/opt/machines-a-sous-rtp-eleve-800.webp 800w, /assets/img/photos/opt/machines-a-sous-rtp-eleve-1200.webp 1200w, /assets/img/photos/opt/machines-a-sous-rtp-eleve-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><img src="/assets/img/photos/machines-a-sous-rtp-eleve.jpg" alt="Rangée de machines à sous vidéo éclairées en bleu nuit dans une salle de casino calme" width="1600" height="900" fetchpriority="high" decoding="async"></picture>
+    </figure>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container article-layout">
+    <article class="prose">
+      <p>La <strong>volatilité d'une machine à sous</strong> (on dit aussi variance) est l'indicateur le plus mal compris des fiches de jeu. Les sites la résument en trois mots, « basse », « moyenne », « haute », et en concluent qu'une machine volatile « paie plus gros ». C'est à moitié vrai, et la moitié fausse coûte cher. Pour y voir clair, nous avons construit trois machines au même RTP et nous les avons fait tourner.</p>
+
+      <div class="answer"><b>La réponse</b><span>La <strong>volatilité</strong> décrit la façon dont une machine à sous redistribue son RTP : beaucoup de petits gains (volatilité basse) ou de rares gros gains (volatilité haute). Elle ne change pas ce que tu perds en moyenne, mais elle change tout le reste. Dans nos simulations à RTP égal de 96 %, avec 100 € et 200 tours à 1 €, la machine basse volatilité te ruine dans 0,2 % des sessions, la machine haute volatilité dans 77 %.</span></div>
+
+      <nav class="toc" aria-label="Sommaire">
+        <h2>Sommaire</h2>
+        <ol>
+          <li><a href="#definition">Qu'est-ce que la volatilité d'une machine à sous ?</a></li>
+          <li><a href="#rtp">Volatilité et RTP : pourquoi il ne faut pas les confondre</a></li>
+          <li><a href="#modeles">Trois machines au même RTP, trois volatilités</a></li>
+          <li><a href="#simulation">200 000 sessions simulées : les résultats</a></li>
+          <li><a href="#series">Les séries sans gain selon la volatilité</a></li>
+          <li><a href="#long-terme">Combien de tours avant que le RTP se voie ?</a></li>
+          <li><a href="#reconnaitre">Comment connaître la volatilité d'une machine ?</a></li>
+          <li><a href="#choisir">Quelle volatilité choisir selon ton budget ?</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="definition">Qu'est-ce que la volatilité d'une machine à sous ?</h2>
+      <p>À chaque tour, une machine à sous te rend une somme variable : rien, une fraction de ta mise, ta mise, ou un multiple. La moyenne de ces retours est le RTP. La volatilité mesure à quel point les retours s'éloignent de cette moyenne. Le mythe de la machine « due » : <a href="/blog/quand-une-machine-a-sous-va-t-elle-payer/">quand une machine à sous va-t-elle payer</a>. Ce que 96 % veut dire sur une séance : <a href="/blog/rtp-96-signification/">RTP 96 % sur 100 tours</a>.</p>
+      <p>En statistique, on la chiffre par l'<strong>écart-type</strong> du résultat d'un tour, exprimé en mises. Une machine dont l'écart-type vaut 3 produit des résultats serrés ; une machine à 47 peut rester muette longtemps, puis payer des centaines de fois la mise. Les éditeurs ne publient presque jamais ce chiffre : ils le traduisent en échelle (de 1 à 5, en éclairs ou en étoiles) dans les règles du jeu.</p>
+      <p>Trois éléments de la machine fabriquent la volatilité :</p>
+      <ul>
+        <li><strong>La fréquence de gain</strong> (<em>hit frequency</em>) : la proportion de tours qui rapportent quelque chose.</li>
+        <li><strong>Le gain maximal</strong> : 25 fois, 500 fois ou 5 000 fois la mise ne donnent pas le même jeu.</li>
+        <li><strong>La part du RTP logée dans les bonus</strong> : plus elle est grande, plus les tours de base paraissent secs.</li>
+      </ul>
+      <p>Chacun de ces leviers a son article : la <a href="/blog/frequence-de-gain-machine-a-sous/">fréquence de gain des machines à sous</a> et ses séries sans gain, le <a href="/blog/gain-maximal-machine-a-sous/">gain maximal d'une machine à sous</a> et sa probabilité réelle, le <a href="/blog/multiplicateur-machine-a-sous/">multiplicateur de machine à sous</a> qui loge le RTP dans les bonus, et pour passer à la pratique, <a href="/blog/comment-choisir-une-machine-a-sous/">comment choisir une machine à sous</a> et <a href="/blog/combien-miser-au-casino/">combien miser au casino</a>.</p>
+
+      <h2 id="rtp">Volatilité et RTP : pourquoi il ne faut pas les confondre</h2>
+      <div class="vs">
+        <div><h3>Le RTP</h3><p>Ce que la machine rend en moyenne sur un très grand nombre de tours. À 96 %, tu perds en moyenne 4 centimes par euro misé. Il fixe le prix.</p></div>
+        <div class="win"><h3>La volatilité</h3><p>La dispersion autour de cette moyenne. Elle fixe la forme de ta session : régulière ou en montagnes russes, longue ou courte.</p></div>
+      </div>
+      <p>Une machine haute volatilité ne « paie pas plus ». Elle paie la même chose, concentrée dans moins de tours. Pour le prix lui-même, consulte notre liste des <a href="/blog/machines-a-sous-rtp-eleve/">machines à sous à RTP élevé</a> et notre explication du lien entre RTP et <a href="/blog/avantage-de-la-maison/">avantage de la maison</a>. Deux cas réels opposés : <a href="/blog/jammin-jars/">Jammin' Jars</a>, haute volatilité avec un plafond proche de 20 000 fois la mise, et <a href="/blog/mega-moolah/">Mega Moolah</a>, volatilité basse au quotidien mais un jackpot qui absorbe 5,3 points de RTP.</p>
+
+      <h2 id="modeles">Trois machines au même RTP, trois volatilités</h2>
+      <p>Les vraies tables de probabilités des machines sont confidentielles. Nous avons donc construit trois machines théoriques, réglées exactement à 96 % de RTP, qui reproduisent les profils typiques. Les multiplicateurs incluent la mise (×2 = tu récupères le double de ta mise).</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Caractéristique</th><th scope="col">Basse</th><th scope="col">Moyenne</th><th scope="col">Haute</th></tr></thead>
+          <tbody>
+            <tr><td>RTP</td><td>96 %</td><td>96 %</td><td>96 %</td></tr>
+            <tr><td>Tours qui rapportent quelque chose</td><td>44,2 %</td><td>20,9 %</td><td>7,7 %</td></tr>
+            <tr><td>Tours qui rapportent plus que la mise</td><td>19,2 %</td><td>12,9 %</td><td>7,7 %</td></tr>
+            <tr><td>Gain maximal</td><td>×25</td><td>×200</td><td>×5 000</td></tr>
+            <tr><td>Fréquence du gain maximal</td><td>1 tour sur 82</td><td>1 tour sur 833</td><td>1 tour sur 11 905</td></tr>
+            <tr><td>Écart-type d'un tour</td><td>2,9 mises</td><td>7,6 mises</td><td>47,1 mises</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Note le détail qui trompe beaucoup de joueurs : sur la machine basse, une bonne partie des « gains » rendent moins que la mise (×0,5) ou exactement la mise. L'écran clignote, mais ton solde baisse. Ces faux gains gonflent la fréquence affichée.</p>
+
+      <h2 id="simulation">200 000 sessions simulées : les résultats</h2>
+      <p>Le scénario : tu arrives avec 100 €, tu mises 1 € par tour, tu t'arrêtes au bout de 200 tours (environ un quart d'heure de jeu) ou quand tu n'as plus de quoi miser. Chaque machine a été jouée 200 000 fois.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">200 tours, 100 € de départ</th><th scope="col">Basse</th><th scope="col">Moyenne</th><th scope="col">Haute</th></tr></thead>
+          <tbody>
+            <tr><td>Sessions terminées à zéro</td><td>0,2 %</td><td>14,9 %</td><td>77,0 %</td></tr>
+            <tr><td>Sessions terminées en gain</td><td>38,7 %</td><td>30,0 %</td><td>6,3 %</td></tr>
+            <tr><td>Sessions où tu doubles (200 € ou plus)</td><td>1,1 %</td><td>18,9 %</td><td>3,1 %</td></tr>
+            <tr><td>Solde médian à la fin</td><td>88,50 €</td><td>53,00 €</td><td>0 €</td></tr>
+            <tr><td>Solde moyen à la fin</td><td>91,90 €</td><td>92,50 €</td><td>92,30 €</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Trois enseignements :</p>
+      <ol>
+        <li><strong>Le solde moyen est quasiment identique.</strong> C'est le RTP qui parle : environ 8 € perdus en moyenne, quelle que soit la machine. La volatilité ne change pas le prix.</li>
+        <li><strong>Le solde médian, lui, s'effondre.</strong> Sur la machine haute, plus de la moitié des sessions finissent à zéro. La moyenne reste à 92 € parce qu'une petite minorité de joueurs touche un très gros gain qui compense, sur le papier, tous les autres.</li>
+        <li><strong>La haute volatilité n'est pas la meilleure pour doubler.</strong> Avec 100 mises seulement, la machine haute te ruine avant que le gros lot arrive. Dans notre scénario, c'est la moyenne qui double le plus souvent.</li>
+      </ol>
+      <p>En allongeant la session à 500 tours, l'écart se creuse : 16,3 % de ruine sur la basse, 59,0 % sur la moyenne, 95,4 % sur la haute. Plus tu joues longtemps, plus la volatilité a d'occasions de vider ton solde avant que la chance ne tourne. Pour des exemples réels, compare un jeu classé en volatilité moyenne comme <a href="/blog/mustang-gold/">Mustang Gold</a> avec deux jeux en volatilité extrême, <a href="/blog/book-of-shadows/">Book of Shadows</a> et <a href="/blog/dead-canary/">Dead Canary</a>.</p>
+
+      <div class="bonus-side bonus-cta">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="inline-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+
+      <h2 id="series">Les séries sans gain selon la volatilité</h2>
+      <p>La volatilité se ressent d'abord par les « trous » : ces enchaînements de tours où rien ne tombe. Probabilités calculées sur nos trois machines :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Événement</th><th scope="col">Basse</th><th scope="col">Moyenne</th><th scope="col">Haute</th></tr></thead>
+          <tbody>
+            <tr><td>20 tours d'affilée sans aucun retour</td><td>moins de 0,1 %</td><td>0,9 %</td><td>20,0 %</td></tr>
+            <tr><td>50 tours d'affilée sans gain supérieur à la mise</td><td>moins de 0,1 %</td><td>0,1 %</td><td>1,8 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Sur une machine haute volatilité, une série de 20 tours blancs arrive donc une fois sur cinq. Ce n'est pas un signe que la machine « chauffe » ou qu'un gain est « dû » : chaque tour est indépendant, comme l'explique notre article sur l'<a href="/blog/erreur-du-joueur/">erreur du joueur</a>. Le tirage est fait par le <a href="/blog/rng-casino/">générateur de nombres aléatoires</a>, qui n'a aucune mémoire de la série.</p>
+
+      <h2 id="long-terme">Combien de tours avant que le RTP se voie ?</h2>
+      <p>Sur peu de tours, ton résultat est dominé par la volatilité. Sur beaucoup de tours, il est dominé par le RTP. Le point de bascule se calcule : c'est le nombre de tours où la perte moyenne (4 % de mise par tour) devient égale à l'écart-type cumulé, soit (écart-type ÷ 0,04)².</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Machine</th><th scope="col">Point de bascule</th><th scope="col">RTP mesuré après 10 000 tours</th><th scope="col">Après 100 000 tours</th></tr></thead>
+          <tbody>
+            <tr><td>Basse</td><td>environ 5 200 tours</td><td>96 % ± 2,9 points</td><td>96 % ± 0,9 point</td></tr>
+            <tr><td>Moyenne</td><td>environ 36 000 tours</td><td>96 % ± 7,6 points</td><td>96 % ± 2,4 points</td></tr>
+            <tr><td>Haute</td><td>environ 1,4 million de tours</td><td>96 % ± 47 points</td><td>96 % ± 15 points</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Les « ± » correspondent à un écart-type : environ deux sessions sur trois tombent dans cette fourchette. Sur une machine haute volatilité, même 100 000 tours (des semaines de jeu) peuvent afficher un RTP de 81 % ou de 111 % sans que la machine soit truquée. C'est pour cela qu'un joueur ne peut pas juger un jeu sur son expérience personnelle, un point détaillé dans notre enquête : <a href="/blog/casino-en-ligne-truque/">casino en ligne truqué, vrai ou faux ?</a></p>
+
+      <h2 id="reconnaitre">Comment connaître la volatilité d'une machine ?</h2>
+      <ol>
+        <li><strong>Ouvre les règles du jeu</strong> (icône « i » ou menu) : beaucoup d'éditeurs y indiquent une échelle de volatilité, parfois la fréquence de gain.</li>
+        <li><strong>Regarde le gain maximal</strong> : au-delà de quelques milliers de fois la mise, la machine est presque toujours très volatile. Exemples : <a href="/blog/razor-shark/">Razor Shark</a>, dont le multiplicateur de bonus n'a pas de plafond, ou <a href="/blog/big-bass-splash/">Big Bass Splash</a>, classé 5 sur 5 par OLBG.</li>
+        <li><strong>Repère l'achat de bonus</strong> : quand le bonus coûte 100 fois la mise ou plus, une grande part du RTP est logée dedans. Notre article sur le <a href="/blog/bonus-buy/">bonus buy</a> fait le calcul.</li>
+        <li><strong>Teste en mode démo</strong> : 200 tours gratuits suffisent à sentir le rythme, même s'ils ne mesurent pas le RTP.</li>
+        <li><strong>Méfie-toi des jackpots progressifs</strong> : une part du RTP part dans le gros lot, ce qui en fait les jeux les plus volatils du casino (voir <a href="/blog/jackpot-progressif/">jackpot progressif</a>).</li>
+      </ol>
+
+      <h2 id="choisir">Quelle volatilité choisir selon ton budget ?</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Ta situation</th><th scope="col">Volatilité adaptée</th><th scope="col">Pourquoi</th></tr></thead>
+          <tbody>
+            <tr><td>Budget de moins de 100 mises, envie de jouer longtemps</td><td>Basse</td><td>Ruine rare sur 200 tours dans nos simulations</td></tr>
+            <tr><td>Budget de 100 à 300 mises, prêt à des hauts et des bas</td><td>Moyenne</td><td>Meilleure chance de doubler dans notre scénario</td></tr>
+            <tr><td>Budget que tu acceptes de perdre en entier, quête du gros gain</td><td>Haute</td><td>Session courte probable, gros gain rare</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Une règle simple découle des simulations : si tu veux réduire la volatilité, baisse ta mise plutôt que de changer de jeu. Passer de 1 € à 0,50 € double le nombre de mises dans ton budget, ce qui réduit fortement le risque de ruine sur la même durée. Certains jeux te laissent même choisir : <a href="/blog/zeus-vs-hades/">Zeus vs Hades</a> propose un mode Olympus, au bonus deux fois plus fréquent, et un mode Hades plus volatil, pour un RTP presque identique. Les jeux à cascades comme <a href="/blog/fruit-party/">Fruit Party</a>, classé en haute volatilité par PokerListings, relèvent de la dernière ligne du tableau. Pour un autre exemple, lis notre avis sur <a href="/blog/jammin-jars/">Jammin' Jars</a> et ses pots multiplicateurs. Les autres leviers sont détaillés dans <a href="/blog/comment-gagner-aux-machines-a-sous/">comment gagner aux machines à sous</a>, et le fonctionnement général dans notre guide des <a href="/blog/machines-a-sous-en-ligne/">machines à sous en ligne</a>.</p>
+      <p>Aucune volatilité ne rend une machine rentable : le RTP reste sous 100 %. Fixe ta limite avant de jouer avec notre guide de <a href="/tuto/gestion-de-bankroll/">gestion de bankroll</a>, et consulte la page <a href="/jeu-responsable/">jeu responsable</a> si le jeu cesse d'être un loisir. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays.</p>
+
+      <div class="practice">
+        <div>
+          <p class="practice-title">Un jeu où tes choix réduisent la variance</p>
+          <p>Au blackjack, la stratégie de base fait baisser l'avantage du casino vers 0,5 %. Entraîne-toi gratuitement.</p>
+        </div>
+        <div class="row">
+          <a class="btn btn-primary btn-lg" href="/jeux/blackjack/">Jouer au blackjack</a>
+        </div>
+      </div>
+
+      <aside class="sources" aria-label="Sources">
+        <p class="src-title">Sources</p>
+        <ul>
+          <li>Gambling Insider, « RTP et volatilité : les règles cachées des machines à sous enfin expliquées » (<a href="https://www.gamblinginsider.com/fr/analyses/101854/rtp-volatilite-machines-a-sous" rel="noopener" target="_blank">gamblinginsider.com</a>) : définition de la volatilité et distinction avec le RTP, consulté le 14 décembre 2026.</li>
+          <li>Exemples de jeux réels (Razor Shark, Big Bass Splash, Zeus vs Hades, Fruit Party) : chiffres et sources détaillés dans chacun de nos avis, pages consultées le 14 décembre 2026.</li>
+          <li>Gaming Laboratories International, <em>GLI-19 Standards for Interactive Gaming Systems</em>, version 3.0, 17 juillet 2020 (<a href="https://gaminglabs.com/wp-content/uploads/2024/06/GLI-19-Interactive-Gaming-Systems-v3.0.pdf" rel="noopener" target="_blank">gaminglabs.com</a>) : cadre de contrôle des jeux en ligne.</li>
+        </ul>
+        <p>Les trois machines sont des modèles théoriques construits par nos soins (RTP réglé à 96,00 %), pas des jeux commerciaux. Fréquences, écarts-types et probabilités de séries sont calculés exactement ; les résultats de session viennent d'une simulation de 200 000 sessions par machine et par durée (script Node.js). Notre méthode est décrite sur la page <a href="/a-propos/#methode">à propos</a>.</p>
+      </aside>
+
+      <h2 id="faq">Questions fréquentes</h2>
+      <div class="faq">
+        <details open><summary>Qu'est-ce que la volatilité d'une machine à sous ?</summary><div class="faq-a">C'est la façon dont la machine distribue ses gains : souvent et petit (volatilité basse) ou rarement et gros (volatilité haute). Elle se mesure par l'écart-type du résultat d'un tour.</div></details>
+        <details><summary>Une machine à haute volatilité paie-t-elle plus ?</summary><div class="faq-a">Non. À RTP égal, elle rend la même somme en moyenne. Elle la concentre sur moins de tours. Dans nos simulations à 96 %, le solde moyen après 200 tours est d'environ 92 € sur les trois machines.</div></details>
+        <details><summary>Quelle est la différence entre RTP et volatilité ?</summary><div class="faq-a">Le RTP dit combien la machine rend en moyenne, donc ce que tu paies. La volatilité dit comment ce retour est réparti, donc à quoi ressemblera ta session.</div></details>
+        <details><summary>Quelle volatilité choisir avec un petit budget ?</summary><div class="faq-a">Une volatilité basse, ou une mise plus petite. Avec 100 mises et 200 tours, nos simulations donnent 0,2 % de ruine en volatilité basse contre 77 % en volatilité haute.</div></details>
+        <details><summary>Où trouver la volatilité d'une machine à sous ?</summary><div class="faq-a">Dans les règles du jeu, accessibles depuis l'écran de la machine. Beaucoup d'éditeurs l'indiquent sous forme d'échelle. À défaut, un gain maximal très élevé et un achat de bonus cher sont des indices de forte volatilité.</div></details>
+        <details><summary>La volatilité peut-elle changer pendant que je joue ?</summary><div class="faq-a">Non. Elle découle de la table des paiements et de la composition des rouleaux, fixées dans la version du jeu. Une série sans gain ne signifie pas que la machine a changé, seulement que la variance s'exprime.</div></details>
+        <details><summary>Combien de tours faut-il pour que le RTP se vérifie ?</summary><div class="faq-a">Cela dépend de la volatilité. Sur nos modèles, la perte moyenne dépasse l'écart-type après environ 5 200 tours en volatilité basse, mais après 1,4 million de tours en volatilité haute.</div></details>
+      </div>
+    </article>
+
+    <aside aria-label="Pour aller plus loin">
+      ﻿<div class="bonus-side">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="side-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+      <div class="card aside-card">
+        <div class="icon-tile gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div>
+        <h3>Le tableau de stratégie</h3>
+        <p>Le jeu où tes décisions comptent vraiment : le blackjack, case par case.</p>
+        <a class="btn btn-primary btn-sm btn-block" href="/tableau/">Voir le tableau</a>
+      </div>
+      <div class="card aside-list">
+        <h3>À lire ensuite</h3>
+        <ul>
+          <li><a href="/blog/machines-a-sous-rtp-eleve/">Machines à sous RTP élevé</a></li>
+          <li><a href="/blog/rng-casino/">RNG casino</a></li>
+          <li><a href="/blog/bonus-buy/">Bonus buy</a></li>
+          <li><a href="/blog/combien-gagne-un-casino/">Combien gagne un casino ?</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section bg-alt">
+  <div class="container">
+    <div class="section-head"><h2>Continue ta <span class="accent">lecture</span></h2></div>
+    <div class="grid g3">
+      <a class="card post-card" href="/blog/machines-a-sous-en-ligne/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/machines-a-sous-en-ligne-480.avif 480w, /assets/img/photos/opt/machines-a-sous-en-ligne-800.avif 800w, /assets/img/photos/opt/machines-a-sous-en-ligne-1200.avif 1200w, /assets/img/photos/opt/machines-a-sous-en-ligne-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/machines-a-sous-en-ligne-480.webp 480w, /assets/img/photos/opt/machines-a-sous-en-ligne-800.webp 800w, /assets/img/photos/opt/machines-a-sous-en-ligne-1200.webp 1200w, /assets/img/photos/opt/machines-a-sous-en-ligne-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/machines-a-sous-en-ligne.jpg" alt="Écran de machine à sous en ligne sur une tablette posée sur une table bleu nuit, rouleaux de symboles en mouvement et jetons au premier plan" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge gold">Guide</span></div>
+        <h3>Machines à sous en ligne</h3><p>RTP, volatilité et vrais chiffres, jeu par jeu.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/blog/jackpot-progressif/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/jackpot-progressif-480.avif 480w, /assets/img/photos/opt/jackpot-progressif-800.avif 800w, /assets/img/photos/opt/jackpot-progressif-1200.avif 1200w, /assets/img/photos/opt/jackpot-progressif-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/jackpot-progressif-480.webp 480w, /assets/img/photos/opt/jackpot-progressif-800.webp 800w, /assets/img/photos/opt/jackpot-progressif-1200.webp 1200w, /assets/img/photos/opt/jackpot-progressif-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/jackpot-progressif.jpg" alt="Rangée de machines à sous dans une salle de casino tamisée en bleu nuit, avec un grand compteur de jackpot lumineux au-dessus" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge red">Jackpot</span></div>
+        <h3>Jackpot progressif</h3><p>Les jeux les plus volatils du casino, chiffrés.</p><span class="more">Lire</span></a>
+      <a class="card post-card" href="/tuto/gestion-de-bankroll/">
+        <div class="card-media"><picture><source type="image/avif" srcset="/assets/img/photos/opt/gestion-de-bankroll-480.avif 480w, /assets/img/photos/opt/gestion-de-bankroll-800.avif 800w, /assets/img/photos/opt/gestion-de-bankroll-1200.avif 1200w, /assets/img/photos/opt/gestion-de-bankroll-1600.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><source type="image/webp" srcset="/assets/img/photos/opt/gestion-de-bankroll-480.webp 480w, /assets/img/photos/opt/gestion-de-bankroll-800.webp 800w, /assets/img/photos/opt/gestion-de-bankroll-1200.webp 1200w, /assets/img/photos/opt/gestion-de-bankroll-1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"><img src="/assets/img/photos/gestion-de-bankroll.jpg" alt="Jetons de casino bleus, blancs et dorés rangés en piles égales à côté d'un carnet et d'un stylo" width="1600" height="900" loading="lazy" decoding="async"></picture><span class="badge">Tuto</span></div>
+        <h3>Gestion de bankroll</h3><p>Fixer un budget et une mise qui tiennent la distance.</p><span class="more">Lire</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="f-brand">
+      <a class="logo" href="/"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+      <p>Le site pour apprendre le blackjack et le poker gratuitement : tutos, tableau de stratégie de base et jeux d'entraînement.</p>
+      <p class="f-18"><span class="pill-18">18+</span> Les jeux d'argent comportent des risques : endettement, dépendance. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays ou lis notre page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+    </div>
+    <div><p class="f-title">Apprendre</p><ul><li><a href="/tuto/">Tous les tutos</a></li><li><a href="/tableau/">Tableau de stratégie</a></li><li><a href="/tuto/regles-du-blackjack/">Règles du blackjack</a></li><li><a href="/tuto/compter-les-cartes/">Compter les cartes</a></li><li><a href="/blog/">Blog</a></li></ul></div><div><p class="f-title">Jouer gratuitement</p><ul><li><a href="/jeux/">Jeux de blackjack</a></li><li><a href="/jeux/blackjack/">Blackjack gratuit</a></li><li><a href="/roulette/">Roulette gratuite</a></li><li><a href="/poker/">Poker contre des bots</a></li><li><a href="/poker/texas-holdem/">Texas Hold'em gratuit</a></li></ul></div><div><p class="f-title">Tuto Blackjack</p><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/bonus/">Bonus</a></li><li><a href="/jeu-responsable/">Jeu responsable</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Tuto Blackjack</span><span>Site éducatif indépendant. Contient des liens affiliés.</span></div>
+</footer>
+</div>
+<div class="modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Fermer">×</button>
+    <div class="modal-head"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><h2 id="auth-title">Crée ton compte</h2><p id="auth-sub">Sauvegarde tes scores, ta progression et tes jetons fictifs.</p></div>
+    <div class="auth-providers">
+      <button class="btn btn-provider" type="button" data-provider="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Continuer avec Google</button>
+      <button class="btn btn-provider btn-discord" type="button" data-provider="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.3 20.3 0 0 0 .1 18a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.8 19.8 0 0 0 6-3c.5-5.4-.9-10-3.6-13.6zM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Continuer avec Discord</button>
+    </div>
+    <div class="sep"><span>ou par email</span></div>
+    <form class="auth-form" id="auth-form" novalidate>
+      <label class="field"><span>Adresse email</span><input class="input" type="email" name="email" autocomplete="email" placeholder="toi@exemple.fr" required></label>
+      <button class="btn btn-primary btn-block" type="submit">Recevoir mon lien de connexion</button>
+      <p class="form-note">Pas de mot de passe : on t'envoie un lien magique. En continuant, tu confirmes avoir 18 ans ou plus et acceptes la <a href="/confidentialite/">politique de confidentialité</a>.</p>
+    </form>
+    <p class="auth-switch" id="auth-switch"></p>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="/assets/js/site-5GQDVQX3.js"></script>
+  
+</body>
+</html>

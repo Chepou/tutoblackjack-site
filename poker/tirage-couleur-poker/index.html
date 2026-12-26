@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tirage couleur au poker : probabilités exactes et cote</title>
+  <meta name="description" content="Tirage couleur et tirage quinte au poker : chances de toucher au flop, au turn et à la river, équités réelles contre une paire, mise maximale à payer.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://tutoblackjack.com/poker/tirage-couleur-poker/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tuto Blackjack">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Tirage couleur et tirage quinte au poker : les probabilités exactes, du flop à la river">
+  <meta property="og:description" content="Tirage couleur et tirage quinte au poker : chances de toucher au flop, au turn et à la river, équités réelles contre une paire, mise maximale à payer.">
+  <meta property="og:url" content="https://tutoblackjack.com/poker/tirage-couleur-poker/">
+  <meta property="og:image" content="https://tutoblackjack.com/assets/img/photos/classement-mains-poker.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Cinq cartes à pique en éventail devant des piles de jetons bleus et dorés, une couleur complétée au poker">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tirage couleur et tirage quinte au poker : les probabilités exactes, du flop à la river">
+  <meta name="twitter:description" content="Tirage couleur et tirage quinte au poker : chances de toucher au flop, au turn et à la river, équités réelles contre une paire, mise maximale à payer.">
+  <meta name="twitter:image" content="https://tutoblackjack.com/assets/img/photos/classement-mains-poker.jpg">
+  <meta name="theme-color" content="#070d1c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/img/photos/classement-mains-poker.jpg" imagesrcset="/assets/img/photos/opt/classement-mains-poker-480.avif 480w, /assets/img/photos/opt/classement-mains-poker-800.avif 800w, /assets/img/photos/opt/classement-mains-poker-1200.avif 1200w, /assets/img/photos/opt/classement-mains-poker-1600.avif 1600w" imagesizes="(max-width: 1240px) 100vw, 1200px" type="image/avif" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/site-UDWK4G5Z.css">
+  <link rel="stylesheet" href="/assets/css/tuto-YXPL7REJ.css">
+  <link rel="modulepreload" href="/assets/js/chunks/chunk-FKJCXGJV.js">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tutoblackjack.com/#org","name":"Tuto Blackjack","url":"https://tutoblackjack.com/","description":"Site éducatif gratuit sur le blackjack, la roulette, le poker et les casinos en ligne : règles, tableau de stratégie de base, guides, avis de casinos et jeux d'entraînement avec jetons fictifs.","logo":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/logo-512.png","width":512,"height":512},"publishingPrinciples":"https://tutoblackjack.com/a-propos/","knowsAbout":["Blackjack","Stratégie de base","Comptage de cartes","Roulette","Texas hold'em","Casino en ligne","Bonus de casino","Machines à sous","Baccarat","Licences de jeux d'argent","Jeu responsable"]},{"@type":"WebSite","@id":"https://tutoblackjack.com/#website","url":"https://tutoblackjack.com/","name":"Tuto Blackjack","alternateName":"TutoBlackjack","inLanguage":"fr","publisher":{"@id":"https://tutoblackjack.com/#org"}},{"@type":"WebPage","@id":"https://tutoblackjack.com/poker/tirage-couleur-poker/#webpage","url":"https://tutoblackjack.com/poker/tirage-couleur-poker/","name":"Tirage couleur au poker : probabilités exactes et cote","description":"Tirage couleur et tirage quinte au poker : chances de toucher au flop, au turn et à la river, équités réelles contre une paire, mise maximale à payer.","inLanguage":"fr","isPartOf":{"@id":"https://tutoblackjack.com/#website"},"breadcrumb":{"@id":"https://tutoblackjack.com/poker/tirage-couleur-poker/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/photos/classement-mains-poker.jpg","width":1600,"height":900},"datePublished":"2026-12-18","dateModified":"2026-12-18"},{"@type":"BreadcrumbList","@id":"https://tutoblackjack.com/poker/tirage-couleur-poker/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://tutoblackjack.com/"},{"@type":"ListItem","position":2,"name":"Poker","item":"https://tutoblackjack.com/poker/"},{"@type":"ListItem","position":3,"name":"Tirage couleur","item":"https://tutoblackjack.com/poker/tirage-couleur-poker/"}]},{"@type":"Article","headline":"Tirage couleur au poker : probabilités exactes et cote","description":"Probabilités exactes du tirage couleur et du tirage quinte au Texas Hold'em, calculées par énumération : fréquence au flop, chances de toucher, équités contre des mains faites et mise maximale à payer.","image":"https://tutoblackjack.com/assets/img/photos/classement-mains-poker.jpg","datePublished":"2026-12-18T09:00:00+01:00","dateModified":"2026-12-18T09:00:00+01:00","inLanguage":"fr","author":{"@id":"https://tutoblackjack.com/#org"},"publisher":{"@id":"https://tutoblackjack.com/#org"},"mainEntityOfPage":{"@id":"https://tutoblackjack.com/poker/tirage-couleur-poker/#webpage"},"@id":"https://tutoblackjack.com/poker/tirage-couleur-poker/#article"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quelle est la probabilité de toucher un tirage couleur ?","acceptedAnswer":{"@type":"Answer","text":"Avec 9 outs au flop, 34,97 % si tu vois le turn et la river, 19,15 % sur le turn seul. Au turn, il te reste 19,57 % sur la river."}},{"@type":"Question","name":"Combien d'outs pour un tirage quinte ?","acceptedAnswer":{"@type":"Answer","text":"8 pour un tirage bilatéral ou un double ventral (31,45 % de toucher du flop à la river), 4 pour un tirage ventral (16,47 %)."}},{"@type":"Question","name":"Quelle est la probabilité de floper un tirage couleur ?","acceptedAnswer":{"@type":"Answer","text":"Avec deux cartes assorties, 10,94 % : environ un flop sur neuf. La couleur faite dès le flop n'arrive que 0,84 % du temps."}},{"@type":"Question","name":"Une main assortie fait-elle souvent couleur ?","acceptedAnswer":{"@type":"Answer","text":"Non : en allant jusqu'à la river, une main assortie termine en couleur 6,40 % du temps, une fois sur seize environ."}},{"@type":"Question","name":"Combien peut-on payer avec un tirage couleur ?","acceptedAnswer":{"@type":"Answer","text":"Sans gains futurs, au plus 32 % du pot avec une seule carte à venir. Au-delà, il faut des cotes implicites, c'est-à-dire un adversaire qui paiera une grosse mise quand ta couleur tombe."}},{"@type":"Question","name":"Faut-il relancer avec un tirage ?","acceptedAnswer":{"@type":"Answer","text":"Avec un gros tirage (12 à 15 outs), relancer en semi-bluff est souvent la meilleure option : l'adversaire peut se coucher, et sinon tu restes proche de 50 % d'équité. Avec un petit tirage, payer ou se coucher selon la cote du pot."}},{"@type":"Question","name":"C'est quoi un tirage couleur par la porte de derrière ?","acceptedAnswer":{"@type":"Answer","text":"Tu n'as que trois cartes de ta couleur au flop et il t'en faut deux de plus, au turn et à la river. La probabilité est de 4,16 %."}}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="/" aria-label="Tuto Blackjack, accueil"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+    <nav class="nav" aria-label="Navigation principale"><ul><li><a class="nav-link" href="/">Accueil</a></li><li class="has-sub"><a class="nav-link" href="/bonus/" aria-haspopup="true">Bonus<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Bonus</p><ul><li><a href="/bonus/bonus-casino-en-ligne/"><b>Bonus casino en ligne 2027</b><span>Types, wager et comparatif</span></a></li><li><a href="/bonus/bonus-casino-gratuit/"><b>Bonus casino gratuit</b><span>Ce qui est vraiment offert</span></a></li><li><a href="/bonus/casino-en-ligne/"><b>Casino en ligne 2027</b><span>Bien choisir un site sûr</span></a></li><li><a href="/bonus/bonus-sans-depot/"><b>Bonus sans dépôt</b><span>Jouer sans rien déposer</span></a></li><li><a href="/bonus/free-spins/"><b>Free spins</b><span>Les tours gratuits expliqués</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Guides</p><ul><li><a href="/bonus/bonus-de-bienvenue/"><b>Bonus de bienvenue</b><span>Le premier dépôt doublé</span></a></li><li><a href="/bonus/bonus-blackjack/"><b>Bonus blackjack</b><span>Wager et jeux exclus</span></a></li><li><a href="/bonus/cashback-casino/"><b>Cashback casino</b><span>Une part des pertes rendue</span></a></li><li><a href="/casinos/"><b>Comparateur casinos</b><span>Avis sur les grandes marques</span></a></li></ul></div></div><a class="sub-all" href="/bonus/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/jeux/" aria-haspopup="true">Blackjack<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/jeux/blackjack/"><b>Blackjack gratuit</b><span>Une vraie table, jetons fictifs</span></a></li><li><a href="/jeux/entrainement-strategie/"><b>Entraînement éclair</b><span>La bonne décision en 5 secondes</span></a></li><li><a href="/jeux/quiz-blackjack/"><b>Quiz blackjack</b><span>20 questions pour tester tes bases</span></a></li><li><a href="/jeux/compteur-de-cartes/"><b>Compteur de cartes</b><span>Entraîne ton compte Hi-Lo</span></a></li><li><a href="/jeux/total-eclair/"><b>Total éclair</b><span>Calcule la valeur des mains, vite</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-du-blackjack/"><b>Règles du blackjack</b><span>Le guide complet, en 11 min de lecture</span></a></li><li><a href="/tuto/mains-dures-et-souples/"><b>Mains dures et souples</b><span>Compter une main avec un As</span></a></li><li><a href="/tuto/compter-les-cartes/"><b>Compter les cartes</b><span>La méthode Hi-Lo expliquée</span></a></li><li><a href="/tuto/gestion-de-bankroll/"><b>Gestion de bankroll</b><span>Fixer ses mises et ses limites</span></a></li><li><a href="/tuto/variantes-du-blackjack/"><b>Variantes du blackjack</b><span>Européen, américain, live…</span></a></li></ul></div></div><a class="sub-all" href="/jeux/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/roulette/" aria-haspopup="true">Roulette<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/roulette/roulette-europeenne/"><b>Roulette européenne</b><span>Une vraie roue, jetons fictifs</span></a></li><li><a href="/roulette/roulette-americaine/"><b>Roulette américaine</b><span>Avec le double zéro</span></a></li><li><a href="/roulette/quiz-mises/"><b>Quiz des mises</b><span>Combien paie chaque mise ?</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/roulette/regles-de-la-roulette/"><b>Règles de la roulette</b><span>Mises, gains et déroulé d'un tour</span></a></li><li><a href="/roulette/strategies-roulette/"><b>Stratégies de roulette</b><span>Martingale, d'Alembert : la vérité</span></a></li></ul></div></div><a class="sub-all" href="/roulette/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link active" href="/poker/" aria-current="page" aria-haspopup="true">Poker<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/poker/texas-holdem/"><b>Texas Hold'em</b><span>Table de 6 contre 5 bots</span></a></li><li><a href="/poker/heads-up/"><b>Heads-up Hold'em</b><span>Un contre un face à un bot</span></a></li><li><a href="/poker/five-card-draw/"><b>Poker 5 cartes</b><span>Le poker fermé classique</span></a></li><li><a href="/poker/video-poker/"><b>Vidéo poker</b><span>Jacks or Better en solo</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-texas-holdem/"><b>Règles du Texas Hold'em</b><span>La variante de poker la plus répandue</span></a></li><li><a href="/tuto/classement-mains-poker/"><b>Classement des mains</b><span>De la quinte flush royale à la carte haute</span></a></li></ul></div></div><a class="sub-all" href="/poker/">Tout voir</a></div></li><li><a class="nav-link" href="/tableau/">Tableau</a></li><li><a class="nav-link" href="/blog/">Blog</a></li></ul></nav>
+    <div class="topbar-right" id="account">
+      <button class="btn btn-ghost btn-sm" type="button" data-auth="login">Connexion</button>
+      <button class="btn btn-primary btn-sm" type="button" data-auth="signup">Inscription</button>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-controls="mnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Navigation mobile"><a class="mnav-link" href="/">Accueil</a><details class="mnav-group"><summary class="mnav-link">Bonus</summary>
+      <a class="mnav-sub" href="/bonus/">Tout voir</a><a class="mnav-sub" href="/bonus/bonus-casino-en-ligne/">Bonus casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-casino-gratuit/">Bonus casino gratuit</a><a class="mnav-sub" href="/bonus/casino-en-ligne/">Casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-sans-depot/">Bonus sans dépôt</a><a class="mnav-sub" href="/bonus/free-spins/">Free spins</a><a class="mnav-sub" href="/bonus/bonus-de-bienvenue/">Bonus de bienvenue</a><a class="mnav-sub" href="/bonus/bonus-blackjack/">Bonus blackjack</a><a class="mnav-sub" href="/bonus/cashback-casino/">Cashback casino</a><a class="mnav-sub" href="/casinos/">Comparateur casinos</a></details><details class="mnav-group"><summary class="mnav-link">Blackjack</summary>
+      <a class="mnav-sub" href="/jeux/">Tout voir</a><a class="mnav-sub" href="/jeux/blackjack/">Blackjack gratuit</a><a class="mnav-sub" href="/jeux/entrainement-strategie/">Entraînement éclair</a><a class="mnav-sub" href="/jeux/quiz-blackjack/">Quiz blackjack</a><a class="mnav-sub" href="/jeux/compteur-de-cartes/">Compteur de cartes</a><a class="mnav-sub" href="/jeux/total-eclair/">Total éclair</a><a class="mnav-sub" href="/tuto/regles-du-blackjack/">Règles du blackjack</a><a class="mnav-sub" href="/tuto/mains-dures-et-souples/">Mains dures et souples</a><a class="mnav-sub" href="/tuto/compter-les-cartes/">Compter les cartes</a><a class="mnav-sub" href="/tuto/gestion-de-bankroll/">Gestion de bankroll</a><a class="mnav-sub" href="/tuto/variantes-du-blackjack/">Variantes du blackjack</a></details><details class="mnav-group"><summary class="mnav-link">Roulette</summary>
+      <a class="mnav-sub" href="/roulette/">Tout voir</a><a class="mnav-sub" href="/roulette/roulette-europeenne/">Roulette européenne</a><a class="mnav-sub" href="/roulette/roulette-americaine/">Roulette américaine</a><a class="mnav-sub" href="/roulette/quiz-mises/">Quiz des mises</a><a class="mnav-sub" href="/roulette/regles-de-la-roulette/">Règles de la roulette</a><a class="mnav-sub" href="/roulette/strategies-roulette/">Stratégies de roulette</a></details><details class="mnav-group" open><summary class="mnav-link active">Poker</summary>
+      <a class="mnav-sub" href="/poker/">Tout voir</a><a class="mnav-sub" href="/poker/texas-holdem/">Texas Hold'em</a><a class="mnav-sub" href="/poker/heads-up/">Heads-up Hold'em</a><a class="mnav-sub" href="/poker/five-card-draw/">Poker 5 cartes</a><a class="mnav-sub" href="/poker/video-poker/">Vidéo poker</a><a class="mnav-sub" href="/tuto/regles-texas-holdem/">Règles du Texas Hold'em</a><a class="mnav-sub" href="/tuto/classement-mains-poker/">Classement des mains</a></details><a class="mnav-link" href="/tableau/">Tableau</a><a class="mnav-link" href="/blog/">Blog</a>
+    <div class="mnav-auth"><button class="btn btn-ghost" type="button" data-auth="login">Connexion</button><button class="btn btn-primary" type="button" data-auth="signup">Inscription</button></div>
+  </nav>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<nav class="crumbs container" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/poker/">Poker</a></li><li aria-current="page">Tirage couleur</li></ol></nav>
+<main id="contenu" tabindex="-1">
+<section class="page-hero tuto-hero">
+  <div class="container split">
+    <div>
+      <h1>Tirage couleur au poker&nbsp;: <span class="accent">probabilités exactes, du flop à la river</span></h1>
+      <div class="tuto-meta">
+        <span class="badge">Poker</span>
+        <span class="rt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>10 min de lecture</span>
+        <span class="upd">Mis à jour le 18 décembre 2026</span>
+      </div>
+      <p class="lead" style="margin-top:18px">Quatre cartes de la même couleur après le flop : faut-il payer, relancer ou jeter ? Les chances réelles de compléter ta couleur ou ta quinte, l'équité contre les mains adverses les plus courantes et la mise maximale que tu peux suivre, tout calculé carte par carte.</p>
+      <p class="byline"><img class="avatar" src="/assets/img/avatar-tuto-blackjack.webp" alt="" width="38" height="38" decoding="async">Par <a href="/a-propos/#qui">l'équipe Tuto Blackjack</a></p>
+    </div>
+    <figure class="tuto-figure">
+      <picture><source type="image/avif" srcset="/assets/img/photos/opt/classement-mains-poker-480.avif 480w, /assets/img/photos/opt/classement-mains-poker-800.avif 800w, /assets/img/photos/opt/classement-mains-poker-1200.avif 1200w, /assets/img/photos/opt/classement-mains-poker-1600.avif 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><source type="image/webp" srcset="/assets/img/photos/opt/classement-mains-poker-480.webp 480w, /assets/img/photos/opt/classement-mains-poker-800.webp 800w, /assets/img/photos/opt/classement-mains-poker-1200.webp 1200w, /assets/img/photos/opt/classement-mains-poker-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><img src="/assets/img/photos/classement-mains-poker.jpg" alt="Cinq cartes à pique en éventail devant des piles de jetons bleus et dorés, une couleur complétée au poker" width="1600" height="900" loading="eager" decoding="async" fetchpriority="high"></picture>
+    </figure>
+  </div>
+</section>
+
+<section class="tuto-body">
+  <div class="container article-layout">
+    <article class="prose">
+      <div class="callout blue en-bref"><span class="ic" aria-hidden="true">i</span><div><p><strong>En bref.</strong> Un <strong>tirage couleur</strong> au flop a 9 outs : tu complètes ta couleur <strong>34,97 %</strong> du temps si tu vois le turn et la river, 19,15 % sur la seule carte du turn. Un tirage quinte bilatéral (8 outs) touche 31,45 % du temps, un tirage ventral (4 outs) 16,47 %. Avec une seule carte à venir, un tirage couleur peut payer au plus <strong>32 % du pot</strong> sans gains futurs.</p></div></div>
+
+      <nav class="toc" aria-label="Sommaire">
+        <p class="toc-title">Sommaire</p>
+        <ol>
+          <li><a href="#definition">Qu'est-ce qu'un tirage couleur ?</a></li>
+          <li><a href="#frequence">Combien de fois tu flopes un tirage</a></li>
+          <li><a href="#toucher">Les chances de toucher, du flop à la river</a></li>
+          <li><a href="#equite">L'équité réelle contre une main faite</a></li>
+          <li><a href="#payer">Combien payer avec un tirage</a></li>
+          <li><a href="#jouer">Jouer son tirage : payer ou relancer</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ol>
+      </nav>
+
+      <p class="lead-in">Le <strong>tirage couleur</strong> est la main inachevée la plus fréquente du Texas Hold'em : tu tiens quatre cartes d'une même couleur et il t'en manque une. Le tirage quinte fonctionne de la même façon avec une suite. Tous les chiffres de cette page sont <strong>exacts</strong> : ils viennent d'une énumération complète des cartes restantes par notre propre programme (19 600 flops, 2 118 760 tableaux de cinq cartes), faite le 18 décembre 2026, et non d'une approximation.</p>
+
+      <h2 id="definition">Qu'est-ce qu'un tirage couleur ?</h2>
+      <p>Une couleur, c'est cinq cartes du même symbole (cœur, carreau, trèfle ou pique). Elle bat la quinte et perd contre le full, comme le rappelle notre <a href="/tuto/classement-mains-poker/">classement des mains au poker</a>. On parle de <strong>tirage</strong> tant qu'il manque une carte. Il en existe plusieurs formes :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Tirage</th><th scope="col">Exemple</th><th scope="col">Outs</th></tr></thead>
+          <tbody>
+            <tr><td>Tirage couleur</td><td>A♥ 5♥ sur J♥ 8♥ 2♠</td><td>9 (les cœurs restants)</td></tr>
+            <tr><td>Tirage quinte bilatéral</td><td>9♠ 8♦ sur T♣ 7♥ 2♠</td><td>8 (quatre 6 et quatre J)</td></tr>
+            <tr><td>Tirage quinte ventral</td><td>8♠ 7♠ sur J♥ 9♣ 2♠</td><td>4 (les quatre T)</td></tr>
+            <tr><td>Double ventral</td><td>9♠ 7♦ sur J♣ 8♥ 5♠</td><td>8 (quatre 6, quatre T)</td></tr>
+            <tr><td>Couleur + quinte bilatérale</td><td>9♥ 8♥ sur T♥ 7♥ 2♠</td><td>15 (9 cœurs + 6 cartes de quinte non cœur)</td></tr>
+            <tr><td>Couleur + ventral</td><td>A♥ 5♥ sur 4♥ 3♠ K♥ (il manque un 2)</td><td>12 (9 cœurs + 3 deux non cœur)</td></tr>
+            <tr><td>Tirage couleur « par la porte de derrière »</td><td>A♥ K♥ sur Q♥ 7♣ 2♠</td><td>Il faut un cœur au turn ET à la river</td></tr>
+          </tbody>
+          <caption>Le compte des outs suppose qu'aucune carte adverse n'est connue. Méthode de comptage détaillée dans notre page sur les <a href="/poker/probabilites-poker/">probabilités au poker</a>.</caption>
+        </table>
+      </div>
+      <p>Le chiffre de 9 outs vient d'un calcul simple : une couleur compte 13 cartes, tu en vois 4 (deux en main, deux au tableau), il en reste donc 9 parmi les 47 cartes que tu ne connais pas.</p>
+
+      <h2 id="frequence">Combien de fois tu flopes un tirage couleur ou quinte</h2>
+      <p>Avec deux cartes assorties, il reste 11 cartes de ta couleur parmi 50. Les probabilités au flop se calculent par combinaisons : sur les 19 600 flops possibles, 2 145 t'apportent exactement deux cartes de ta couleur.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Avec une main assortie</th><th scope="col">Probabilité exacte</th><th scope="col">Environ</th></tr></thead>
+          <tbody>
+            <tr><td>Couleur faite dès le flop</td><td>0,84 %</td><td>1 fois sur 119</td></tr>
+            <tr><td>Tirage couleur au flop (4 cartes)</td><td>10,94 %</td><td>1 fois sur 9</td></tr>
+            <tr><td>Une seule carte de ta couleur au flop (porte de derrière)</td><td>41,59 %</td><td>2 fois sur 5</td></tr>
+            <tr><td>Couleur terminée à la river (en jouant jusqu'au bout)</td><td>6,40 %</td><td>1 fois sur 16</td></tr>
+          </tbody>
+          <caption>Calcul Tuto Blackjack : C(11,3) ÷ C(50,3) pour la couleur au flop, C(11,2) × 39 ÷ C(50,3) pour le tirage, somme des cas à 3, 4 ou 5 cartes de ta couleur parmi les 5 du tableau pour la river.</caption>
+        </table>
+      </div>
+      <p>Retiens le dernier chiffre : une main assortie ne termine en couleur qu'<strong>une fois sur seize</strong>. C'est pour cela que « jouer toutes les mains assorties » est une erreur classique. Être assorti ajoute environ 2 à 3,5 points d'équité contre une main aléatoire (67,1 % contre 65,3 % pour As-Roi, 48,0 % contre 45,1 % pour 8-7, d'après nos simulations), pas davantage ; le classement complet figure dans notre <a href="/poker/mains-de-depart/">tableau des mains de départ au Texas Hold'em</a>.</p>
+      <h3>Les connecteurs et le tirage quinte</h3>
+      <p>Pour les quintes, nous avons énuméré les 19 600 flops pour plusieurs mains. Le tableau compte seulement les tirages qui utilisent au moins une de tes cartes :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Main</th><th scope="col">Quinte faite au flop</th><th scope="col">Tirage à 8 outs</th><th scope="col">Tirage ventral</th><th scope="col">Couleur + quinte</th><th scope="col">Quinte à la river</th><th scope="col">Couleur à la river</th></tr></thead>
+          <tbody>
+            <tr><td>8♠ 7♠</td><td>1,31 %</td><td>9,71 %</td><td>16,82 %</td><td>3,35 %</td><td>8,95 %</td><td>6,40 %</td></tr>
+            <tr><td>8♠ 7♦</td><td>1,31 %</td><td>9,71 %</td><td>16,82 %</td><td>0,71 %</td><td>8,95 %</td><td>1,85 %</td></tr>
+            <tr><td>9♠ 7♠</td><td>0,98 %</td><td>7,67 %</td><td>14,78 %</td><td>2,86 %</td><td>7,59 %</td><td>6,40 %</td></tr>
+            <tr><td>A♠ 5♠</td><td>0,33 %</td><td>1,31 %</td><td>12,65 %</td><td>1,84 %</td><td>4,15 %</td><td>6,40 %</td></tr>
+            <tr><td>A♠ K♠</td><td>0,33 %</td><td>0 %</td><td>11,35 %</td><td>1,47 %</td><td>2,96 %</td><td>6,40 %</td></tr>
+          </tbody>
+          <caption>Énumération Tuto Blackjack (18 décembre 2026). « Tirage à 8 outs » regroupe le bilatéral et le double ventral. Les colonnes river portent sur les 2 118 760 tableaux de cinq cartes ; la couleur dépareillée (8♠ 7♦) compte les couleurs utilisant une seule de tes cartes.</caption>
+        </table>
+      </div>
+      <p>Les connecteurs assortis comme 8-7 forment un tirage d'au moins 8 outs environ une fois sur dix, et un tirage combiné couleur + quinte une fois sur trente. Laisser un trou entre les cartes (9-7) coûte environ deux points de tirages ; As-Roi ne peut jamais floper de tirage bilatéral, puisque l'As ferme la suite.</p>
+
+      <h2 id="toucher">Les chances de toucher ton tirage, du flop à la river</h2>
+      <p>Au flop, il reste 47 cartes inconnues ; au turn, 46. Rater deux fois de suite un tirage couleur, c'est (38 ÷ 47) × (37 ÷ 46) = 65,03 % des cas : tu touches donc 34,97 % du temps.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Tirage</th><th scope="col">Outs</th><th scope="col">Flop → turn</th><th scope="col">Turn → river</th><th scope="col">Flop → river</th><th scope="col">Cote contre toi (turn → river)</th></tr></thead>
+          <tbody>
+            <tr><td>Couleur par la porte de derrière</td><td>2 cartes</td><td>—</td><td>—</td><td>4,16 %</td><td>—</td></tr>
+            <tr><td>Quinte ventrale</td><td>4</td><td>8,51 %</td><td>8,70 %</td><td>16,47 %</td><td>10,5 contre 1</td></tr>
+            <tr><td>Quinte bilatérale ou double ventrale</td><td>8</td><td>17,02 %</td><td>17,39 %</td><td>31,45 %</td><td>4,75 contre 1</td></tr>
+            <tr><td>Couleur</td><td>9</td><td>19,15 %</td><td>19,57 %</td><td>34,97 %</td><td>4,11 contre 1</td></tr>
+            <tr><td>Couleur + ventral</td><td>12</td><td>25,53 %</td><td>26,09 %</td><td>44,96 %</td><td>2,83 contre 1</td></tr>
+            <tr><td>Couleur + quinte bilatérale</td><td>15</td><td>31,91 %</td><td>32,61 %</td><td>54,12 %</td><td>2,07 contre 1</td></tr>
+          </tbody>
+          <caption>Calcul exact Tuto Blackjack. Porte de derrière : (10 ÷ 47) × (9 ÷ 46). Flop → river : 1 − (47 − outs)(46 − outs) ÷ (47 × 46).</caption>
+        </table>
+      </div>
+      <p>Le tirage couleur + quinte bilatérale à 15 outs est <strong>favori</strong> sur deux cartes contre presque toutes les mains faites qui ne s'améliorent pas : c'est l'une des rares situations où relancer à tapis au flop avec une main « pas encore faite » est mathématiquement solide.</p>
+
+      <h2 id="equite">L'équité réelle de ton tirage contre une main faite</h2>
+      <p>Compter ses outs ne suffit pas : certaines cartes qui complètent ton tirage donnent aussi un full à l'adversaire, ou lui donnent une couleur plus haute. Voici des duels classiques au flop, calculés sur les 990 combinaisons turn + river possibles, comme si tout l'argent était déjà au milieu :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Ta main</th><th scope="col">Adversaire</th><th scope="col">Flop</th><th scope="col">Ton équité</th></tr></thead>
+          <tbody>
+            <tr><td>9♥ 8♥ (couleur + quinte)</td><td>A♣ J♦ (top paire)</td><td>J♥ T♥ 2♠</td><td>55,86 %</td></tr>
+            <tr><td>A♥ 5♥ (couleur max)</td><td>Q♣ Q♦ (surpaire)</td><td>J♥ 8♥ 2♠</td><td>46,26 %</td></tr>
+            <tr><td>A♥ 5♥ (couleur max)</td><td>A♣ J♦ (top paire, bon kicker)</td><td>J♥ 8♥ 2♠</td><td>37,17 %</td></tr>
+            <tr><td>9♥ 5♥ (couleur basse)</td><td>A♥ J♦ (top paire + As de cœur)</td><td>J♥ 8♥ 2♠</td><td>34,04 %</td></tr>
+            <tr><td>9♠ 8♦ (quinte bilatérale)</td><td>A♣ J♦ (top paire)</td><td>J♥ T♠ 2♣</td><td>32,63 %</td></tr>
+            <tr><td>A♥ 5♥ (couleur max)</td><td>K♣ K♦ (brelan)</td><td>K♥ 9♥ 2♠</td><td>25,56 %</td></tr>
+            <tr><td>8♠ 7♠ (quinte ventrale)</td><td>A♣ J♦ (top paire)</td><td>J♥ 9♣ 2♠</td><td>23,64 %</td></tr>
+            <tr><td>6♥ 5♥ (couleur basse)</td><td>K♥ Q♥ (couleur plus haute)</td><td>9♥ 2♥ T♣</td><td>17,47 %</td></tr>
+          </tbody>
+          <caption>Énumération exacte Tuto Blackjack, 990 tableaux par duel, 18 décembre 2026.</caption>
+        </table>
+      </div>
+      <p>Trois leçons. D'abord, les outs dépendent de la main adverse : contre Q♣ Q♦, les trois As restants s'ajoutent à tes 9 cœurs et A♥ 5♥ monte à 46 % ; contre A♣ J♦, ces As ne t'aident plus puisque l'adversaire en a un aussi, et tu retombes à 37 %. Ensuite, contre un brelan, ton tirage tombe à 25,56 % : la carte qui complète ta couleur peut aussi former une paire au tableau, donc un full adverse. Enfin, le pire cas est le <strong>tirage couleur dominé</strong> : avec 6♥ 5♥ contre K♥ Q♥, tu ne gagnes que 17,47 % du temps alors que tu « comptes » toujours 9 cartes cœur, parce que l'adversaire complète une couleur plus haute avec les mêmes cartes.</p>
+      <div class="callout blue"><span class="ic" aria-hidden="true">i</span><div><p><strong>Les outs « sales ».</strong> Quand le tableau est pairé ou qu'une couleur plus haute est possible, retire mentalement une partie de tes outs. Le duel A♥ 5♥ contre A♣ J♦ illustre le cas inverse : au turn 3♣, le tirage récupère 3 outs de plus (les trois 4 qui ne sont pas à cœur et donnent la quinte de l'As au 5) et passe à 12 outs sur 44, soit 27,27 %.</p></div></div>
+
+      <h2 id="payer">Combien payer avec un tirage couleur : la cote du pot</h2>
+      <p>La règle de la cote du pot dit : il faut que ton équité dépasse la mise à suivre divisée par le pot après ton call. Si l'on part d'un pot P et d'une mise adverse B, la mise maximale à payer vaut <strong>B ÷ P = équité ÷ (1 − 2 × équité)</strong>. Appliquée aux tirages, cette formule donne :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Tirage</th><th scope="col">Équité sur une carte</th><th scope="col">Mise maximale à payer (une carte à venir)</th><th scope="col">Mise maximale si tapis au flop (deux cartes)</th></tr></thead>
+          <tbody>
+            <tr><td>Quinte ventrale (4)</td><td>8,70 %</td><td>10,5 % du pot</td><td>24,6 % du pot</td></tr>
+            <tr><td>Quinte bilatérale (8)</td><td>17,39 %</td><td>26,7 % du pot</td><td>84,8 % du pot</td></tr>
+            <tr><td>Couleur (9)</td><td>19,57 %</td><td>32,1 % du pot</td><td>116,3 % du pot</td></tr>
+            <tr><td>Couleur + ventral (12)</td><td>26,09 %</td><td>54,5 % du pot</td><td>445,9 % du pot</td></tr>
+            <tr><td>Couleur + bilatérale (15)</td><td>32,61 %</td><td>93,8 % du pot</td><td>Toujours rentable (54 %)</td></tr>
+          </tbody>
+          <caption>Calcul Tuto Blackjack, au turn (46 cartes inconnues) pour la colonne « une carte » ; au flop avec tout l'argent engagé pour la dernière colonne. Hypothèse : le tirage complété gagne toujours.</caption>
+        </table>
+      </div>
+      <p>Concrètement : face à une mise d'un tiers du pot, tu peux payer avec un tirage couleur, même sans rien gagner de plus ensuite. Face à une mise égale au pot, il te faut des <strong>cotes implicites</strong>, c'est-à-dire de l'argent à gagner plus tard. Le calcul : pot de 100, mise de 100, tirage couleur au turn ; il te manque 100 ÷ 0,1957 − 300 = <strong>211 jetons</strong> à récupérer en moyenne à la river quand tu touches. Avec une quinte ventrale face à une demi-mise de pot, il en faudrait 375 : presque jamais réaliste.</p>
+
+      <h2 id="jouer">Jouer son tirage : payer, relancer ou se coucher</h2>
+      <ol class="steps">
+        <li><strong>Compte tes outs propres</strong>Retire les cartes qui pairent le tableau face à une main probablement très forte, et méfie-toi des couleurs plus hautes quand tu n'as pas l'As.</li>
+        <li><strong>Compare la mise à ta mise maximale</strong>Le tableau ci-dessus te dit tout de suite si payer est rentable sur la carte suivante.</li>
+        <li><strong>Ajoute ta position</strong>En position, tu peux souvent voir la carte suivante gratuitement si l'adversaire checke ; hors de position, payer coûte plus cher. Notre guide de la <a href="/poker/position-poker/">position au poker</a> détaille cet avantage.</li>
+        <li><strong>Pense au semi-bluff</strong>Avec un gros tirage (12 à 15 outs), miser ou relancer te donne deux façons de gagner : l'adversaire se couche tout de suite, ou tu complètes. Notre article sur le <a href="/poker/bluff-poker/">bluff au poker</a> calcule quand ce semi-bluff devient rentable.</li>
+        <li><strong>Sache lâcher</strong>Un tirage ventral face à une grosse mise, ou un tirage couleur basse sur un tableau où une couleur plus haute est probable, se jette sans regret.</li>
+      </ol>
+      <p>Pour la décision de tapis avec un tirage, notre page sur le <a href="/poker/all-in-poker/">all-in au poker</a> donne la part de couchers nécessaire selon ton équité. Et pour t'entraîner à reconnaître ces spots sans risque, le bouton Aide de notre table de <a href="/poker/texas-holdem/">Texas Hold'em gratuit</a> affiche tes chances et la cote du pot en direct.</p>
+
+      <aside class="sources" aria-label="Sources">
+        <p class="src-title">Sources</p>
+        <ul>
+          <li>Calculs Tuto Blackjack (18 décembre 2026), énumération complète avec notre évaluateur de mains : fréquences des tirages sur les 19 600 flops, couleurs et quintes sur les 2 118 760 tableaux de cinq cartes, équités des duels sur 990 tableaux, mises maximales et cotes implicites ; équités des mains assorties et dépareillées contre une main aléatoire simulées sur 400 000 donnes chacune (marge d'environ 0,2 point).</li>
+          <li>Formules combinatoires standard (nombre de combinaisons C(n,k)), vérifiables avec n'importe quelle calculatrice.</li>
+          <li>« Poker probability », <em>Wikipédia</em> en anglais (<a href="https://en.wikipedia.org/wiki/Poker_probability" rel="noopener" target="_blank">en.wikipedia.org</a>), consulté le 18 décembre 2026 : méthode de calcul par combinaisons et classement des mains.</li>
+        </ul>
+        <p>Les équités supposent des cartes adverses connues ; en partie réelle, tu raisonnes contre une fourchette de mains. Notre méthode de vérification est décrite sur la page <a href="/a-propos/#methode">à propos</a>.</p>
+      </aside>
+
+      <section class="tuto-faq" id="faq" aria-labelledby="faq-titre">
+        <h2 id="faq-titre">Questions fréquentes sur le tirage couleur au poker</h2>
+        <div class="faq">
+          <details open><summary>Quelle est la probabilité de toucher un tirage couleur ?</summary><div class="faq-a">Avec 9 outs au flop, 34,97 % si tu vois le turn et la river, 19,15 % sur le turn seul. Au turn, il te reste 19,57 % sur la river.</div></details>
+          <details><summary>Combien d'outs pour un tirage quinte ?</summary><div class="faq-a">8 pour un tirage bilatéral ou un double ventral (31,45 % de toucher du flop à la river), 4 pour un tirage ventral (16,47 %).</div></details>
+          <details><summary>Quelle est la probabilité de floper un tirage couleur ?</summary><div class="faq-a">Avec deux cartes assorties, 10,94 % : environ un flop sur neuf. La couleur faite dès le flop n'arrive que 0,84 % du temps.</div></details>
+          <details><summary>Une main assortie fait-elle souvent couleur ?</summary><div class="faq-a">Non : en allant jusqu'à la river, une main assortie termine en couleur 6,40 % du temps, une fois sur seize environ.</div></details>
+          <details><summary>Combien peut-on payer avec un tirage couleur ?</summary><div class="faq-a">Sans gains futurs, au plus 32 % du pot avec une seule carte à venir. Au-delà, il faut des cotes implicites, c'est-à-dire un adversaire qui paiera une grosse mise quand ta couleur tombe.</div></details>
+          <details><summary>Faut-il relancer avec un tirage ?</summary><div class="faq-a">Avec un gros tirage (12 à 15 outs), relancer en semi-bluff est souvent la meilleure option : l'adversaire peut se coucher, et sinon tu restes proche de 50 % d'équité. Avec un petit tirage, payer ou se coucher selon la cote du pot.</div></details>
+          <details><summary>C'est quoi un tirage couleur par la porte de derrière ?</summary><div class="faq-a">Tu n'as que trois cartes de ta couleur au flop et il t'en faut deux de plus, au turn et à la river. La probabilité est de 4,16 %.</div></details>
+        </div>
+      </section>
+
+      <div class="practice">
+        <div>
+          <p class="practice-title">Mets-le en pratique&nbsp;: compte tes outs en jouant</p>
+          <p>Le bouton Aide affiche tes chances et la cote du pot à chaque décision. Jetons fictifs, aucune mise réelle.</p>
+        </div>
+        <div class="row">
+          <a class="btn btn-primary btn-lg" href="/poker/texas-holdem/">Jouer au Texas Hold'em</a>
+        </div>
+      </div>
+    </article>
+
+    <aside aria-label="Pour aller plus loin">
+      ﻿<div class="bonus-side">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="side-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+      <div class="side-card side-cta">
+        <p class="side-title">Probabilités au poker</p>
+        <p>Le tableau complet des outs, la règle du 2 et du 4 et les duels avant le flop.</p>
+        <a class="btn btn-primary btn-block" href="/poker/probabilites-poker/">Voir le guide</a>
+      </div>
+      <div class="side-card">
+        <p class="side-title">Stratégie</p>
+        <ul class="side-links">
+          <li><a href="/poker/all-in-poker/">All-in : quand faire tapis</a></li>
+          <li><a href="/poker/range-poker/">Range au poker</a></li>
+          <li><a href="/poker/bluff-poker/">Bluff au poker</a></li>
+          <li><a href="/poker/strategie-poker-debutant/">Stratégie poker débutant</a></li>
+          <li><a href="/poker/">Toutes les tables de poker</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="f-brand">
+      <a class="logo" href="/"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+      <p>Le site pour apprendre le blackjack et le poker gratuitement : tutos, tableau de stratégie de base et jeux d'entraînement.</p>
+      <p class="f-18"><span class="pill-18">18+</span> Les jeux d'argent comportent des risques : endettement, dépendance. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays ou lis notre page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+    </div>
+    <div><p class="f-title">Apprendre</p><ul><li><a href="/tuto/">Tous les tutos</a></li><li><a href="/tableau/">Tableau de stratégie</a></li><li><a href="/tuto/regles-du-blackjack/">Règles du blackjack</a></li><li><a href="/tuto/compter-les-cartes/">Compter les cartes</a></li><li><a href="/blog/">Blog</a></li></ul></div><div><p class="f-title">Jouer gratuitement</p><ul><li><a href="/jeux/">Jeux de blackjack</a></li><li><a href="/jeux/blackjack/">Blackjack gratuit</a></li><li><a href="/roulette/">Roulette gratuite</a></li><li><a href="/poker/">Poker contre des bots</a></li><li><a href="/poker/texas-holdem/">Texas Hold'em gratuit</a></li></ul></div><div><p class="f-title">Tuto Blackjack</p><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/bonus/">Bonus</a></li><li><a href="/jeu-responsable/">Jeu responsable</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Tuto Blackjack</span><span>Site éducatif indépendant. Contient des liens affiliés.</span></div>
+</footer>
+</div>
+<div class="modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Fermer">×</button>
+    <div class="modal-head"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><h2 id="auth-title">Crée ton compte</h2><p id="auth-sub">Sauvegarde tes scores, ta progression et tes jetons fictifs.</p></div>
+    <div class="auth-providers">
+      <button class="btn btn-provider" type="button" data-provider="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Continuer avec Google</button>
+      <button class="btn btn-provider btn-discord" type="button" data-provider="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.3 20.3 0 0 0 .1 18a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.8 19.8 0 0 0 6-3c.5-5.4-.9-10-3.6-13.6zM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Continuer avec Discord</button>
+    </div>
+    <div class="sep"><span>ou par email</span></div>
+    <form class="auth-form" id="auth-form" novalidate>
+      <label class="field"><span>Adresse email</span><input class="input" type="email" name="email" autocomplete="email" placeholder="toi@exemple.fr" required></label>
+      <button class="btn btn-primary btn-block" type="submit">Recevoir mon lien de connexion</button>
+      <p class="form-note">Pas de mot de passe : on t'envoie un lien magique. En continuant, tu confirmes avoir 18 ans ou plus et acceptes la <a href="/confidentialite/">politique de confidentialité</a>.</p>
+    </form>
+    <p class="auth-switch" id="auth-switch"></p>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="/assets/js/site-5GQDVQX3.js"></script>
+  
+</body>
+</html>

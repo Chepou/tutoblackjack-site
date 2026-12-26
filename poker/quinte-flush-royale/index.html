@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Probabilité quinte flush royale et carré au poker</title>
+  <meta name="description" content="Probabilité d'une quinte flush royale : 1 sur 649 740 en 5 cartes, 1 sur 30 940 au Hold'em. Carré, quinte flush, mains nécessaires : tous les calculs.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://tutoblackjack.com/poker/quinte-flush-royale/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tuto Blackjack">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Quinte flush royale et carré : les vraies probabilités, calculées">
+  <meta property="og:description" content="Probabilité d'une quinte flush royale : 1 sur 649 740 en 5 cartes, 1 sur 30 940 au Hold'em. Carré, quinte flush, mains nécessaires : tous les calculs.">
+  <meta property="og:url" content="https://tutoblackjack.com/poker/quinte-flush-royale/">
+  <meta property="og:image" content="https://tutoblackjack.com/assets/img/photos/classement-mains-poker.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Cinq cartes de poker de la même couleur alignées sur un tapis, du dix à l'as, formant une quinte flush royale">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quinte flush royale et carré : les vraies probabilités, calculées">
+  <meta name="twitter:description" content="Probabilité d'une quinte flush royale : 1 sur 649 740 en 5 cartes, 1 sur 30 940 au Hold'em. Carré, quinte flush, mains nécessaires : tous les calculs.">
+  <meta name="twitter:image" content="https://tutoblackjack.com/assets/img/photos/classement-mains-poker.jpg">
+  <meta name="theme-color" content="#070d1c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/img/photos/classement-mains-poker.jpg" imagesrcset="/assets/img/photos/opt/classement-mains-poker-480.avif 480w, /assets/img/photos/opt/classement-mains-poker-800.avif 800w, /assets/img/photos/opt/classement-mains-poker-1200.avif 1200w, /assets/img/photos/opt/classement-mains-poker-1600.avif 1600w" imagesizes="(max-width: 1240px) 100vw, 1200px" type="image/avif" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/site-UDWK4G5Z.css">
+  <link rel="stylesheet" href="/assets/css/tuto-YXPL7REJ.css">
+  <link rel="modulepreload" href="/assets/js/chunks/chunk-FKJCXGJV.js">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tutoblackjack.com/#org","name":"Tuto Blackjack","url":"https://tutoblackjack.com/","description":"Site éducatif gratuit sur le blackjack, la roulette, le poker et les casinos en ligne : règles, tableau de stratégie de base, guides, avis de casinos et jeux d'entraînement avec jetons fictifs.","logo":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/logo-512.png","width":512,"height":512},"publishingPrinciples":"https://tutoblackjack.com/a-propos/","knowsAbout":["Blackjack","Stratégie de base","Comptage de cartes","Roulette","Texas hold'em","Casino en ligne","Bonus de casino","Machines à sous","Baccarat","Licences de jeux d'argent","Jeu responsable"]},{"@type":"WebSite","@id":"https://tutoblackjack.com/#website","url":"https://tutoblackjack.com/","name":"Tuto Blackjack","alternateName":"TutoBlackjack","inLanguage":"fr","publisher":{"@id":"https://tutoblackjack.com/#org"}},{"@type":"WebPage","@id":"https://tutoblackjack.com/poker/quinte-flush-royale/#webpage","url":"https://tutoblackjack.com/poker/quinte-flush-royale/","name":"Probabilité quinte flush royale et carré au poker","description":"Probabilité d'une quinte flush royale : 1 sur 649 740 en 5 cartes, 1 sur 30 940 au Hold'em. Carré, quinte flush, mains nécessaires : tous les calculs.","inLanguage":"fr","isPartOf":{"@id":"https://tutoblackjack.com/#website"},"breadcrumb":{"@id":"https://tutoblackjack.com/poker/quinte-flush-royale/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/photos/classement-mains-poker.jpg","width":1600,"height":900},"datePublished":"2026-12-18","dateModified":"2026-12-18"},{"@type":"BreadcrumbList","@id":"https://tutoblackjack.com/poker/quinte-flush-royale/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://tutoblackjack.com/"},{"@type":"ListItem","position":2,"name":"Poker","item":"https://tutoblackjack.com/poker/"},{"@type":"ListItem","position":3,"name":"Quinte flush royale","item":"https://tutoblackjack.com/poker/quinte-flush-royale/"}]},{"@type":"Article","headline":"Probabilité d'une quinte flush royale et d'un carré au poker : 5 cartes, 7 cartes et Texas Hold'em","description":"Calcul des probabilités de la quinte flush royale, de la quinte flush et du carré au poker, en 5 et 7 cartes, avec les cas pratiques du Texas Hold'em et le nombre de mains nécessaires.","image":"https://tutoblackjack.com/assets/img/photos/classement-mains-poker.jpg","datePublished":"2026-12-18T09:00:00+01:00","dateModified":"2026-12-18T09:00:00+01:00","inLanguage":"fr","author":{"@id":"https://tutoblackjack.com/#org"},"publisher":{"@id":"https://tutoblackjack.com/#org"},"mainEntityOfPage":{"@id":"https://tutoblackjack.com/poker/quinte-flush-royale/#webpage"},"@id":"https://tutoblackjack.com/poker/quinte-flush-royale/#article"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quelle est la probabilité d'avoir une quinte flush royale ?","acceptedAnswer":{"@type":"Answer","text":"1 sur 649 740 avec 5 cartes servies, et 1 sur 30 940 avec les 7 cartes du Texas Hold'em, si tu vas jusqu'à la river."}},{"@type":"Question","name":"Quelle est la probabilité d'avoir un carré au poker ?","acceptedAnswer":{"@type":"Answer","text":"1 sur 4 165 en 5 cartes et 1 sur 595 en 7 cartes. Avec une paire servie au Hold'em, tu fais un carré à la river environ une fois sur 119."}},{"@type":"Question","name":"Combien de mains faut-il jouer pour avoir une quinte flush royale ?","acceptedAnswer":{"@type":"Answer","text":"Au Hold'em, environ 21 400 mains jouées jusqu'à la river pour avoir une chance sur deux, et 71 200 pour neuf chances sur dix."}},{"@type":"Question","name":"Quelle main bat un carré ?","acceptedAnswer":{"@type":"Answer","text":"Seules la quinte flush et la quinte flush royale battent un carré. Entre deux carrés, le plus haut gagne."}},{"@type":"Question","name":"Peut-on avoir deux quintes flush royales à la même table ?","acceptedAnswer":{"@type":"Answer","text":"Au Hold'em, seulement si la royale est entièrement sur le tableau : tous les joueurs encore en jeu la partagent et se divisent le pot."}},{"@type":"Question","name":"Avec As-Roi assortis, quelle chance d'une royale ?","acceptedAnswer":{"@type":"Answer","text":"1 sur 19 600 dès le flop, et 1 sur 1 960 à la river si tu vois les cinq cartes communes."}}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="/" aria-label="Tuto Blackjack, accueil"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+    <nav class="nav" aria-label="Navigation principale"><ul><li><a class="nav-link" href="/">Accueil</a></li><li class="has-sub"><a class="nav-link" href="/bonus/" aria-haspopup="true">Bonus<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Bonus</p><ul><li><a href="/bonus/bonus-casino-en-ligne/"><b>Bonus casino en ligne 2027</b><span>Types, wager et comparatif</span></a></li><li><a href="/bonus/bonus-casino-gratuit/"><b>Bonus casino gratuit</b><span>Ce qui est vraiment offert</span></a></li><li><a href="/bonus/casino-en-ligne/"><b>Casino en ligne 2027</b><span>Bien choisir un site sûr</span></a></li><li><a href="/bonus/bonus-sans-depot/"><b>Bonus sans dépôt</b><span>Jouer sans rien déposer</span></a></li><li><a href="/bonus/free-spins/"><b>Free spins</b><span>Les tours gratuits expliqués</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Guides</p><ul><li><a href="/bonus/bonus-de-bienvenue/"><b>Bonus de bienvenue</b><span>Le premier dépôt doublé</span></a></li><li><a href="/bonus/bonus-blackjack/"><b>Bonus blackjack</b><span>Wager et jeux exclus</span></a></li><li><a href="/bonus/cashback-casino/"><b>Cashback casino</b><span>Une part des pertes rendue</span></a></li><li><a href="/casinos/"><b>Comparateur casinos</b><span>Avis sur les grandes marques</span></a></li></ul></div></div><a class="sub-all" href="/bonus/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/jeux/" aria-haspopup="true">Blackjack<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/jeux/blackjack/"><b>Blackjack gratuit</b><span>Une vraie table, jetons fictifs</span></a></li><li><a href="/jeux/entrainement-strategie/"><b>Entraînement éclair</b><span>La bonne décision en 5 secondes</span></a></li><li><a href="/jeux/quiz-blackjack/"><b>Quiz blackjack</b><span>20 questions pour tester tes bases</span></a></li><li><a href="/jeux/compteur-de-cartes/"><b>Compteur de cartes</b><span>Entraîne ton compte Hi-Lo</span></a></li><li><a href="/jeux/total-eclair/"><b>Total éclair</b><span>Calcule la valeur des mains, vite</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-du-blackjack/"><b>Règles du blackjack</b><span>Le guide complet, en 11 min de lecture</span></a></li><li><a href="/tuto/mains-dures-et-souples/"><b>Mains dures et souples</b><span>Compter une main avec un As</span></a></li><li><a href="/tuto/compter-les-cartes/"><b>Compter les cartes</b><span>La méthode Hi-Lo expliquée</span></a></li><li><a href="/tuto/gestion-de-bankroll/"><b>Gestion de bankroll</b><span>Fixer ses mises et ses limites</span></a></li><li><a href="/tuto/variantes-du-blackjack/"><b>Variantes du blackjack</b><span>Européen, américain, live…</span></a></li></ul></div></div><a class="sub-all" href="/jeux/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/roulette/" aria-haspopup="true">Roulette<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/roulette/roulette-europeenne/"><b>Roulette européenne</b><span>Une vraie roue, jetons fictifs</span></a></li><li><a href="/roulette/roulette-americaine/"><b>Roulette américaine</b><span>Avec le double zéro</span></a></li><li><a href="/roulette/quiz-mises/"><b>Quiz des mises</b><span>Combien paie chaque mise ?</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/roulette/regles-de-la-roulette/"><b>Règles de la roulette</b><span>Mises, gains et déroulé d'un tour</span></a></li><li><a href="/roulette/strategies-roulette/"><b>Stratégies de roulette</b><span>Martingale, d'Alembert : la vérité</span></a></li></ul></div></div><a class="sub-all" href="/roulette/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link active" href="/poker/" aria-current="page" aria-haspopup="true">Poker<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/poker/texas-holdem/"><b>Texas Hold'em</b><span>Table de 6 contre 5 bots</span></a></li><li><a href="/poker/heads-up/"><b>Heads-up Hold'em</b><span>Un contre un face à un bot</span></a></li><li><a href="/poker/five-card-draw/"><b>Poker 5 cartes</b><span>Le poker fermé classique</span></a></li><li><a href="/poker/video-poker/"><b>Vidéo poker</b><span>Jacks or Better en solo</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-texas-holdem/"><b>Règles du Texas Hold'em</b><span>La variante de poker la plus répandue</span></a></li><li><a href="/tuto/classement-mains-poker/"><b>Classement des mains</b><span>De la quinte flush royale à la carte haute</span></a></li></ul></div></div><a class="sub-all" href="/poker/">Tout voir</a></div></li><li><a class="nav-link" href="/tableau/">Tableau</a></li><li><a class="nav-link" href="/blog/">Blog</a></li></ul></nav>
+    <div class="topbar-right" id="account">
+      <button class="btn btn-ghost btn-sm" type="button" data-auth="login">Connexion</button>
+      <button class="btn btn-primary btn-sm" type="button" data-auth="signup">Inscription</button>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-controls="mnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Navigation mobile"><a class="mnav-link" href="/">Accueil</a><details class="mnav-group"><summary class="mnav-link">Bonus</summary>
+      <a class="mnav-sub" href="/bonus/">Tout voir</a><a class="mnav-sub" href="/bonus/bonus-casino-en-ligne/">Bonus casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-casino-gratuit/">Bonus casino gratuit</a><a class="mnav-sub" href="/bonus/casino-en-ligne/">Casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-sans-depot/">Bonus sans dépôt</a><a class="mnav-sub" href="/bonus/free-spins/">Free spins</a><a class="mnav-sub" href="/bonus/bonus-de-bienvenue/">Bonus de bienvenue</a><a class="mnav-sub" href="/bonus/bonus-blackjack/">Bonus blackjack</a><a class="mnav-sub" href="/bonus/cashback-casino/">Cashback casino</a><a class="mnav-sub" href="/casinos/">Comparateur casinos</a></details><details class="mnav-group"><summary class="mnav-link">Blackjack</summary>
+      <a class="mnav-sub" href="/jeux/">Tout voir</a><a class="mnav-sub" href="/jeux/blackjack/">Blackjack gratuit</a><a class="mnav-sub" href="/jeux/entrainement-strategie/">Entraînement éclair</a><a class="mnav-sub" href="/jeux/quiz-blackjack/">Quiz blackjack</a><a class="mnav-sub" href="/jeux/compteur-de-cartes/">Compteur de cartes</a><a class="mnav-sub" href="/jeux/total-eclair/">Total éclair</a><a class="mnav-sub" href="/tuto/regles-du-blackjack/">Règles du blackjack</a><a class="mnav-sub" href="/tuto/mains-dures-et-souples/">Mains dures et souples</a><a class="mnav-sub" href="/tuto/compter-les-cartes/">Compter les cartes</a><a class="mnav-sub" href="/tuto/gestion-de-bankroll/">Gestion de bankroll</a><a class="mnav-sub" href="/tuto/variantes-du-blackjack/">Variantes du blackjack</a></details><details class="mnav-group"><summary class="mnav-link">Roulette</summary>
+      <a class="mnav-sub" href="/roulette/">Tout voir</a><a class="mnav-sub" href="/roulette/roulette-europeenne/">Roulette européenne</a><a class="mnav-sub" href="/roulette/roulette-americaine/">Roulette américaine</a><a class="mnav-sub" href="/roulette/quiz-mises/">Quiz des mises</a><a class="mnav-sub" href="/roulette/regles-de-la-roulette/">Règles de la roulette</a><a class="mnav-sub" href="/roulette/strategies-roulette/">Stratégies de roulette</a></details><details class="mnav-group" open><summary class="mnav-link active">Poker</summary>
+      <a class="mnav-sub" href="/poker/">Tout voir</a><a class="mnav-sub" href="/poker/texas-holdem/">Texas Hold'em</a><a class="mnav-sub" href="/poker/heads-up/">Heads-up Hold'em</a><a class="mnav-sub" href="/poker/five-card-draw/">Poker 5 cartes</a><a class="mnav-sub" href="/poker/video-poker/">Vidéo poker</a><a class="mnav-sub" href="/tuto/regles-texas-holdem/">Règles du Texas Hold'em</a><a class="mnav-sub" href="/tuto/classement-mains-poker/">Classement des mains</a></details><a class="mnav-link" href="/tableau/">Tableau</a><a class="mnav-link" href="/blog/">Blog</a>
+    <div class="mnav-auth"><button class="btn btn-ghost" type="button" data-auth="login">Connexion</button><button class="btn btn-primary" type="button" data-auth="signup">Inscription</button></div>
+  </nav>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<nav class="crumbs container" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/poker/">Poker</a></li><li aria-current="page">Quinte flush royale</li></ol></nav>
+<main id="contenu" tabindex="-1">
+<section class="page-hero tuto-hero">
+  <div class="container split">
+    <div>
+      <h1>Probabilité d'une quinte flush royale&nbsp;: <span class="accent">et du carré au poker</span></h1>
+      <div class="tuto-meta">
+        <span class="badge">Poker</span>
+        <span class="rt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>9 min de lecture</span>
+        <span class="upd">Mis à jour le 18 décembre 2026</span>
+      </div>
+      <p class="lead" style="margin-top:18px">Dix, valet, dame, roi, as de la même couleur : la quinte flush royale est la main que beaucoup de joueurs ne verront jamais. Combien de chances as-tu vraiment de la toucher, et le carré est-il si rare qu'on le dit ? Les dénombrements exacts, puis leur traduction en nombre de mains.</p>
+      <p class="byline"><img class="avatar" src="/assets/img/avatar-tuto-blackjack.webp" alt="" width="38" height="38" decoding="async">Par <a href="/a-propos/#qui">l'équipe Tuto Blackjack</a></p>
+    </div>
+    <figure class="tuto-figure">
+      <picture><source type="image/avif" srcset="/assets/img/photos/opt/classement-mains-poker-480.avif 480w, /assets/img/photos/opt/classement-mains-poker-800.avif 800w, /assets/img/photos/opt/classement-mains-poker-1200.avif 1200w, /assets/img/photos/opt/classement-mains-poker-1600.avif 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><source type="image/webp" srcset="/assets/img/photos/opt/classement-mains-poker-480.webp 480w, /assets/img/photos/opt/classement-mains-poker-800.webp 800w, /assets/img/photos/opt/classement-mains-poker-1200.webp 1200w, /assets/img/photos/opt/classement-mains-poker-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><img src="/assets/img/photos/classement-mains-poker.jpg" alt="Cinq cartes de poker de la même couleur alignées sur un tapis, du dix à l'as, formant une quinte flush royale" width="1600" height="900" loading="eager" decoding="async" fetchpriority="high"></picture>
+    </figure>
+  </div>
+</section>
+
+<section class="tuto-body">
+  <div class="container article-layout">
+    <article class="prose">
+      <div class="callout blue en-bref"><span class="ic" aria-hidden="true">i</span><div><p><strong>En bref.</strong> La probabilité d'une quinte flush royale est de <strong>1 sur 649 740</strong> avec 5 cartes servies, et de <strong>1 sur 30 940</strong> avec les 7 cartes du Texas Hold'em (tes 2 cartes et les 5 du tableau). Le carré est bien plus courant : 1 main sur 4 165 en 5 cartes, 1 sur 595 au Hold'em, et 1 sur 119 quand tu as déjà une paire servie et vas jusqu'à la river. Il faut environ 21 400 mains de Hold'em pour avoir une chance sur deux de toucher une royale.</p></div></div>
+
+      <nav class="toc" aria-label="Sommaire">
+        <p class="toc-title">Sommaire</p>
+        <ol>
+          <li><a href="#cinq-cartes">Quinte flush royale en 5 cartes</a></li>
+          <li><a href="#holdem">Au Texas Hold'em, avec 7 cartes</a></li>
+          <li><a href="#cas-pratiques">Cas pratiques : AK assortis, flop, river</a></li>
+          <li><a href="#carre">La probabilité d'un carré</a></li>
+          <li><a href="#combien-de-mains">Combien de mains pour voir une royale ?</a></li>
+          <li><a href="#hierarchie">Pourquoi la quinte flush bat le carré</a></li>
+          <li><a href="#jackpots">Royale et jeux de casino : où elle paie</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ol>
+      </nav>
+
+      <p class="lead-in">La <strong>probabilité d'une quinte flush royale</strong> dépend du nombre de cartes dont tu disposes. Un joueur de poker fermé à 5 cartes, un joueur de vidéo poker et un joueur de Texas Hold'em ne vivent pas la même rareté. Tous les chiffres ci-dessous partent d'un jeu de 52 cartes et sont des dénombrements exacts, vérifiés par calcul.</p>
+
+      <h2 id="cinq-cartes">Probabilité d'une quinte flush royale en 5 cartes</h2>
+      <p>Il existe C(52,5) = <strong>2 598 960</strong> mains de 5 cartes différentes. Parmi elles, seules 4 sont des quintes flush royales : une par couleur (pique, cœur, carreau, trèfle). La probabilité vaut donc 4 / 2 598 960, soit <strong>1 sur 649 740</strong> (0,00015 %).</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Main (5 cartes)</th><th scope="col">Combinaisons</th><th scope="col">Probabilité</th><th scope="col">Fréquence</th></tr></thead>
+          <tbody>
+            <tr><td>Quinte flush royale</td><td>4</td><td>0,00015 %</td><td>1 sur 649 740</td></tr>
+            <tr><td>Quinte flush (hors royale)</td><td>36</td><td>0,0014 %</td><td>1 sur 72 193</td></tr>
+            <tr><td>Carré</td><td>624</td><td>0,024 %</td><td>1 sur 4 165</td></tr>
+          </tbody>
+          <caption>Sur 2 598 960 mains possibles. Carré : 13 rangs × 48 cinquièmes cartes = 624.</caption>
+        </table>
+      </div>
+      <p>Ce cas correspond aux 5 cartes servies d'emblée, sans échange : poker fermé avant l'écart, ou première donne au vidéo poker. Le classement complet des dix mains se trouve dans notre page sur le <a href="/tuto/classement-mains-poker/">classement des mains au poker</a>.</p>
+
+      <h2 id="holdem">Quinte flush royale au Texas Hold'em : 1 sur 30 940</h2>
+      <p>Au Hold'em, ta main finale est la meilleure combinaison de 5 cartes parmi 7 : tes deux cartes privatives et les cinq cartes communes. Il y a C(52,7) = <strong>133 784 560</strong> ensembles de 7 cartes. Pour contenir une royale, il faut les 5 cartes d'une couleur, plus 2 cartes quelconques parmi les 47 restantes : 4 × C(47,2) = <strong>4 324</strong> combinaisons.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Main (7 cartes)</th><th scope="col">Combinaisons</th><th scope="col">Probabilité</th><th scope="col">Fréquence</th></tr></thead>
+          <tbody>
+            <tr><td>Quinte flush royale</td><td>4 324</td><td>0,0032 %</td><td>1 sur 30 940</td></tr>
+            <tr><td>Quinte flush (hors royale)</td><td>37 260</td><td>0,028 %</td><td>1 sur 3 591</td></tr>
+            <tr><td>Carré</td><td>224 848</td><td>0,168 %</td><td>1 sur 595</td></tr>
+          </tbody>
+          <caption>Sur 133 784 560 ensembles de 7 cartes. Carré : 13 × C(48,3) = 224 848.</caption>
+        </table>
+      </div>
+      <p>Avec 7 cartes, la royale devient 21 fois plus fréquente qu'en 5 cartes. Attention : ces chiffres valent pour un joueur qui irait jusqu'à la river à chaque main. Dans la réalité, tu te couches souvent avant, donc tu en verras encore moins. Les fréquences des autres mains sont dans notre page sur les <a href="/poker/probabilites-poker/">probabilités au poker</a>.</p>
+
+      <h2 id="cas-pratiques">Cas pratiques au Hold'em : AK assortis, flop, river</h2>
+      <p>Tout change quand tu tiens déjà deux cartes de la royale, par exemple As et Roi de cœur. Il te manque alors 3 cartes précises (Dame, Valet, Dix de cœur) parmi les 50 inconnues.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Situation</th><th scope="col">Calcul</th><th scope="col">Probabilité</th></tr></thead>
+          <tbody>
+            <tr><td>Royale dès le flop avec deux honneurs assortis (AK, AQ, KJ…)</td><td>1 / C(50,3)</td><td>1 sur 19 600</td></tr>
+            <tr><td>Royale à la river avec deux honneurs assortis</td><td>C(47,2) / C(50,5)</td><td>1 sur 1 960</td></tr>
+            <tr><td>Royale à la river si le flop t'en donne 4 sur 5</td><td>1 carte précise sur 47, deux fois</td><td>4,3 %</td></tr>
+            <tr><td>Royale à 5 cartes sur le tableau seul (partagée par tous)</td><td>4 / C(52,5)</td><td>1 sur 649 740</td></tr>
+          </tbody>
+          <caption>Calculs exacts, cartes adverses inconnues.</caption>
+        </table>
+      </div>
+      <p>Le tirage à la royale avec quatre cartes au flop n'a qu'un seul « out » pour la royale elle-même : la carte manquante, qui peut tomber à la turn ou à la river, soit 1 − (46/47 × 45/46) = 4,3 %. Les autres cartes de la couleur te donnent tout de même une couleur. Pour compter tes outs dans toutes les situations, vois la règle du 2 et du 4 dans notre page sur les <a href="/poker/probabilites-poker/">probabilités au poker</a>.</p>
+
+      <h2 id="carre">Probabilité d'un carré au poker</h2>
+      <p>Le carré est le cousin plus accessible de la royale. Sa probabilité dépend beaucoup de tes deux cartes de départ au Hold'em :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Situation</th><th scope="col">Probabilité</th><th scope="col">Fréquence</th></tr></thead>
+          <tbody>
+            <tr><td>Carré servi en 5 cartes</td><td>0,024 %</td><td>1 sur 4 165</td></tr>
+            <tr><td>Carré en 7 cartes (Hold'em, jusqu'à la river)</td><td>0,168 %</td><td>1 sur 595</td></tr>
+            <tr><td>Paire servie : carré dès le flop</td><td>0,24 %</td><td>1 sur 408</td></tr>
+            <tr><td>Paire servie : un carré à la river</td><td>0,84 %</td><td>1 sur 119</td></tr>
+            <tr><td>Main non pairée (ex. AK) : un carré à la river</td><td>0,13 %</td><td>1 sur 794</td></tr>
+          </tbody>
+          <caption>Paires et mains non pairées : énumération exacte des 2 118 760 tableaux possibles. Les carrés comptés incluent ceux formés sur le tableau.</caption>
+        </table>
+      </div>
+      <p>Avec une paire servie, tu touches donc un carré environ une fois sur 119 si tu vas jusqu'à la river, presque toujours avec ta propre paire (0,82 % des tableaux). C'est ce qu'on appelle toucher le « set » puis le carré. Sur une paire, la probabilité de toucher au moins un brelan au flop est bien plus importante pour ta stratégie : elle est détaillée dans nos <a href="/poker/mains-de-depart/">mains de départ au Hold'em</a>.</p>
+
+      <h2 id="combien-de-mains">Combien de mains faut-il pour voir une quinte flush royale ?</h2>
+      <p>« 1 sur 30 940 » ne veut pas dire que tu en auras une toutes les 30 940 mains. La probabilité d'en avoir au moins une après n mains vaut 1 − (1 − 1/30 940)<sup>n</sup>.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Objectif</th><th scope="col">Hold'em (7 cartes, jusqu'à la river)</th><th scope="col">5 cartes servies</th></tr></thead>
+          <tbody>
+            <tr><td>1 chance sur 2 d'avoir vu une royale</td><td>21 446 mains</td><td>450 365 mains</td></tr>
+            <tr><td>9 chances sur 10</td><td>71 241 mains</td><td>environ 1,5 million de mains</td></tr>
+            <tr><td>Fréquence moyenne</td><td>1 toutes les 30 940 mains</td><td>1 toutes les 649 740 mains</td></tr>
+          </tbody>
+          <caption>Hypothèse : chaque main est jouée jusqu'au bout, ce qui surestime la fréquence réelle.</caption>
+        </table>
+      </div>
+      <p>Pour traduire en heures, divise par ton rythme de jeu. À titre d'exemple, à 30 mains par heure, 30 940 mains représentent environ 1 031 heures ; à 60 mains par heure, 516 heures. En ligne, en jouant plusieurs tables à la fois, le rythme peut être bien plus élevé, ce qui explique pourquoi les joueurs en ligne en voient davantage. Et rappelle-toi que tu te couches la plupart du temps avant la river.</p>
+
+      <h2 id="hierarchie">Pourquoi la quinte flush bat le carré</h2>
+      <p>Le classement des mains suit la rareté. En 5 cartes, il existe 40 quintes flush (royales comprises) pour 624 carrés : le carré est 15,6 fois plus fréquent, il est donc battu par la quinte flush. La royale n'est d'ailleurs qu'une quinte flush particulière, celle qui finit à l'As : c'est la plus haute, mais c'est la même catégorie.</p>
+      <p>Les cas litigieux tournent souvent autour de ces mains rares. Deux carrés s'affrontent ? Le carré le plus haut gagne, puis la cinquième carte (le kicker) départage si le carré est sur le tableau. Deux quintes flush ? La plus haute carte de la suite gagne. Deux royales sont impossibles au Hold'em, sauf si la royale est entièrement sur le tableau : le pot est alors partagé entre tous les joueurs restants. Pour les autres égalités, vois notre page sur le <a href="/tuto/classement-mains-poker/">classement des mains</a>.</p>
+
+      <h2 id="jackpots">Royale et jeux de casino : où elle paie vraiment</h2>
+      <p>Au poker entre joueurs, la royale ne rapporte rien de plus que le pot. C'est dans les jeux contre la banque qu'elle est payée à part. Au vidéo poker <a href="/poker/jacks-or-better/">Jacks or Better</a>, elle paie 800 fois la mise sur la table 9/6 quand tu joues 5 pièces, et la stratégie optimale conserve souvent les cartes qui la visent : grâce à l'échange de cartes, elle sort environ une fois toutes les 40 000 mains, bien plus souvent que 1 sur 649 740. Le <a href="/poker/deuces-wild/">Deuces Wild</a> la divise en deux catégories, avec ou sans joker. Dans les variantes de casino comme le <a href="/blog/caribbean-stud/">Caribbean Stud</a>, une mise annexe à jackpot paie la royale, mais elle ne sort qu'une fois sur 649 740 mains et cette mise coûte cher sauf jackpot exceptionnel.</p>
+
+      <aside class="sources" aria-label="Sources">
+        <p class="src-title">Sources</p>
+        <ul>
+          <li>« Poker probability », <em>Wikipédia</em> en anglais (<a href="https://en.wikipedia.org/wiki/Poker_probability" rel="noopener" target="_blank">en.wikipedia.org</a>, consulté le 18 décembre 2026) : 4 royales, 36 quintes flush et 624 carrés sur 2 598 960 mains de 5 cartes ; 4 324 royales, 37 260 quintes flush et 224 848 carrés sur 133 784 560 ensembles de 7 cartes.</li>
+          <li>Calculs Tuto Blackjack du 18 décembre 2026 : vérification des dénombrements (4 × C(47,2), 13 × C(48,3)), cas pratiques du Hold'em, énumération exacte des 2 118 760 tableaux pour une paire servie et pour une main non pairée, nombre de mains pour 50 % et 90 % de chances. Script conservé par l'équipe.</li>
+        </ul>
+        <p>Les pourcentages sont arrondis. Notre façon de vérifier les chiffres est décrite sur la page <a href="/a-propos/#methode">à propos</a>.</p>
+      </aside>
+
+      <section class="tuto-faq" id="faq" aria-labelledby="faq-titre">
+        <h2 id="faq-titre">Questions fréquentes sur la quinte flush royale et le carré</h2>
+        <div class="faq">
+          <details open><summary>Quelle est la probabilité d'avoir une quinte flush royale ?</summary><div class="faq-a">1 sur 649 740 avec 5 cartes servies, et 1 sur 30 940 avec les 7 cartes du Texas Hold'em, si tu vas jusqu'à la river.</div></details>
+          <details><summary>Quelle est la probabilité d'avoir un carré au poker ?</summary><div class="faq-a">1 sur 4 165 en 5 cartes et 1 sur 595 en 7 cartes. Avec une paire servie au Hold'em, tu fais un carré à la river environ une fois sur 119.</div></details>
+          <details><summary>Combien de mains faut-il jouer pour avoir une quinte flush royale ?</summary><div class="faq-a">Au Hold'em, environ 21 400 mains jouées jusqu'à la river pour avoir une chance sur deux, et 71 200 pour neuf chances sur dix.</div></details>
+          <details><summary>Quelle main bat un carré ?</summary><div class="faq-a">Seules la quinte flush et la quinte flush royale battent un carré. Entre deux carrés, le plus haut gagne.</div></details>
+          <details><summary>Peut-on avoir deux quintes flush royales à la même table ?</summary><div class="faq-a">Au Hold'em, seulement si la royale est entièrement sur le tableau : tous les joueurs encore en jeu la partagent et se divisent le pot.</div></details>
+          <details><summary>Avec As-Roi assortis, quelle chance d'une royale ?</summary><div class="faq-a">1 sur 19 600 dès le flop, et 1 sur 1 960 à la river si tu vois les cinq cartes communes.</div></details>
+        </div>
+      </section>
+
+      <div class="practice">
+        <div>
+          <p class="practice-title">Chasse la royale sans risque</p>
+          <p>Sur notre vidéo poker gratuit, la royale paie 800 fois la mise : teste ta stratégie avec des crédits fictifs.</p>
+        </div>
+        <div class="row">
+          <a class="btn btn-primary btn-lg" href="/poker/video-poker/">Jouer au vidéo poker</a>
+        </div>
+      </div>
+    </article>
+
+    <aside aria-label="Pour aller plus loin">
+      ﻿<div class="bonus-side">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="side-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+      <div class="side-card side-cta">
+        <p class="side-title">Outs et cotes</p>
+        <p>Compter ses outs, règle du 2 et du 4, cote du pot : toutes les probabilités utiles en partie.</p>
+        <a class="btn btn-primary btn-block" href="/poker/probabilites-poker/">Voir les probabilités</a>
+      </div>
+      <div class="side-card">
+        <p class="side-title">Apprendre le poker</p>
+        <ul class="side-links">
+          <li><a href="/tuto/classement-mains-poker/">Classement des mains</a></li>
+          <li><a href="/poker/mains-de-depart/">Mains de départ</a></li>
+          <li><a href="/poker/poker-hasard-ou-adresse/">Poker : hasard ou adresse ?</a></li>
+          <li><a href="/poker/texas-holdem/">Texas Hold'em gratuit</a></li>
+          <li><a href="/poker/">Toutes les tables de poker</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="f-brand">
+      <a class="logo" href="/"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+      <p>Le site pour apprendre le blackjack et le poker gratuitement : tutos, tableau de stratégie de base et jeux d'entraînement.</p>
+      <p class="f-18"><span class="pill-18">18+</span> Les jeux d'argent comportent des risques : endettement, dépendance. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays ou lis notre page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+    </div>
+    <div><p class="f-title">Apprendre</p><ul><li><a href="/tuto/">Tous les tutos</a></li><li><a href="/tableau/">Tableau de stratégie</a></li><li><a href="/tuto/regles-du-blackjack/">Règles du blackjack</a></li><li><a href="/tuto/compter-les-cartes/">Compter les cartes</a></li><li><a href="/blog/">Blog</a></li></ul></div><div><p class="f-title">Jouer gratuitement</p><ul><li><a href="/jeux/">Jeux de blackjack</a></li><li><a href="/jeux/blackjack/">Blackjack gratuit</a></li><li><a href="/roulette/">Roulette gratuite</a></li><li><a href="/poker/">Poker contre des bots</a></li><li><a href="/poker/texas-holdem/">Texas Hold'em gratuit</a></li></ul></div><div><p class="f-title">Tuto Blackjack</p><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/bonus/">Bonus</a></li><li><a href="/jeu-responsable/">Jeu responsable</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Tuto Blackjack</span><span>Site éducatif indépendant. Contient des liens affiliés.</span></div>
+</footer>
+</div>
+<div class="modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Fermer">×</button>
+    <div class="modal-head"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><h2 id="auth-title">Crée ton compte</h2><p id="auth-sub">Sauvegarde tes scores, ta progression et tes jetons fictifs.</p></div>
+    <div class="auth-providers">
+      <button class="btn btn-provider" type="button" data-provider="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Continuer avec Google</button>
+      <button class="btn btn-provider btn-discord" type="button" data-provider="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.3 20.3 0 0 0 .1 18a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.8 19.8 0 0 0 6-3c.5-5.4-.9-10-3.6-13.6zM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Continuer avec Discord</button>
+    </div>
+    <div class="sep"><span>ou par email</span></div>
+    <form class="auth-form" id="auth-form" novalidate>
+      <label class="field"><span>Adresse email</span><input class="input" type="email" name="email" autocomplete="email" placeholder="toi@exemple.fr" required></label>
+      <button class="btn btn-primary btn-block" type="submit">Recevoir mon lien de connexion</button>
+      <p class="form-note">Pas de mot de passe : on t'envoie un lien magique. En continuant, tu confirmes avoir 18 ans ou plus et acceptes la <a href="/confidentialite/">politique de confidentialité</a>.</p>
+    </form>
+    <p class="auth-switch" id="auth-switch"></p>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="/assets/js/site-5GQDVQX3.js"></script>
+  
+</body>
+</html>

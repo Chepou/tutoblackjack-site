@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Paire servie au poker : probabilité exacte et calculs</title>
+  <meta name="description" content="Paire servie au poker : 5,88 % de chances par main, 1 sur 221 pour les As, 11,76 % de brelan au flop. Tous les calculs exacts et ce qu'ils changent à table.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://tutoblackjack.com/poker/paire-servie-poker/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tuto Blackjack">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Paire servie au poker : la probabilité exacte, le brelan au flop et les cartes plus hautes">
+  <meta property="og:description" content="Paire servie au poker : 5,88 % de chances par main, 1 sur 221 pour les As, 11,76 % de brelan au flop. Tous les calculs exacts et ce qu'ils changent à table.">
+  <meta property="og:url" content="https://tutoblackjack.com/poker/paire-servie-poker/">
+  <meta property="og:image" content="https://tutoblackjack.com/assets/img/photos/regles-texas-holdem.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Paire d'As en main devant cinq cartes communes et des piles de jetons sur un tapis bleu nuit, sous une lampe de table de poker">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Paire servie au poker : la probabilité exacte, le brelan au flop et les cartes plus hautes">
+  <meta name="twitter:description" content="Paire servie au poker : 5,88 % de chances par main, 1 sur 221 pour les As, 11,76 % de brelan au flop. Tous les calculs exacts et ce qu'ils changent à table.">
+  <meta name="twitter:image" content="https://tutoblackjack.com/assets/img/photos/regles-texas-holdem.jpg">
+  <meta name="theme-color" content="#070d1c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/img/photos/regles-texas-holdem.jpg" imagesrcset="/assets/img/photos/opt/regles-texas-holdem-480.avif 480w, /assets/img/photos/opt/regles-texas-holdem-800.avif 800w, /assets/img/photos/opt/regles-texas-holdem-1200.avif 1200w, /assets/img/photos/opt/regles-texas-holdem-1600.avif 1600w" imagesizes="(max-width: 1240px) 100vw, 1200px" type="image/avif" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/site-UDWK4G5Z.css">
+  <link rel="stylesheet" href="/assets/css/tuto-YXPL7REJ.css">
+  <link rel="modulepreload" href="/assets/js/chunks/chunk-FKJCXGJV.js">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tutoblackjack.com/#org","name":"Tuto Blackjack","url":"https://tutoblackjack.com/","description":"Site éducatif gratuit sur le blackjack, la roulette, le poker et les casinos en ligne : règles, tableau de stratégie de base, guides, avis de casinos et jeux d'entraînement avec jetons fictifs.","logo":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/logo-512.png","width":512,"height":512},"publishingPrinciples":"https://tutoblackjack.com/a-propos/","knowsAbout":["Blackjack","Stratégie de base","Comptage de cartes","Roulette","Texas hold'em","Casino en ligne","Bonus de casino","Machines à sous","Baccarat","Licences de jeux d'argent","Jeu responsable"]},{"@type":"WebSite","@id":"https://tutoblackjack.com/#website","url":"https://tutoblackjack.com/","name":"Tuto Blackjack","alternateName":"TutoBlackjack","inLanguage":"fr","publisher":{"@id":"https://tutoblackjack.com/#org"}},{"@type":"WebPage","@id":"https://tutoblackjack.com/poker/paire-servie-poker/#webpage","url":"https://tutoblackjack.com/poker/paire-servie-poker/","name":"Paire servie au poker : probabilité exacte et calculs","description":"Paire servie au poker : 5,88 % de chances par main, 1 sur 221 pour les As, 11,76 % de brelan au flop. Tous les calculs exacts et ce qu'ils changent à table.","inLanguage":"fr","isPartOf":{"@id":"https://tutoblackjack.com/#website"},"breadcrumb":{"@id":"https://tutoblackjack.com/poker/paire-servie-poker/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tutoblackjack.com/assets/img/photos/regles-texas-holdem.jpg","width":1600,"height":900},"datePublished":"2026-12-20","dateModified":"2026-12-20"},{"@type":"BreadcrumbList","@id":"https://tutoblackjack.com/poker/paire-servie-poker/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://tutoblackjack.com/"},{"@type":"ListItem","position":2,"name":"Poker","item":"https://tutoblackjack.com/poker/"},{"@type":"ListItem","position":3,"name":"Paire servie","item":"https://tutoblackjack.com/poker/paire-servie-poker/"}]},{"@type":"Article","headline":"Paire servie au poker : probabilité exacte et calculs","description":"Probabilité exacte de recevoir une paire servie au Texas Hold'em, de toucher un brelan au flop, de voir une carte plus haute que sa paire et de croiser une paire supérieure à table, calculée par combinaisons, énumération et simulation.","image":"https://tutoblackjack.com/assets/img/photos/regles-texas-holdem.jpg","datePublished":"2026-12-20T09:00:00+01:00","dateModified":"2026-12-20T09:00:00+01:00","inLanguage":"fr","author":{"@id":"https://tutoblackjack.com/#org"},"publisher":{"@id":"https://tutoblackjack.com/#org"},"mainEntityOfPage":{"@id":"https://tutoblackjack.com/poker/paire-servie-poker/#webpage"},"@id":"https://tutoblackjack.com/poker/paire-servie-poker/#article"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quelle est la probabilité d'avoir une paire servie au poker ?","acceptedAnswer":{"@type":"Answer","text":"5,88 %, soit 3 chances sur 51 : environ une main sur 17. Il existe 78 paires parmi les 1 326 combinaisons de deux cartes."}},{"@type":"Question","name":"Quelle est la probabilité d'avoir une paire d'As ?","acceptedAnswer":{"@type":"Answer","text":"0,45 %, une main sur 221. C'est la même probabilité pour n'importe quelle paire précise, de 2-2 à A-A."}},{"@type":"Question","name":"Quelle est la chance de faire un brelan avec une paire servie ?","acceptedAnswer":{"@type":"Answer","text":"11,76 % au flop (brelan, full ou carré), soit environ une fois sur 8,5. En voyant les cinq cartes communes, la probabilité monte à 19,18 %."}},{"@type":"Question","name":"Que signifie paire servie ?","acceptedAnswer":{"@type":"Answer","text":"Ce sont deux cartes privatives de même valeur reçues à la donne, avant toute carte commune, par exemple deux 7 ou deux Dames. On dit aussi paire en main ou pocket pair."}},{"@type":"Question","name":"Une paire servie bat-elle As-Roi ?","acceptedAnswer":{"@type":"Answer","text":"Avant le flop, elle est légèrement favorite : deux Dames gagnent 57,16 % du temps contre As-Roi dépareillés, deux 2 gagnent 53,04 %. Les deux mains restent proches d'un quitte ou double."}},{"@type":"Question","name":"Avec deux Rois, quel est le risque que quelqu'un ait deux As ?","acceptedAnswer":{"@type":"Answer","text":"0,49 % contre un adversaire, 3,91 % contre huit adversaires selon notre simulation. Se coucher avec deux Rois avant le flop est donc rarement justifié."}},{"@type":"Question","name":"Combien de fois une paire servie est-elle distribuée à une table de 9 ?","acceptedAnswer":{"@type":"Answer","text":"Au moins un joueur reçoit une paire servie dans 41,87 % des donnes à neuf joueurs, et au moins un reçoit deux As dans 4,08 % des donnes."}}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar" id="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="/" aria-label="Tuto Blackjack, accueil"><img class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+    <nav class="nav" aria-label="Navigation principale"><ul><li><a class="nav-link" href="/">Accueil</a></li><li class="has-sub"><a class="nav-link" href="/bonus/" aria-haspopup="true">Bonus<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Bonus</p><ul><li><a href="/bonus/bonus-casino-en-ligne/"><b>Bonus casino en ligne 2027</b><span>Types, wager et comparatif</span></a></li><li><a href="/bonus/bonus-casino-gratuit/"><b>Bonus casino gratuit</b><span>Ce qui est vraiment offert</span></a></li><li><a href="/bonus/casino-en-ligne/"><b>Casino en ligne 2027</b><span>Bien choisir un site sûr</span></a></li><li><a href="/bonus/bonus-sans-depot/"><b>Bonus sans dépôt</b><span>Jouer sans rien déposer</span></a></li><li><a href="/bonus/free-spins/"><b>Free spins</b><span>Les tours gratuits expliqués</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Guides</p><ul><li><a href="/bonus/bonus-de-bienvenue/"><b>Bonus de bienvenue</b><span>Le premier dépôt doublé</span></a></li><li><a href="/bonus/bonus-blackjack/"><b>Bonus blackjack</b><span>Wager et jeux exclus</span></a></li><li><a href="/bonus/cashback-casino/"><b>Cashback casino</b><span>Une part des pertes rendue</span></a></li><li><a href="/casinos/"><b>Comparateur casinos</b><span>Avis sur les grandes marques</span></a></li></ul></div></div><a class="sub-all" href="/bonus/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/jeux/" aria-haspopup="true">Blackjack<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/jeux/blackjack/"><b>Blackjack gratuit</b><span>Une vraie table, jetons fictifs</span></a></li><li><a href="/jeux/entrainement-strategie/"><b>Entraînement éclair</b><span>La bonne décision en 5 secondes</span></a></li><li><a href="/jeux/quiz-blackjack/"><b>Quiz blackjack</b><span>20 questions pour tester tes bases</span></a></li><li><a href="/jeux/compteur-de-cartes/"><b>Compteur de cartes</b><span>Entraîne ton compte Hi-Lo</span></a></li><li><a href="/jeux/total-eclair/"><b>Total éclair</b><span>Calcule la valeur des mains, vite</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-du-blackjack/"><b>Règles du blackjack</b><span>Le guide complet, en 11 min de lecture</span></a></li><li><a href="/tuto/mains-dures-et-souples/"><b>Mains dures et souples</b><span>Compter une main avec un As</span></a></li><li><a href="/tuto/compter-les-cartes/"><b>Compter les cartes</b><span>La méthode Hi-Lo expliquée</span></a></li><li><a href="/tuto/gestion-de-bankroll/"><b>Gestion de bankroll</b><span>Fixer ses mises et ses limites</span></a></li><li><a href="/tuto/variantes-du-blackjack/"><b>Variantes du blackjack</b><span>Européen, américain, live…</span></a></li></ul></div></div><a class="sub-all" href="/jeux/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link" href="/roulette/" aria-haspopup="true">Roulette<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/roulette/roulette-europeenne/"><b>Roulette européenne</b><span>Une vraie roue, jetons fictifs</span></a></li><li><a href="/roulette/roulette-americaine/"><b>Roulette américaine</b><span>Avec le double zéro</span></a></li><li><a href="/roulette/quiz-mises/"><b>Quiz des mises</b><span>Combien paie chaque mise ?</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/roulette/regles-de-la-roulette/"><b>Règles de la roulette</b><span>Mises, gains et déroulé d'un tour</span></a></li><li><a href="/roulette/strategies-roulette/"><b>Stratégies de roulette</b><span>Martingale, d'Alembert : la vérité</span></a></li></ul></div></div><a class="sub-all" href="/roulette/">Tout voir</a></div></li><li class="has-sub"><a class="nav-link active" href="/poker/" aria-current="page" aria-haspopup="true">Poker<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="sub sub-wide"><div class="sub-cols"><div class="sub-col"><p class="sub-h">Jouer</p><ul><li><a href="/poker/texas-holdem/"><b>Texas Hold'em</b><span>Table de 6 contre 5 bots</span></a></li><li><a href="/poker/heads-up/"><b>Heads-up Hold'em</b><span>Un contre un face à un bot</span></a></li><li><a href="/poker/five-card-draw/"><b>Poker 5 cartes</b><span>Le poker fermé classique</span></a></li><li><a href="/poker/video-poker/"><b>Vidéo poker</b><span>Jacks or Better en solo</span></a></li></ul></div><div class="sub-col"><p class="sub-h">Apprendre</p><ul><li><a href="/tuto/regles-texas-holdem/"><b>Règles du Texas Hold'em</b><span>La variante de poker la plus répandue</span></a></li><li><a href="/tuto/classement-mains-poker/"><b>Classement des mains</b><span>De la quinte flush royale à la carte haute</span></a></li></ul></div></div><a class="sub-all" href="/poker/">Tout voir</a></div></li><li><a class="nav-link" href="/tableau/">Tableau</a></li><li><a class="nav-link" href="/blog/">Blog</a></li></ul></nav>
+    <div class="topbar-right" id="account">
+      <button class="btn btn-ghost btn-sm" type="button" data-auth="login">Connexion</button>
+      <button class="btn btn-primary btn-sm" type="button" data-auth="signup">Inscription</button>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-controls="mnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Navigation mobile"><a class="mnav-link" href="/">Accueil</a><details class="mnav-group"><summary class="mnav-link">Bonus</summary>
+      <a class="mnav-sub" href="/bonus/">Tout voir</a><a class="mnav-sub" href="/bonus/bonus-casino-en-ligne/">Bonus casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-casino-gratuit/">Bonus casino gratuit</a><a class="mnav-sub" href="/bonus/casino-en-ligne/">Casino en ligne 2027</a><a class="mnav-sub" href="/bonus/bonus-sans-depot/">Bonus sans dépôt</a><a class="mnav-sub" href="/bonus/free-spins/">Free spins</a><a class="mnav-sub" href="/bonus/bonus-de-bienvenue/">Bonus de bienvenue</a><a class="mnav-sub" href="/bonus/bonus-blackjack/">Bonus blackjack</a><a class="mnav-sub" href="/bonus/cashback-casino/">Cashback casino</a><a class="mnav-sub" href="/casinos/">Comparateur casinos</a></details><details class="mnav-group"><summary class="mnav-link">Blackjack</summary>
+      <a class="mnav-sub" href="/jeux/">Tout voir</a><a class="mnav-sub" href="/jeux/blackjack/">Blackjack gratuit</a><a class="mnav-sub" href="/jeux/entrainement-strategie/">Entraînement éclair</a><a class="mnav-sub" href="/jeux/quiz-blackjack/">Quiz blackjack</a><a class="mnav-sub" href="/jeux/compteur-de-cartes/">Compteur de cartes</a><a class="mnav-sub" href="/jeux/total-eclair/">Total éclair</a><a class="mnav-sub" href="/tuto/regles-du-blackjack/">Règles du blackjack</a><a class="mnav-sub" href="/tuto/mains-dures-et-souples/">Mains dures et souples</a><a class="mnav-sub" href="/tuto/compter-les-cartes/">Compter les cartes</a><a class="mnav-sub" href="/tuto/gestion-de-bankroll/">Gestion de bankroll</a><a class="mnav-sub" href="/tuto/variantes-du-blackjack/">Variantes du blackjack</a></details><details class="mnav-group"><summary class="mnav-link">Roulette</summary>
+      <a class="mnav-sub" href="/roulette/">Tout voir</a><a class="mnav-sub" href="/roulette/roulette-europeenne/">Roulette européenne</a><a class="mnav-sub" href="/roulette/roulette-americaine/">Roulette américaine</a><a class="mnav-sub" href="/roulette/quiz-mises/">Quiz des mises</a><a class="mnav-sub" href="/roulette/regles-de-la-roulette/">Règles de la roulette</a><a class="mnav-sub" href="/roulette/strategies-roulette/">Stratégies de roulette</a></details><details class="mnav-group" open><summary class="mnav-link active">Poker</summary>
+      <a class="mnav-sub" href="/poker/">Tout voir</a><a class="mnav-sub" href="/poker/texas-holdem/">Texas Hold'em</a><a class="mnav-sub" href="/poker/heads-up/">Heads-up Hold'em</a><a class="mnav-sub" href="/poker/five-card-draw/">Poker 5 cartes</a><a class="mnav-sub" href="/poker/video-poker/">Vidéo poker</a><a class="mnav-sub" href="/tuto/regles-texas-holdem/">Règles du Texas Hold'em</a><a class="mnav-sub" href="/tuto/classement-mains-poker/">Classement des mains</a></details><a class="mnav-link" href="/tableau/">Tableau</a><a class="mnav-link" href="/blog/">Blog</a>
+    <div class="mnav-auth"><button class="btn btn-ghost" type="button" data-auth="login">Connexion</button><button class="btn btn-primary" type="button" data-auth="signup">Inscription</button></div>
+  </nav>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<nav class="crumbs container" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/poker/">Poker</a></li><li aria-current="page">Paire servie</li></ol></nav>
+<main id="contenu" tabindex="-1">
+<section class="page-hero tuto-hero">
+  <div class="container split">
+    <div>
+      <h1>Paire servie au poker&nbsp;: <span class="accent">la probabilité exacte et ce qu'elle vaut</span></h1>
+      <div class="tuto-meta">
+        <span class="badge">Poker</span>
+        <span class="rt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>9 min de lecture</span>
+        <span class="upd">Mis à jour le 20 décembre 2026</span>
+      </div>
+      <p class="lead" style="margin-top:18px">Deux cartes de même valeur dès la donne : c'est rare, et c'est souvent la meilleure main de départ à la table. Combien de fois arrive-t-elle, quelles sont tes chances de faire brelan, de voir une carte plus haute tomber ou de tomber sur une paire plus forte ? Tout est calculé ici, carte par carte.</p>
+      <p class="byline"><img class="avatar" src="/assets/img/avatar-tuto-blackjack.webp" alt="" width="38" height="38" decoding="async">Par <a href="/a-propos/#qui">l'équipe Tuto Blackjack</a></p>
+    </div>
+    <figure class="tuto-figure">
+      <picture><source type="image/avif" srcset="/assets/img/photos/opt/regles-texas-holdem-480.avif 480w, /assets/img/photos/opt/regles-texas-holdem-800.avif 800w, /assets/img/photos/opt/regles-texas-holdem-1200.avif 1200w, /assets/img/photos/opt/regles-texas-holdem-1600.avif 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><source type="image/webp" srcset="/assets/img/photos/opt/regles-texas-holdem-480.webp 480w, /assets/img/photos/opt/regles-texas-holdem-800.webp 800w, /assets/img/photos/opt/regles-texas-holdem-1200.webp 1200w, /assets/img/photos/opt/regles-texas-holdem-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px"><img src="/assets/img/photos/regles-texas-holdem.jpg" alt="Paire d'As en main devant cinq cartes communes et des piles de jetons sur un tapis bleu nuit, sous une lampe de table de poker" width="1600" height="900" loading="eager" decoding="async" fetchpriority="high"></picture>
+    </figure>
+  </div>
+</section>
+
+<section class="tuto-body">
+  <div class="container article-layout">
+    <article class="prose">
+      <div class="callout blue en-bref"><span class="ic" aria-hidden="true">i</span><div><p><strong>En bref.</strong> La probabilité de recevoir une <strong>paire servie au poker</strong> est de <strong>5,88 %</strong> (3 chances sur 51), soit environ une main sur 17. Une paire précise, comme deux As, n'arrive qu'<strong>une fois sur 221</strong> (0,45 %). Avec une paire en main, tu fais brelan ou mieux au flop <strong>11,76 %</strong> du temps, environ une fois sur 8,5.</p></div></div>
+
+      <nav class="toc" aria-label="Sommaire">
+        <p class="toc-title">Sommaire</p>
+        <ol>
+          <li><a href="#calcul">Probabilité de paire servie : le calcul</a></li>
+          <li><a href="#table">Une paire servie à la table : qui l'a ?</a></li>
+          <li><a href="#superieure">Tomber sur une paire supérieure</a></li>
+          <li><a href="#brelan">Toucher un brelan au flop</a></li>
+          <li><a href="#surcartes">Les cartes plus hautes que ta paire</a></li>
+          <li><a href="#duels">Paire servie contre les autres mains</a></li>
+          <li><a href="#jouer">Comment jouer une paire servie</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ol>
+      </nav>
+
+      <p class="lead-in">Une <strong>paire servie</strong> (on dit aussi « paire en main » ou « pocket pair ») désigne deux cartes privatives de même rang reçues avant le flop au Texas Hold'em : 7♠ 7♥, D♣ D♦, A♠ A♥. Les chiffres de cette page sont exacts quand ils viennent de combinaisons ou d'une énumération complète, et simulés (plusieurs centaines de milliers de donnes, marge indiquée) quand plusieurs adversaires entrent en jeu. Calculs faits par notre propre programme le 18 décembre 2026.</p>
+
+      <h2 id="calcul">Probabilité de paire servie au poker : le calcul exact</h2>
+      <p>Un jeu de 52 cartes donne C(52,2) = <strong>1 326</strong> combinaisons de deux cartes. Pour chacun des 13 rangs, il existe C(4,2) = 6 façons de former une paire. Il y a donc 13 × 6 = <strong>78 paires possibles</strong>, et 78 ÷ 1 326 = 5,88 %.</p>
+      <p>Le raisonnement le plus rapide : ta première carte peut être n'importe laquelle. Parmi les 51 cartes restantes, trois ont la même valeur. La probabilité que la seconde complète la paire vaut 3 ÷ 51 = <strong>1 sur 17</strong>.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Main reçue</th><th scope="col">Combinaisons</th><th scope="col">Probabilité</th><th scope="col">Environ une main sur</th></tr></thead>
+          <tbody>
+            <tr><td>N'importe quelle paire servie</td><td>78</td><td>5,88 %</td><td>17</td></tr>
+            <tr><td>Paire de 8 ou plus (8-8 à A-A)</td><td>42</td><td>3,17 %</td><td>32</td></tr>
+            <tr><td>Paire de 10 ou plus</td><td>30</td><td>2,26 %</td><td>44</td></tr>
+            <tr><td>Paire de Dames ou plus</td><td>18</td><td>1,36 %</td><td>74</td></tr>
+            <tr><td>Une paire précise (par exemple A-A)</td><td>6</td><td>0,45 %</td><td>221</td></tr>
+          </tbody>
+          <caption>Calcul Tuto Blackjack : combinaisons ÷ 1 326.</caption>
+        </table>
+      </div>
+      <p>À 30 mains par heure (un rythme courant en partie réelle, que nous prenons ici comme hypothèse), tu reçois en moyenne une paire servie toutes les 34 minutes et une paire d'As toutes les sept heures environ. En ligne, avec plusieurs tables à la fois, ces écarts se resserrent, mais la proportion reste la même. Les autres fréquences de départ, mains assorties comprises, sont dans notre guide des <a href="/poker/probabilites-poker/">probabilités au poker</a>.</p>
+
+      <h2 id="table">Une paire servie à la table : combien de joueurs en ont une ?</h2>
+      <p>La question change dès qu'on regarde toute la table. Nous avons simulé un million de donnes pour mesurer la probabilité qu'au moins un joueur reçoive une paire servie, et qu'au moins un reçoive une paire d'As :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Joueurs à la table</th><th scope="col">Au moins une paire servie</th><th scope="col">Au moins une paire d'As</th></tr></thead>
+          <tbody>
+            <tr><td>2 (heads-up)</td><td>11,38 %</td><td>0,90 %</td></tr>
+            <tr><td>6</td><td>30,38 %</td><td>2,72 %</td></tr>
+            <tr><td>9</td><td>41,87 %</td><td>4,08 %</td></tr>
+            <tr><td>10</td><td>45,25 %</td><td>4,54 %</td></tr>
+          </tbody>
+          <caption>Simulation Tuto Blackjack, 1 000 000 de donnes par colonne (18 décembre 2026), marge d'environ 0,1 point.</caption>
+        </table>
+      </div>
+      <p>À neuf joueurs, une paire servie est distribuée quelque part dans quatre mains sur dix. Garde ce chiffre en tête quand tu lis les mises adverses : une relance avant le flop cache souvent une paire, d'autant plus quand elle vient d'une position avancée. Le sens de ces positions est expliqué dans notre guide de la <a href="/poker/position-poker/">position au poker</a>.</p>
+
+      <h2 id="superieure">Paire servie contre une paire supérieure : le risque réel</h2>
+      <p>Tu tiens une paire. Quelle est la probabilité qu'un adversaire ait une paire plus haute ? Avec un seul adversaire, le calcul est direct : il reste 50 cartes, donc 1 225 mains possibles en face. Si tu as deux Rois, seules les 6 combinaisons d'As te battent : 6 ÷ 1 225 = 0,49 %. Pour plusieurs adversaires, nous avons simulé 500 000 donnes par paire :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Ta paire</th><th scope="col">1 adversaire</th><th scope="col">5 adversaires</th><th scope="col">8 adversaires</th></tr></thead>
+          <tbody>
+            <tr><td>R-R</td><td>0,49 %</td><td>2,45 %</td><td>3,91 %</td></tr>
+            <tr><td>D-D</td><td>0,98 %</td><td>4,86 %</td><td>7,71 %</td></tr>
+            <tr><td>V-V</td><td>1,50 %</td><td>7,18 %</td><td>11,35 %</td></tr>
+            <tr><td>10-10</td><td>1,96 %</td><td>9,50 %</td><td>14,79 %</td></tr>
+            <tr><td>7-7</td><td>3,47 %</td><td>16,13 %</td><td>24,53 %</td></tr>
+            <tr><td>2-2</td><td>5,86 %</td><td>26,14 %</td><td>38,35 %</td></tr>
+          </tbody>
+          <caption>Probabilité qu'au moins un adversaire ait une paire servie plus haute que la tienne. Simulation Tuto Blackjack (18 décembre 2026), marge d'environ 0,1 point.</caption>
+        </table>
+      </div>
+      <p>Avec deux Rois à une table pleine, tu tombes sur deux As moins d'une fois sur 25 : se coucher avant le flop par peur des As est presque toujours une erreur. Avec deux Valets, en revanche, le risque dépasse une fois sur dix à neuf joueurs, ce qui explique pourquoi cette main se joue plus prudemment face à plusieurs relances.</p>
+
+      <h2 id="brelan">Probabilité de toucher un brelan au flop avec une paire servie</h2>
+      <p>Il reste deux cartes de ta valeur parmi les 50 que tu ne vois pas. Le flop ne contient aucune d'elles dans C(48,3) = 17 296 cas sur C(50,3) = 19 600. Tu touches donc au moins une carte de ta valeur dans 2 304 flops, soit <strong>11,76 %</strong>. L'énumération complète des 19 600 flops détaille le résultat :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Résultat au flop avec une paire servie</th><th scope="col">Probabilité exacte</th></tr></thead>
+          <tbody>
+            <tr><td>Brelan (avec deux cartes différentes au flop)</td><td>10,78 %</td></tr>
+            <tr><td>Full (ta carte + une paire au flop)</td><td>0,73 %</td></tr>
+            <tr><td>Carré (les deux cartes restantes de ta valeur)</td><td>0,24 %</td></tr>
+            <tr><td><strong>Brelan ou mieux au flop</strong></td><td><strong>11,76 %</strong></td></tr>
+            <tr><td>Brelan au turn si le flop t'a raté (2 outs sur 47)</td><td>4,26 %</td></tr>
+            <tr><td>Brelan du flop à la river si le flop t'a raté</td><td>8,42 %</td></tr>
+            <tr><td>Brelan ou mieux en voyant les cinq cartes communes</td><td>19,18 %</td></tr>
+          </tbody>
+          <caption>Énumération Tuto Blackjack (18 décembre 2026) et formule 1 − C(48,k) ÷ C(50,k).</caption>
+        </table>
+      </div>
+      <h3>Le « set mining » : combien payer pour chercher le brelan</h3>
+      <p>Jouer une petite paire uniquement pour toucher un brelan s'appelle le <em>set mining</em>. La cote contre toi au flop vaut 17 296 ÷ 2 304 = <strong>7,5 contre 1</strong>. Pour qu'un call avant le flop soit rentable sur ce seul critère, il faut gagner en moyenne au moins 7,5 fois ta mise d'entrée quand tu touches. Exemple : payer une relance de 3 grosses blinds exige de récupérer en moyenne plus de 22,5 grosses blinds sur les flops où ton brelan tombe.</p>
+      <p>Ce seuil est un minimum. Ton brelan perd parfois (contre une couleur, une quinte ou un brelan plus haut), et un adversaire ne paie pas toujours. Le cas du brelan contre brelan reste rare : quand deux joueurs ont chacun une paire servie, les deux touchent leur brelan au même flop dans 180 cas sur 17 296, soit <strong>1,04 %</strong>.</p>
+
+      <h2 id="surcartes">Les cartes plus hautes que ta paire au flop</h2>
+      <p>Une paire moyenne n'a pas seulement peur des paires supérieures : elle craint surtout le flop qui apporte un As ou un Roi. Voici la probabilité qu'au moins une carte plus haute que ta paire apparaisse :</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Ta paire</th><th scope="col">Au moins une carte plus haute au flop</th><th scope="col">Au moins une carte plus haute sur les cinq cartes communes</th></tr></thead>
+          <tbody>
+            <tr><td>R-R</td><td>22,55 %</td><td>35,30 %</td></tr>
+            <tr><td>D-D</td><td>41,43 %</td><td>59,85 %</td></tr>
+            <tr><td>V-V</td><td>56,96 %</td><td>76,31 %</td></tr>
+            <tr><td>10-10</td><td>69,47 %</td><td>86,87 %</td></tr>
+            <tr><td>9-9</td><td>79,29 %</td><td>93,27 %</td></tr>
+            <tr><td>7-7</td><td>92,14 %</td><td>98,76 %</td></tr>
+          </tbody>
+          <caption>Calcul exact Tuto Blackjack : 1 − C(cartes non supérieures, k) ÷ C(50, k).</caption>
+        </table>
+      </div>
+      <p>Deux Valets voient une Dame, un Roi ou un As tomber au flop plus d'une fois sur deux. Une telle carte ne signifie pas que tu es battu, mais elle rend ta main beaucoup plus difficile à jouer contre un adversaire qui a payé ta relance.</p>
+
+      <h2 id="duels">Paire servie contre les autres mains : les duels calculés</h2>
+      <p>Que vaut ta paire quand l'argent est engagé avant le flop ? Chaque duel ci-dessous a été énuméré sur les 1 712 304 tableaux de cinq cartes possibles. L'équité compte les égalités pour moitié.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Duel</th><th scope="col">Situation</th><th scope="col">Équité de la première main</th></tr></thead>
+          <tbody>
+            <tr><td>A♠ A♥ contre R♦ R♣</td><td>Paire contre paire inférieure</td><td>81,26 %</td></tr>
+            <tr><td>V♠ V♥ contre 10♠ 10♥</td><td>Paire contre paire inférieure (mêmes couleurs)</td><td>82,68 %</td></tr>
+            <tr><td>10♠ 10♥ contre A♦ 9♣</td><td>Paire contre une carte plus haute et une plus basse</td><td>71,99 %</td></tr>
+            <tr><td>D♠ D♥ contre A♦ R♣</td><td>Paire contre deux cartes plus hautes</td><td>57,16 %</td></tr>
+            <tr><td>7♠ 7♥ contre A♦ R♣</td><td>Paire moyenne contre deux cartes plus hautes</td><td>55,39 %</td></tr>
+            <tr><td>7♠ 7♥ contre A♠ R♠</td><td>Contre deux cartes plus hautes assorties</td><td>52,50 %</td></tr>
+            <tr><td>2♠ 2♥ contre A♦ R♣</td><td>Plus petite paire contre deux cartes plus hautes</td><td>53,04 %</td></tr>
+          </tbody>
+          <caption>Énumération exacte Tuto Blackjack, 18 décembre 2026.</caption>
+        </table>
+      </div>
+      <p>La paire contre une paire plus basse gagne environ quatre fois sur cinq. Contre deux cartes plus hautes, c'est le fameux quitte ou double du poker : la paire reste légèrement favorite, même deux petits 2 contre As-Roi. Le classement de toutes les mains de départ, paires comprises, se trouve dans notre article sur la <a href="/poker/meilleure-main-de-depart-poker/">meilleure main de départ au poker</a>.</p>
+
+      <h2 id="jouer">Comment jouer une paire servie : repères pratiques</h2>
+      <ol class="steps">
+        <li><strong>Les grosses paires (A-A à D-D)</strong>Relance avant le flop pour faire payer les mains plus faibles. Contre une seule paire supérieure possible, leur valeur reste très élevée, comme le montrent les tableaux ci-dessus.</li>
+        <li><strong>Les paires moyennes (V-V à 7-7)</strong>Elles gagnent souvent sans s'améliorer contre un ou deux adversaires, mais deviennent fragiles dès qu'une carte plus haute tombe. Ta position pèse beaucoup dans la décision.</li>
+        <li><strong>Les petites paires (6-6 à 2-2)</strong>Leur valeur vient surtout du brelan. Joue-les quand le prix d'entrée est faible au regard des tapis en jeu (la règle des 7,5 contre 1 ci-dessus).</li>
+        <li><strong>Tiens compte des blinds</strong>En tournoi, quand les blinds et les antes grossissent, une petite paire devient une main de tapis avant le flop plutôt qu'une main de set mining. Notre page sur les <a href="/poker/blinds-poker/">blinds au poker</a> chiffre ce changement.</li>
+      </ol>
+      <p>Pour décider après le flop, compte tes outs et compare-les à la mise : la méthode est détaillée dans notre page sur le <a href="/poker/tirage-couleur-poker/">tirage couleur au poker</a>, et la décision de tapis dans notre article sur le <a href="/poker/all-in-poker/">all-in au poker</a>.</p>
+
+      <aside class="sources" aria-label="Sources">
+        <p class="src-title">Sources</p>
+        <ul>
+          <li>Calculs Tuto Blackjack (18 décembre 2026) : combinaisons C(n,k) pour les fréquences de départ, le brelan et les cartes plus hautes ; énumération des 19 600 flops pour le détail brelan, full et carré ; énumération des 1 712 304 tableaux pour les duels ; simulations de 1 000 000 de donnes (paires à la table) et de 500 000 donnes par paire (paire supérieure adverse) avec notre évaluateur de mains, dont les fréquences des catégories de mains ont été contrôlées sur 2 millions de mains aléatoires.</li>
+          <li>« Poker probability », <em>Wikipédia</em> en anglais (<a href="https://en.wikipedia.org/wiki/Poker_probability" rel="noopener" target="_blank">en.wikipedia.org</a>), consulté le 18 décembre 2026 : méthode de calcul par combinaisons et fréquences des mains de départ.</li>
+        </ul>
+        <p>Les équités supposent des cartes adverses connues. Notre méthode de vérification est décrite sur la page <a href="/a-propos/#methode">à propos</a>.</p>
+      </aside>
+
+      <section class="tuto-faq" id="faq" aria-labelledby="faq-titre">
+        <h2 id="faq-titre">Questions fréquentes sur la paire servie au poker</h2>
+        <div class="faq">
+          <details open><summary>Quelle est la probabilité d'avoir une paire servie au poker ?</summary><div class="faq-a">5,88 %, soit 3 chances sur 51 : environ une main sur 17. Il existe 78 paires parmi les 1 326 combinaisons de deux cartes.</div></details>
+          <details><summary>Quelle est la probabilité d'avoir une paire d'As ?</summary><div class="faq-a">0,45 %, une main sur 221. C'est la même probabilité pour n'importe quelle paire précise, de 2-2 à A-A.</div></details>
+          <details><summary>Quelle est la chance de faire un brelan avec une paire servie ?</summary><div class="faq-a">11,76 % au flop (brelan, full ou carré), soit environ une fois sur 8,5. En voyant les cinq cartes communes, la probabilité monte à 19,18 %.</div></details>
+          <details><summary>Que signifie paire servie ?</summary><div class="faq-a">Ce sont deux cartes privatives de même valeur reçues à la donne, avant toute carte commune, par exemple deux 7 ou deux Dames. On dit aussi paire en main ou pocket pair.</div></details>
+          <details><summary>Une paire servie bat-elle As-Roi ?</summary><div class="faq-a">Avant le flop, elle est légèrement favorite : deux Dames gagnent 57,16 % du temps contre As-Roi dépareillés, deux 2 gagnent 53,04 %. Les deux mains restent proches d'un quitte ou double.</div></details>
+          <details><summary>Avec deux Rois, quel est le risque que quelqu'un ait deux As ?</summary><div class="faq-a">0,49 % contre un adversaire, 3,91 % contre huit adversaires selon notre simulation. Se coucher avec deux Rois avant le flop est donc rarement justifié.</div></details>
+          <details><summary>Combien de fois une paire servie est-elle distribuée à une table de 9 ?</summary><div class="faq-a">Au moins un joueur reçoit une paire servie dans 41,87 % des donnes à neuf joueurs, et au moins un reçoit deux As dans 4,08 % des donnes.</div></details>
+        </div>
+      </section>
+
+      <div class="practice">
+        <div>
+          <p class="practice-title">Mets-le en pratique&nbsp;: joue tes paires sans risque</p>
+          <p>Le bouton Aide affiche tes chances et la cote du pot à chaque décision. Jetons fictifs, aucune mise réelle.</p>
+        </div>
+        <div class="row">
+          <a class="btn btn-primary btn-lg" href="/poker/texas-holdem/">Jouer au Texas Hold'em</a>
+        </div>
+      </div>
+    </article>
+
+    <aside aria-label="Pour aller plus loin">
+      ﻿<div class="bonus-side">
+        <p class="bs-big">550 %<span>+ 900 free spins</span></p>
+        <p class="bs-sub"><b>ZizoBet</b> · Retrait bancaire et crypto ultra rapide</p>
+        <a class="btn btn-go btn-lg btn-block" href="https://taap.it/zizobet" data-bonus="side-bonus-zizobet" rel="sponsored nofollow noopener" target="_blank">Récupère ton bonus</a>
+        <p class="bs-fine">18+ · Jouer comporte des risques · Conditions sur le site du casino</p>
+      </div>
+
+      <div class="side-card side-cta">
+        <p class="side-title">Probabilités au poker</p>
+        <p>Le tableau complet des outs, la règle du 2 et du 4 et les duels avant le flop.</p>
+        <a class="btn btn-primary btn-block" href="/poker/probabilites-poker/">Voir le guide</a>
+      </div>
+      <div class="side-card">
+        <p class="side-title">Stratégie</p>
+        <ul class="side-links">
+          <li><a href="/poker/mains-de-depart/">Mains de départ</a></li>
+          <li><a href="/poker/meilleure-main-de-depart-poker/">Meilleure et pire main</a></li>
+          <li><a href="/poker/blinds-poker/">Blinds et antes</a></li>
+          <li><a href="/poker/position-poker/">Position au poker</a></li>
+          <li><a href="/poker/">Toutes les tables de poker</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="f-brand">
+      <a class="logo" href="/"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><span>TUTO<em>BLACKJACK</em></span></a>
+      <p>Le site pour apprendre le blackjack et le poker gratuitement : tutos, tableau de stratégie de base et jeux d'entraînement.</p>
+      <p class="f-18"><span class="pill-18">18+</span> Les jeux d'argent comportent des risques : endettement, dépendance. Besoin d'aide ? Contacte le service d'aide aux joueurs de ton pays ou lis notre page <a href="/jeu-responsable/">jeu responsable</a>.</p>
+    </div>
+    <div><p class="f-title">Apprendre</p><ul><li><a href="/tuto/">Tous les tutos</a></li><li><a href="/tableau/">Tableau de stratégie</a></li><li><a href="/tuto/regles-du-blackjack/">Règles du blackjack</a></li><li><a href="/tuto/compter-les-cartes/">Compter les cartes</a></li><li><a href="/blog/">Blog</a></li></ul></div><div><p class="f-title">Jouer gratuitement</p><ul><li><a href="/jeux/">Jeux de blackjack</a></li><li><a href="/jeux/blackjack/">Blackjack gratuit</a></li><li><a href="/roulette/">Roulette gratuite</a></li><li><a href="/poker/">Poker contre des bots</a></li><li><a href="/poker/texas-holdem/">Texas Hold'em gratuit</a></li></ul></div><div><p class="f-title">Tuto Blackjack</p><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/bonus/">Bonus</a></li><li><a href="/jeu-responsable/">Jeu responsable</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Tuto Blackjack</span><span>Site éducatif indépendant. Contient des liens affiliés.</span></div>
+</footer>
+</div>
+<div class="modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Fermer">×</button>
+    <div class="modal-head"><img loading="lazy" decoding="async" class="logo-mark" src="/assets/img/logo-mark.svg" alt="" width="40" height="40"><h2 id="auth-title">Crée ton compte</h2><p id="auth-sub">Sauvegarde tes scores, ta progression et tes jetons fictifs.</p></div>
+    <div class="auth-providers">
+      <button class="btn btn-provider" type="button" data-provider="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Continuer avec Google</button>
+      <button class="btn btn-provider btn-discord" type="button" data-provider="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.3 20.3 0 0 0 .1 18a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4-2 1 1.3 2a19.8 19.8 0 0 0 6-3c.5-5.4-.9-10-3.6-13.6zM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Continuer avec Discord</button>
+    </div>
+    <div class="sep"><span>ou par email</span></div>
+    <form class="auth-form" id="auth-form" novalidate>
+      <label class="field"><span>Adresse email</span><input class="input" type="email" name="email" autocomplete="email" placeholder="toi@exemple.fr" required></label>
+      <button class="btn btn-primary btn-block" type="submit">Recevoir mon lien de connexion</button>
+      <p class="form-note">Pas de mot de passe : on t'envoie un lien magique. En continuant, tu confirmes avoir 18 ans ou plus et acceptes la <a href="/confidentialite/">politique de confidentialité</a>.</p>
+    </form>
+    <p class="auth-switch" id="auth-switch"></p>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="/assets/js/site-5GQDVQX3.js"></script>
+  
+</body>
+</html>
